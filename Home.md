@@ -1,0 +1,19 @@
+Welcome to the bounswe2025group3 wiki!
+
+**# About Us**
+
+We are software project development group for the course [CmpE 352: Introduction to Software Engineering (https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Bouğaziçi University Computer Engineering Department.
+
+**## Our Team**
+
+AHMET OKTA
+BARAN KORKMAZ
+BARATHAN ASLAN
+BERKE KARTAL
+EGE USLU
+MEHMET ÇAĞLAR KURT
+MEHMET EMİN ATAK
+MUSTAFA TAHA SÖYLEMEZ
+NİLSU TÜYSÜZ
+ÖMER FARUK BAYRAM
+SELMAN AKMAN
