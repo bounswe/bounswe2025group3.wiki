@@ -6,7 +6,6 @@ We are software project development group for the course ["CmpE352 Introduction 
 
 ## **Our Team**
 
-
 > * AHMET OKTA
 > * BARAN KORKMAZ
 > * BARATHAN ASLAN
@@ -18,3 +17,6 @@ We are software project development group for the course ["CmpE352 Introduction 
 > * NİLSU TÜYSÜZ
 > * ÖMER FARUK BAYRAM
 > * SELMAN AKMAN
+
+### **Projects**
+> bounswe2025group3 Project
