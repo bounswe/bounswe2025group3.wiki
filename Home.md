@@ -2,7 +2,7 @@ Welcome to the bounswe2025group3 wiki!
 
 **# ** About Us****
 
-We are software project development group for the course ["CmpE352 Introduction to Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Bouğaziçi University Computer Engineering Department.
+We are software project development group for the course ["CmpE352 Introduction to Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Boğaziçi University Computer Engineering Department.
 
 **## ** Our Team****
 
