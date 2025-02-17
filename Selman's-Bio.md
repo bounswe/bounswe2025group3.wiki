@@ -1,5 +1,3 @@
-# Selman's Bio
-
 # **About**
 Hi, I am Selman Akman. I am undergraduate Computer Engineering student at Bogazici University.
 
