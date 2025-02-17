@@ -5,6 +5,7 @@ Hi, I am Selman Akman. I am undergraduate Computer Engineering student at Bogazi
 
 **Name**: Selman Akman
 **Role**: bounswe2025group3 Project Member
+
 **Skills**:
 - Python
 - Java
