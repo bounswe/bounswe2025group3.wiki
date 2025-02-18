@@ -6,7 +6,7 @@ We are software project development group for the course ["CmpE352 Introduction 
 
 ## **Our Team**
 
-> * AHMET OKTA
+> * [AHMET OKTA](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet's-Bio)
 > * BARAN KORKMAZ
 > * [BARATHAN ASLAN](https://github.com/bounswe/bounswe2025group3/wiki/Barathan's-Bio)
 > * BERKE KARTAL
