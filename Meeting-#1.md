@@ -4,7 +4,7 @@
 **Time:** 10 pm
 **Location/Platform:** Google Meet
 **Participants:**
-* 
+* @barathanaslan
 
 
 ## Agenda
