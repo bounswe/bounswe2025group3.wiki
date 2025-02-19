@@ -4,12 +4,11 @@ I'm a computer engineering student who struggles to find valuable information in
 Other than academic stuff, I really like to talk about conceptual physics, chaos and the life itself, though I am not proficient in none of them.
 
 ## Languages
-```markdown
-Python
-Java
-C++
-Most of the languages which LLM's are proficient (Sometimes it is hard to give a proper prompt)
-```
+Python <br>
+Java <br>
+C++ <br>
+Most of the languages which LLM's are proficient (Sometimes it is hard to give a proper prompt)<br>
+
 Feel free to reach me out if you think I can do anything for you.
 
 ### Email
