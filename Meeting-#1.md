@@ -34,6 +34,7 @@ First Meeting - General discussion and task assignments.
 * Mehmet Emin will create the issue template.
 * Barathan will be responsible for documenting meeting notes.
 * Taha will create documentation for frequently encountered problems.
+* Nilsu will organize the Github Wiki.
 * The team discussed everyone's comfort level with GitHub.
 * Everyone will open a practice issue to test the workflow.
 
