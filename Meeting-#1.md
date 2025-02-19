@@ -18,7 +18,7 @@
 
 ## Agenda
 
-1. First Meeting - General discussion and task assignments.
+First Meeting - General discussion and task assignments.
 
 ## Discussion
 
