@@ -27,6 +27,8 @@ We are software project development group for the course ["CmpE352 Introduction 
 
 > Git Commands
 
+> Git Best Practices
+
 > FAQs on Git
 
 
