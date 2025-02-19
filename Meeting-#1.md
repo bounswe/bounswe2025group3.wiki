@@ -4,8 +4,17 @@
 **Time:** 10 pm
 **Location/Platform:** Google Meet
 **Participants:**
-* @barathanaslan
-
+> * [AHMET OKTA](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet's-Bio)
+> * [BARAN KORKMAZ](https://github.com/bounswe/bounswe2025group3/wiki/Baran's-Bio)
+> * [BARATHAN ASLAN](https://github.com/bounswe/bounswe2025group3/wiki/Barathan's-Bio)
+> * BERKE KARTAL
+> * [EGE USLU](https://github.com/bounswe/bounswe2025group3/wiki/Ege's-Bio)
+> * [MEHMET ÇAĞLAR KURT](https://github.com/bounswe/bounswe2025group3/wiki/Caglar's-bio)
+> * MEHMET EMİN ATAK
+> * [Mustafa Taha Söylemez](https://github.com/bounswe/bounswe2025group3/wiki/taha's-bio)
+> * [NİLSU TÜYSÜZ](https://github.com/bounswe/bounswe2025group3/wiki/Nilsu's-bio)
+> * ÖMER FARUK BAYRAM
+> * [SELMAN AKMAN](https://github.com/bounswe/bounswe2025group3/wiki/Selman's-Bio)
 
 ## Agenda
 
