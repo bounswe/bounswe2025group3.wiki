@@ -55,13 +55,13 @@ The remote URL is incorrect or has changed.
    ```
 2. Update the remote URL:
    * For HTTPS:
-```sh     
-git remote set-url origin https://github.com/username/repository.git
-```sh
+   ```sh     
+   git remote set-url origin https://github.com/username/repository.git
+   ```
    * For SSH:
      ```sh
-git remote set-url origin [email protected]:username/repository.git
-```
+     git remote set-url origin [email protected]:username/repository.git
+     ```
 
    Replace "username" and "repository" with your actual Git hosting username and repository name.
 
@@ -144,11 +144,11 @@ Problem: When pulling changes, Git warns about untracked local files that would 
    
 
 2. Remove the untracked files or move them elsewhere:
-   * ```sh
+   ```sh
    rm <file>
    ```  
      or  
-   * ```sh
+   ```sh
    mv <file> /path/to/safe/location/
    ```
 
@@ -159,9 +159,9 @@ Problem: When pulling changes, Git warns about untracked local files that would 
 
 ## 7. Refusing to Merge Unrelated Histories
 Problem: When merging branches or pulling changes, you might see an error like:
-```sh
+   ```sh
    fatal: refusing to merge unrelated histories
-```
+   ```
 
 ### Cause:
 This occurs when the histories of the repositories have no common base, often seen when a repository is initialized with a README (or similar file) and then later merged with another repository that also has initial commits.
@@ -192,7 +192,7 @@ Your local branch is behind the remote branch, so Git prevents you from overwrit
 1. Fetch the latest changes from the remote:
    ```sh
    git fetch origin
-```
+   ```
    
 
 2. Merge or rebase the remote changes:
