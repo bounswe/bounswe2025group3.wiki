@@ -22,6 +22,7 @@
 - [Advantages of Git](Advantages-of-Git)
 - [Git Workflow](Git-Workflow)
 - [Git Commands](Git-Commands)
+- [Git Best Practices](Git-Best-Practices)
 - [FAQs on Git](FAQs-on-Git)
 
 ## Projects
