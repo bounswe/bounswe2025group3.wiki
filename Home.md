@@ -19,9 +19,12 @@ We are software project development group for the course ["CmpE352 Introduction 
 > * [SELMAN AKMAN](https://github.com/bounswe/bounswe2025group3/wiki/Selman's-Bio)
 
 ## Research on Git
-> What is Git?
+[What is git](change it)
+
 > Advantages of Git
+
 > Git Workflow
+
 > Git Commands
 
 
