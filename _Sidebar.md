@@ -1,17 +1,18 @@
 * [Home](Home)
 * [Team Members](Team%20Members)
-    * [Ahmet Okta](Ahmet's%20Bio)
-    * [Baran Korkmaz](Baran's%20Bio)
-    * [Barathan Aslan](Barathan's%20Bio)
-    * [Berke Kartal](Berke's%20Bio)  *(Assuming a page name)*
-    * [Ege Uslu](Ege's%20Bio)
-    * [Mehmet Çağlar Kurt](Caglar's%20bio)
-    * [Mehmet Emin Atak](Mehmet%20Emin's%20Bio)
+    * [AHMET OKTA](Ahmet's%20Bio)
+    * [BARAN KORKMAZ](Baran's%20Bio)
+    * [BARATHAN ASLAN](Barathan's%20Bio)
+    * [BERKE KARTAL](Berke's%20Bio)  *(Assuming a page will be created)*
+    * [EGE USLU](Ege's%20Bio)
+    * [MEHMET ÇAĞLAR KURT](Caglar's%20bio)
+    * [MEHMET EMİN ATAK](Mehmet%20Emin's%20Bio) *(Assuming a page will be created)*
     * [Mustafa Taha Söylemez](taha's%20bio)
-    * [Nilsu Tüysüz](Nilsu's%20Bio)
-    * [Ömer Faruk Bayram](Ömer's%20Bio)
-    * [Selman Akman](Selman's%20Bio)
+    * [NİLSU TÜYSÜZ](Nilsu's%20Bio)
+    * [ÖMER FARUK BAYRAM](Ömer's%20Bio) *(Assuming a page will be created)*
+    * [SELMAN AKMAN](Selman's%20Bio)
 * [Meeting Notes](Meeting%20Notes)
     * [Meeting #1](Meeting%20%231)
-* [Templates](Templates)
-* [Useful Documents](Useful%20Documents)
+* [Templates](Templates) *(Assuming a page will be created)*
+* [Useful Documents](Useful%20Documents)  *(Assuming a page will be created)*
+* [Research on Git](Research%20on%20Git)
