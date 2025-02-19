@@ -1,4 +1,4 @@
-### Ömer Faruk Bayram
+### About me
 
 I am Ömer Faruk Bayram, an undergraduate Computer Engineering student at Boğaziçi University. I have a strong interest in software development, algorithms, and system design. My experience spans backend development, and machine learning projects.
 
