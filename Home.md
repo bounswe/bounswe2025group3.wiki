@@ -18,5 +18,5 @@ We are software project development group for the course ["CmpE352 Introduction 
 > * ÖMER FARUK BAYRAM
 > * [SELMAN AKMAN](https://github.com/bounswe/bounswe2025group3/wiki/Selman's-Bio)
 
-### **Projects**
+## **Projects**
 > bounswe2025group3 Project
