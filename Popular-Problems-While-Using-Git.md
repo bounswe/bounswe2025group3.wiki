@@ -4,7 +4,8 @@ Git paves the way towards reaching a software goal with a team, but sometimes we
 ## 1. Permission Denied (Publickey)
 Problem: When attempting to clone or push to a repository, you receive the following error:
 
-```Permission denied (publickey).
+```markdown
+Permission denied (publickey).
 fatal: Could not read from remote repository.```
 
 ### Cause:
