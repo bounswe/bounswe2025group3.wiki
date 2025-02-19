@@ -4,6 +4,7 @@
 - [Ahmet's Bio](Ahmet's-Bio)
 - [Baran's Bio](Baran's-Bio)
 - [Barathan's Bio](Barathan's-Bio)
+- [Berke's Bio](Berke's-Bio)
 - [Caglar's Bio](Caglar's-Bio)
 - [Ege's Bio](Ege's-Bio)
 - [Mehmet Emin's Bio](Mehmet-Emin's-Bio)
