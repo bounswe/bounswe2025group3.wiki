@@ -16,7 +16,7 @@
 - [Meeting #1](Meeting-1)
 
 ## Templates
-
+- [Issue Template](Issue-Template)
 ## Research on Git
 - [What is Git?](What-is-Git)
 - [Advantages of Git](Advantages-of-Git)
