@@ -129,8 +129,9 @@ Problem: You want to discard local changes in your working directory.
    git reset --hard
    ```
  
-#   **Warning:** This will irreversibly discard all uncommitted changes.
-it is needed to make this a header
+**<span style="color:red">Warning:</span>** This will irreversibly discard all uncommitted changes.
+
+
    
 
 ## 6. Untracked Files Preventing Pull
