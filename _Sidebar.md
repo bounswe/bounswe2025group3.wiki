@@ -1,0 +1,28 @@
+# [Home](Home)
+
+## Team Members
+- [Ahmet's Bio](Ahmet's-Bio)
+- [Baran's Bio](Baran's-Bio)
+- [Barathan's Bio](Barathan's-Bio)
+- [Caglar's Bio](Caglar's-Bio)
+- [Ege's Bio](Ege's-Bio)
+- [Mehmet Emin's Bio](Mehmet-Emin's-Bio)
+- [Nilsu's Bio](Nilsu's-Bio)
+- [Selman's Bio](Selman's-Bio)
+- [Taha's Bio](taha's-bio)
+- [Ömer's Bio](Ömer's-Bio)
+
+## Meeting Notes
+- [Meeting #1](Meeting-1)
+
+## Templates
+
+## Research on Git
+- [What is Git?](What-is-Git)
+- [Advantages of Git](Advantages-of-Git)
+- [Git Workflow](Git-Workflow)
+- [Git Commands](Git-Commands)
+- [FAQs on Git](FAQs-on-Git)
+
+## Projects
+- [bounswe2025group3 Project](bounswe2025group3-Project)
