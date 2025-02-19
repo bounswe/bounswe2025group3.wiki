@@ -13,7 +13,7 @@ We are software project development group for the course ["CmpE352 Introduction 
 > * [EGE USLU](https://github.com/bounswe/bounswe2025group3/wiki/Ege's-Bio)
 > * MEHMET ÇAĞLAR KURT
 > * MEHMET EMİN ATAK
-> * MUSTAFA TAHA SÖYLEMEZ
+> * [Mustafa Taha Söylemez](https://github.com/bounswe/bounswe2025group3/wiki/taha's-bio)
 > * NİLSU TÜYSÜZ
 > * ÖMER FARUK BAYRAM
 > * [SELMAN AKMAN](https://github.com/bounswe/bounswe2025group3/wiki/Selman's-Bio)
