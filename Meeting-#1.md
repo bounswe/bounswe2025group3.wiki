@@ -1,6 +1,6 @@
 # Meeting #1 
 
-- **Date/Time:** 19.02.2025
+- **Date/Time:** 19.02.2025 10 pm
 - **Location:** Google Meet
 
 **Participants:**
