@@ -7,7 +7,7 @@ Git is fast because every user has a full local copy of the repository. No need 
 
 Every developer has a backup of the entire project, so even if the main server crashes, you can continue. Plus, you can commit offline, making Git perfect for unreliable networks.
 
-## ### 3. Collaboration 🤝
+## 3. Collaboration 🤝
 
 Teams can work in parallel using branches, review each other’s code, and merge when they are ready. If something goes wrong, rolling back is easy.
 
