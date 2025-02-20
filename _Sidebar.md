@@ -14,7 +14,7 @@
 - [Ömer's Bio](Ömer's-Bio)
 
 ## Meeting Notes
-- [Meeting #1](Meeting-1)
+- [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
 
 ## Templates
 - [Issue Template](Issue-Template)
