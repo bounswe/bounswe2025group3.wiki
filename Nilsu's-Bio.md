@@ -32,4 +32,4 @@ Database & Storage: SQL, Virtual Disk Image Management
 ## 📫 Links
 📩 Email: [nilsutuysuz2@gmail.com](mailto:nilsutuysuz2@gmail.com)
 🌍 GitHub: [https://github.com/nilsutuysuz](https://github.com/nilsutuysuz)
-🔗 LinkedIn: [www.linkedin.com/in/nilsu-tüysüz-574b3b254](www.linkedin.com/in/nilsu-tüysüz-574b3b254)
+🔗 LinkedIn: [www.linkedin.com/in/nilsu-tüysüz-574b3b254](https://www.linkedin.com/in/nilsutuysuz)
