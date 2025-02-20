@@ -20,12 +20,12 @@ We are software project development group for the course ["CmpE352 Introduction 
 
 ## Research on Git
 
-> * What is Git?
+> * [What is Git?](https://github.com/bounswe/bounswe2025group3/wiki/What-is-Git?)
 > * [Advantages of Git](https://github.com/bounswe/bounswe2025group3/wiki/Advantages-of-Git)
 > * [Git Workflow](https://github.com/bounswe/bounswe2025group3/wiki/Git-Workflow)
 > * [Git Commands](https://github.com/bounswe/bounswe2025group3/wiki/Git-Commands)
-> * Git Best Practices
-> * FAQs on Git
+> * [Git Best Practices](https://github.com/bounswe/bounswe2025group3/wiki/Git-Best-Practices)
+> * [FAQs on Git](https://github.com/bounswe/bounswe2025group3/wiki/FAQs-on-Git)
 
 ## **Projects**
 > bounswe2025group3 Project
