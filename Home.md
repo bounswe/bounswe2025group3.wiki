@@ -23,7 +23,7 @@ We are software project development group for the course ["CmpE352 Introduction 
 > * What is Git?
 > * Advantages of Git
 > * Git Workflow
-> * Git Commands
+> * [Git Commands](https://github.com/bounswe/bounswe2025group3/wiki/Git-Commands)
 > * Git Best Practices
 > * FAQs on Git
 
