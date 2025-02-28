@@ -3,10 +3,9 @@
 ## Glossary
 
 - **User**: A person who uses the application.  
-- **Log**: A recorded entry of events or user activities within the system.
+- **Log**: A recorded entry of events or user activities within the system.  
 .  
 .  
-.
 ---
 
 ## 1. Functional Requirements
