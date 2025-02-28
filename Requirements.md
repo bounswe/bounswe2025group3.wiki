@@ -26,7 +26,7 @@
 ..
 
 #### 1.1.4 Forum Requirements
-- **1.1.4.1** Registered users shall be able to share eco-friendly tips in the forum.  
+- 
 ..
 
 #### 1.1.5 User Interaction Requirements ???
