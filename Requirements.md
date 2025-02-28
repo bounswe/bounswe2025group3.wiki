@@ -1,5 +1,3 @@
-# Zero Waste Challenge - Requirements Document
-
 ## Glossary
 
 - **User**: A person who uses the application.  
