@@ -28,8 +28,8 @@
 
 ## Action Items
 
-* Barathan will create the project requirements wiki page where all ideas will be gathered (issue link: https://github.com/bounswe/bounswe2025group3/issues/17)
-* Nilsu will coordinate with the assistant to set up a meeting (issue link: https://github.com/bounswe/bounswe2025group3/issues/16)
+* Barathan will create the project requirements wiki page where all ideas will be gathered [issue link](https://github.com/bounswe/bounswe2025group3/issues/17)
+* Nilsu will coordinate with the assistant to set up a meeting [issue link](https://github.com/bounswe/bounswe2025group3/issues/16)
 * All team members will review the project requirements wiki page and make necessary edits before the next meeting
 
 ## Notes
