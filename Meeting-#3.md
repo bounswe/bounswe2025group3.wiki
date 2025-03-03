@@ -34,6 +34,5 @@
 
 ## Notes
 
-* All team members were present for this meeting
 * The team continues to develop the Zero Waste App concept that was selected in the previous meeting
 * The focus is now on formalizing requirements and creating detailed scenarios for the application
