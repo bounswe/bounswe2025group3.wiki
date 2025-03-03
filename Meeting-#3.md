@@ -4,7 +4,7 @@
 **Participants:**
 
 - [x] Ahmet Okta
-- [] Baran Korkmaz
+- [ ] Baran Korkmaz
 - [x] Barathan Aslan
 - [x] Berke Kartal
 - [x] Ege Uslu
