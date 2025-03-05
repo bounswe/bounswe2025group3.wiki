@@ -17,6 +17,7 @@
 - [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
 - [Meeting #2](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%232)
 - [Meeting #3](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%233)
+- [Meeting #4 (with Assistant)](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%234-(with-Assistant))
 
 ## Templates
 - [Issue Template](Issue-Template)
