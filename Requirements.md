@@ -46,11 +46,11 @@
 1.1.2.7 Account should allow users to add a bio/short description.<br>
 1.1.2.8 Account shall provide an option to delete/inactive/active the account.
 
-### 1.2 Waste Tracking Requirements
+### 1.2 Waste Tracking & Scoring System Requirements
 
 #### 1.2.1 Waste Logging Requirements
 
-1.2.1.1 Users shall be able to manually enter waste details.<br>
+1.2.1.1 Users shall be able to manually log their waste (e.g., “I reduced plastic bottle usage by X amount”).<br>
 1.2.1.2 Waste details shall include "date of disposal" and users shall be able to enter date of disposal.<br>
 1.2.1.3 Waste details shall include "waste category/type (plastic, food, electronic, etc.)" and users shall be able to choose waste category.<br>
 1.2.1.4 Waste details shall include "quantity (weight, volume, or item count)" and users shall be able to choose quantity (scoring system and metrics will be determined according to waste category and quantity details combinedly. we should determine the score of every category&quantity.).<br>
