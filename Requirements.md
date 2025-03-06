@@ -107,7 +107,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.<br>
 1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).<br>
 1.2.4.5 Users shall earn extra points by completing challenges.<br>
-1.2.4.6 System shall allow a maximum of 100 points per challenge.
+1.2.4.6 The scoring system shall incentivize not just the quantity, but regularity of users' waste reduction activities.<br>
+1.2.4.7 System shall allow a maximum of 100 points per challenge.
 
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
 
@@ -165,10 +166,15 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.6.1 Leaderboard Requirements
 
 1.6.1.1 The system shall provide a leaderboard to display rankings based on challenge performance.<br>
-1.6.1.2 The system shall support different leaderboard views: (individual rankings, team rankings etc.).<br>
-1.6.1.3 The system should allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
-1.6.1.4 Team progress shall be displayed on a public leaderboard with filters for institution type, or region.<br>
-1.6.1.5 The scoring system shall incentivize not just the quantity, but regularity of users' waste reduction activities (Bonus 20% points for consistent participation suggested).
+1.6.1.2 The system shall support different leaderboard views according to waste types.<br>
+1.6.1.3 The leaderboard shall be time-based, resetting periodically (e.g., weekly, monthly) while keeping historical records.<br>
+1.6.1.4 The leaderboard shall support multiple categories, including:
+  * Waste types (Plastic, Paper, Batteries, etc.)
+  * City-based rankings
+
+1.6.1.5 The system should allow a global leaderboard, combining all waste types into a single ranking.<br>
+1.6.1.6 The system should allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
+1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.
 
 #### 1.6.2 Data Visualization Requirements
 
@@ -177,9 +183,15 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 1.6.3 Achievements and Rewards Requirements
 
-1.6.3.1 The system shall provide badges or achievements for completing sustainability challenges.<br>
-1.6.3.2 The system shall allow users to earn points for sustainable actions.<br>
-1.6.3.3 The platform shall offer rewards.
+1.6.3.1 The platform shall offer rewards.<br>
+1.6.3.2 A reward system shall be implemented, focusing on motivation rather than monetary prizes.<br>
+1.6.3.3 Rewards should include:
+  * Donations to environmental organizations (“A donation was made to TEMA Foundation” etc.)
+  * Virtual achievements (e.g., “10 trees were planted in your virtual forest”)
+  * Badge collection (e.g., “Your aquarium now has X fish”, “Your forest now has Y trees”)
+
+1.6.3.4 The system shall provide badges or achievements for completing sustainability challenges.<br>
+1.6.3.5 The system shall allow users to earn points for sustainable actions.
 
 ### 1.7 System Requirements
 
