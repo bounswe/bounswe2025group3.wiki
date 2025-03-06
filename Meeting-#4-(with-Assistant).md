@@ -3,24 +3,30 @@
 
 **Participants:**
 
-- [ ] Ahmet Okta
+- [x] Ahmet Okta
 - [ ] Baran Korkmaz
-- [ ] Barathan Aslan
+- [x] Barathan Aslan
 - [ ] Berke Kartal
-- [ ] Ege Uslu
+- [x] Ege Uslu
 - [ ] Mehmet Çağlar Kurt
 - [ ] Mehmet Emin Atak
-- [ ] Mustafa Taha Söylemez
-- [ ] Nilsu Tüysüz
-- [ ] Ömer Faruk Bayram
-- [ ] Selman Akman
+- [x] Mustafa Taha Söylemez
+- [x] Nilsu Tüysüz
+- [x] Ömer Faruk Bayram
+- [x] Selman Akman
 
 ## Agenda
 
 * Reviewing the [Project Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
 
+We have edited the requirements based on the client's ideas. We have answered the elicitation questions as a group and recorded them on the mentioned wiki page.
+
 ## Discussion
 
+We have discussed several aspects such as: waste types, leaderboard structures, challenge types and non-functional requirements. The client let us choose some of these aspects according to our preference.
+
 ## Action Items
+
+We decided on assigning everyone the missing parts such as creating scenarios for every corresponding requirement using the scenario template.
 
 ## Notes
