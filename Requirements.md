@@ -192,7 +192,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 1.6.3.4 The system shall provide badges or achievements for completing sustainability challenges.<br>
 1.6.3.5 The system shall allow users to earn points for sustainable actions.<br>
-1.6.3.6 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.
+1.6.3.6 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.<br>
 1.6.3.7 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
 ### Score-Based Reward System
 
@@ -204,6 +204,23 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | 1,000 - 2,499 | 🌿 Sustainability Hero   | Virtual eco-themed rewards (e.g., tree planted in your name) + Tree planted in real life (e.g., donation to TEMA Foundation) |
 | 2,500 - 4,999 | 🌟 Zero Waste Champion   | Personalized badge + Special in-app privileges (e.g., create exclusive challenges) |
 | 5,000+      | 🌎 Planet Guardian        | Forest expansion (10 virtual trees) + leaderboard recognition + 10 trees planted/donation made in their name |
+
+1.6.3.8 Users should collect badges based on achievements. Badges should be displayed on their profile and leaderboard.<br>
+1.6.3.9 Badge system should be like in the below table:
+### Badge Requirements and Virtual Achievements
+
+| Badge Name             | Requirement                                | Virtual Achievement                     |
+|------------------------|-------------------------------------------|-----------------------------------------|
+| First Step            | Log first waste reduction                 | 🎖 Welcome badge                        |
+| Plastic Buster        | Reduce 10 kg of plastic waste             | 🥤❌ Unlocks a virtual tree             |
+| Paper Saver          | Recycle 20 kg of paper                     | 📄✅ +1 fish in virtual aquarium       |
+| Glass Guardian       | Recycle 10 kg of glass                     | 🏺 +1 tree in virtual forest           |
+| E-Waste Warrior      | Recycle 5 electronic items                 | 💻♻ +1 eco-energy point                |
+| Composting Pro       | Compost 10 kg of organic waste             | 🍎🌱 Virtual garden unlocked           |
+| Battery Buster       | Recycle 10 batteries                       | 🔋 +1 special badge                     |
+| Sustainability Streak | Log waste reduction for **7 consecutive days** | 🔥 Badge + XP boost               |
+| Challenge Champion   | Complete **5 community challenges**        | 🏆 Extra challenge score                |
+| Zero Waste Legend    | Reach **5,000+ score**                     | 🌍💚 Name displayed in "Hall of Fame"  |
 
 ### 1.7 System Requirements
 
