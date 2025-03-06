@@ -171,3 +171,73 @@
 1.7.2.1: The system shall send reminders to users when they are falling behind their goals.
 
 1.7.2.2: The system shall send motivational messages when users achieve milestones.
+
+
+## Scenario 13: User Interacts with the Leaderboard
+
+**User**: Aaron, a 19 year old nature lover with a competitive spirit.
+
+**Want**: Aaron, uses the app a lot and wants to check leaderboard to see top users.
+
+**System Facilitation**:
+1. Aaron opens the app.
+2. Aaron navigates to Leaderboard section.
+3. Aaron applies some filters to check different leaders from different categories.
+4. Aaron uses location based filter to see most active users from his town.
+5. He also checks team rankings from his University.
+6. Lastly, Aaron scrolls to the end of the page and sees the highlighted scorers of the month.
+
+**Relevant Requirements**:
+
+**1.6.1  Leaderboard Requirements**
+
+1.6.1.1 The system shall provide a leaderboard to display rankings based on challenge performance.
+
+1.6.1.2 The system shall support different leaderboard views according to waste types.
+
+1.6.1.3 The leaderboard shall be time-based, resetting periodically (e.g., weekly, monthly) while keeping historical records.
+
+1.6.1.4 The leaderboard shall support multiple categories.
+
+1.6.1.5 The system should allow a global leaderboard, combining all waste types into a single ranking.
+
+1.6.1.6 The system should allow users to filter the leaderboard by timeframe (daily, weekly, monthly).
+
+1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.
+
+1.6.1.8 There should be leaderboard recognition like "top scorers highlighted monthly.".
+
+1.6.1.9 There should be dynamic leaderboards like time-based (monthly, yearly) and category-based (plastic, paper, e-waste, etc.).
+
+*Mockups:* 
+  
+![WhatsApp Image 2025-03-06 at 19 35 28 (1)](https://github.com/user-attachments/assets/e9d86968-3476-49cf-9967-5b3712b7d35a)
+
+
+## Scenario 14: User Tracks Their Activity with Data Visualization
+
+**User**: Alice, a 40-something entrepreneur running a small botanical shop.
+
+**Want**: Alice wants to track her waste reduction progress and activity.
+
+**System Facilitation**:
+1. Alice opens the app.
+2. Alice navigates to the Data Visualization section.
+3. She checks the progress bar, which indicates she has achieved 75% of her monthly waste reduction goal.
+4. Alice opens the pie chart to analyze waste distribution and notices that paper waste makes up the largest portion of her total waste.
+5. She then examines the bar chart, which compares her activity levels over the past 6 months,  She observes a steady increase.
+
+**Relevant Requirements**:
+
+**1.6.2 Data Visualization Requirements**
+
+1.6.2.1 The system shall provide visual progress indicators, such as: progress bars, weekly/monthly charts, percentage of goal completion.
+
+1.6.2.2 The system shall generate progress reports with data visualizations
+
+*Mockups:*  
+  
+![WhatsApp Image 2025-03-06 at 19 35 28](https://github.com/user-attachments/assets/42560589-9808-4921-a0de-f17f1a74fc06)
+
+
+
