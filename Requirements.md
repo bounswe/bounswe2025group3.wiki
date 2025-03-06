@@ -144,7 +144,70 @@
 
 ## 2. Non-Functional Requirements
 
-To be asked to customer
+### 2.1 Performance & Scalability Requirements
+
+#### 2.1.1 Performance Requirements
+
+2.1.1.1 The system shall support at least 10,000 concurrent users without performance degradation.<br>
+2.1.1.2 The response time shall not exceed 2 seconds for 95% of user requests.<br>
+2.1.1.3 The platform shall process waste logging data within 1 second after submission.<br>
+2.1.1.5 The leaderboard updates shall not exceed a delay of 5 seconds after a user logs waste.
+
+#### 2.1.2 Scalability Requirements
+
+2.1.2.1 The system should be able to scale horizontally to support future growth in users and data.<br>
+
+### 2.2 Security & Compliance Requirements
+
+#### 2.2.1 Security Requirements
+
+2.2.1.1 The platform shall use OAuth 2.0 or similar authentication protocols for secure login.<br>
+2.2.1.2 User passwords shall be encrypted using industry-standard encryption methods (e.g., bcrypt, AES-256).<br>
+2.2.1.3 Multi-Factor Authentication (MFA) should be supported for additional security.<br>
+2.2.1.4 The system shall log all authentication attempts and access requests for security monitoring.<br>
+2.2.1.5 The platform shall automatically log out users after 30 minutes of inactivity.
+
+#### 2.2.2 Compliance Requirements
+
+2.2.2.1 The platform shall comply with GDPR/KVKK regulations to ensure user data privacy.<br>
+2.2.2.2 User data shall be anonymized before being used for analytics or research purposes.<br>
+2.2.2.3 The platform shall allow users to request data deletion in compliance with GDPR/KVKK.
+
+### 2.3 Availability & Reliability Requirements
+
+#### 2.3.1 Availability Requirements
+
+2.3.1.1 The system shall maintain at least 99.9% uptime per month.<br>
+2.3.1.2 The system shall provide real-time status updates in case of downtime or maintenance.
+
+#### 2.3.2 Reliability Requirements
+
+2.3.2.1 In case of a system failure, the platform shall recover within 5 minutes using backup servers.<br>
+2.3.2.2 Data backups shall be taken every 12 hours and stored in a secure, redundant location.
+
+### 2.4 Support & Compatibility Requirements
+
+#### 2.4.1 Platform Support Requirements
+
+2.4.1.1 The platform shall be accessible via modern web browsers (Chrome, Firefox, Safari, Edge).<br>
+2.4.1.2 The mobile application shall be available on Android (API level 23+) and iOS (iOS 12+).
+
+#### 2.4.2 Compatibility Requirements
+
+2.4.2.1 The system should have a responsive design, ensuring seamless experience across devices.<br>
+2.4.2.2 The system shall support integration with third-party authentication services (e.g., Google, Apple login).
+
+### 2.5 Usability & User Experience Requirements
+
+#### 2.5.1 Usability Requirements
+
+2.5.1.1 The system shall provide an intuitive UI, ensuring users can complete core actions within 3 clicks.<br>
+2.5.1.2 The onboarding process shall not take longer than 2 minutes for a new user.
+
+#### 2.5.2 Accessibility Requirements
+
+2.5.2.1 The system shall support accessibility standards (WCAG 2.1) for inclusive design.<br>
+2.5.2.2 Users shall receive visual feedback (e.g., animations, progress bars) for their actions.
 
 ## Elicitation Questions
 
