@@ -103,9 +103,9 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | Donating clothes instead of discarding them    | +10 points per donation     | Extends the lifecycle of textiles.    |
 | Repairing electronics instead of replacing them | +20 points per device      | Reduces e-waste generation.           |
 
-1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.
-1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).
-1.2.4.5 Users shall earn extra points by completing challenges.
+1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.<br>
+1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).<br>
+1.2.4.5 Users shall earn extra points by completing challenges.<br>
 1.2.4.6 System shall allow a maximum of 100 points per challenge.
 
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
