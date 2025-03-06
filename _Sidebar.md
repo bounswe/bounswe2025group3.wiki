@@ -21,6 +21,7 @@
 
 ## Templates
 - [Issue Template](Issue-Template)
+- [Scenario Template](Scenario-Template)
 ## Research on Git
 - [What is Git?](What-is-Git)
 - [Advantages of Git](Advantages-of-Git)
