@@ -27,7 +27,7 @@
 
 1.1.1.11: Users shall have the ability to reset their passwords.
 
-2. Waste Tracking & Scoring System Requirements
+**2. Waste Tracking & Scoring System Requirements**
 
 1.2.1.1 - 1.2.1.6: Users shall be able to manually log their plastic waste daily, categorize it, input the quantity, and optionally upload images.
 
@@ -37,25 +37,25 @@
 
 1.2.4.1 - 1.2.4.7: The scoring system shall calculate a reduction percentage and award points for reducing waste.
 
-3. Goal Setting and Achieving Waste Reduction Requirements
+**3. Goal Setting and Achieving Waste Reduction Requirements**
 
 1.3.1.1 - 1.3.1.4: Users shall be able to set a personal goal (e.g., "Reduce plastic waste by 30% in 3 months"), update it, and track progress.
 
 1.3.2.1 - 1.3.2.2: The system shall compare current progress with past performance and display it via charts.
 
-4. Tips and Recommendations Requirements
+**4. Tips and Recommendations Requirements**
 
 1.4.1.1 - 1.4.1.8: Users shall be able to access a database of sustainability tips and save/share them.
 
 1.4.2.1 - 1.4.2.3: The system shall provide personalized recommendations (e.g., eco-friendly products like reusable bottles).
 
-5. Challenge and Activity Tracking Requirements
+**5. Challenge and Activity Tracking Requirements**
 
 1.5.1.1 - 1.5.1.12: Users shall be able to join the "Plastic-Free Week Challenge," track progress, and participate in leaderboards.
 
 1.5.2.1 - 1.5.2.2: The system may integrate with activity tracking APIs if needed.
 
-6. Leaderboard, Data Visualization, Achievements & Rewards Requirements
+**6. Leaderboard, Data Visualization, Achievements & Rewards Requirements**
 
 1.6.1.1 - 1.6.1.9: Users shall see their rank on a university leaderboard.
 
@@ -63,7 +63,7 @@
 
 1.6.3.1 - 1.6.3.11: Users shall earn a "Plastic Reducer" badge for meeting the 30% reduction goal.
 
-7. Notification Requirements
+**7. Notification Requirements**
 
 1.7.2.1 - 1.7.2.2: Users shall receive motivational notifications and reminders.
 
