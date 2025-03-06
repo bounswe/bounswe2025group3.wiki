@@ -31,3 +31,4 @@
 7. By implementing these tips, they reduce their food waste by 40% in the following week.
 8. The app awards them "Most Improved Family" badge, moving them up in the challenge rankings.
 9. After the challenge ends, the app shows them their total waste reduction (75 kg) and suggests new sustainable habits to maintain their progress.
+**Relevant Requirements**:
