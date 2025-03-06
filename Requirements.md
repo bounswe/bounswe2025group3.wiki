@@ -2,15 +2,15 @@
 
 ## Glossary
 
-**Admin**: The application owner who manages user accounts, settings, and platform-wide configurations.<br>
 **Achievement**: A virtual reward or recognition given to users for completing specific sustainability milestones.<br>
+**Admin**: The application owner who manages user accounts, settings, and platform-wide configurations.<br>
 **Badge**: Digital awards given to users for achieving sustainability milestones.<br>
 **Challenge**: A time-limited competition, focused on waste reduction goals, that users can join or create to reduce waste collectively.<br>
 **Community Challenge**: A challenge where multiple users participate to achieve a shared waste reduction goal.<br>
 **Dashboard**: A user interface displaying progress, waste logs, goals, and achievements.<br>
 **Data Visualization**: Graphs, charts, and reports that display waste reduction trends and performance.<br>
-**Eco-Friendly Product**: A sustainable alternative to commonly used items that generate waste.<br>
 **Eco-Forest**: A virtual representation of trees users earn by completing sustainability actions.<br>
+**Eco-Friendly Product**: A sustainable alternative to commonly used items that generate waste.<br>
 **Goal**: A target set by users to reduce waste in a specific category within a timeframe.<br>
 **Google Fit Integration**: A feature allowing waste tracking and sustainable activity monitoring via Google Fit.<br>
 **Leaderboard**: A ranking system displaying top users based on their waste reduction scores and achievements.<br>
