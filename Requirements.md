@@ -2,16 +2,36 @@
 
 ## Glossary
 
-**User**: A person who uses the Zero Waste Challenge application.  
-**Registered User**: A user who has created an account on the application.  
-**Waste Tracking**: The process of logging and monitoring waste produced by users.  
-**Challenge**: A time-limited competition focused on waste reduction goals.  
-**Leaderboard**: A ranking system displaying users based on their waste reduction achievements.  
-**Sustainable Action**: Any action that contributes to waste reduction or environmental conservation.  
-**Waste Category**: Classification of waste items (plastic, glass, organic, etc.).  
-**Goal**: A target set by users to reduce waste in a specific category within a timeframe.  
-**Eco-friendly Product**: Products that are designed to have minimal negative impact on the environment.  
-**Badge**: Digital awards given to users for achieving sustainability milestones.  
+**Admin**: The application owner who manages user accounts, settings, and platform-wide configurations.<br>
+**Achievement**: A virtual reward or recognition given to users for completing specific sustainability milestones.<br>
+**Badge**: Digital awards given to users for achieving sustainability milestones.<br>
+**Challenge**: A time-limited competition, focused on waste reduction goals, that users can join or create to reduce waste collectively.<br>
+**Community Challenge**: A challenge where multiple users participate to achieve a shared waste reduction goal.<br>
+**Dashboard**: A user interface displaying progress, waste logs, goals, and achievements.<br>
+**Data Visualization**: Graphs, charts, and reports that display waste reduction trends and performance.<br>
+**Eco-Friendly Product**: A sustainable alternative to commonly used items that generate waste.<br>
+**Eco-Forest**: A virtual representation of trees users earn by completing sustainability actions.<br>
+**Goal**: A target set by users to reduce waste in a specific category within a timeframe.<br>
+**Google Fit Integration**: A feature allowing waste tracking and sustainable activity monitoring via Google Fit.<br>
+**Leaderboard**: A ranking system displaying top users based on their waste reduction scores and achievements.<br>
+**Location Tracking**: A feature that allows users to log waste disposal locations at the city and country level.<br>
+**Moderator**: A user with permissions to review and manage flagged content and enforce platform guidelines.<br>
+**Non-Recyclable Waste**: Waste that cannot be processed into new materials, often sent to landfills.<br>
+**Notification**: Alerts sent to users about achievements, updates, or reminders within the application.<br>
+**Profile**: A user’s personal account containing their username, achievements, and activity history.<br>
+**Recyclable Waste**: Waste materials that can be processed and reused, such as paper, glass, and metal.<br>
+**Registered User**: A user who has created an account on the application.<br>
+**Reward System**: A point-based system that encourages users to engage in sustainable actions.<br>
+**Scoring System**: A mechanism that assigns points based on waste reduction activities.<br>
+**Sustainable Action**: Any action that contributes to waste reduction or environmental conservation.<br>
+**Sustainability Streak**: Consecutive days of waste reduction activity, leading to additional points or rewards.<br>
+**Team Challenge**: A challenge where users form groups to collectively achieve sustainability goals.<br>
+**Tip**: A sustainability recommendation provided by the system to help users reduce waste.<br>
+**User**: A person who uses the Zero Waste Challenge application to track waste and participate in challenges.<br>
+**Username**: A unique identifier used to log in and interact within the application.<br>
+**Virtual Rewards**: Digital achievements such as trees, badges, or aquarium elements that reflect a user’s progress.<br>
+**Waste Category/Type**: Classification of waste items (plastic, glass, organic, etc.).<br>
+**Waste Tracking**: The process of logging and monitoring waste produced by users.
 
 ## 1. Functional Requirements
 
