@@ -30,4 +30,6 @@ We are software project development group for the course ["CmpE352 Introduction 
 ## **Projects**
 > bounswe2025group3 Project
 > * [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
+> * [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
 > * [Scenarios](https://github.com/bounswe/bounswe2025group3/wiki/Scenarios)
+
