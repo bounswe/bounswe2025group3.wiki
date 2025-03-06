@@ -45,6 +45,7 @@
 1.1.2.6 Account should have name and surname fields.<br>
 1.1.2.7 Account should allow users to add a bio/short description.<br>
 1.1.2.8 Account shall provide an option to delete/inactive/active the account.
+1.1.2.9 The system should be location-based, and it shall store user location at the city and country level.
 
 ### 1.2 Waste Tracking & Scoring System Requirements
 
@@ -60,7 +61,7 @@
 #### 1.2.2 Waste Tracking System Requirements
 
 1.2.2.1 The system shall categorize waste into the waste categories.<br>
-1.2.2.2 The system shall include waste categories like recyclable waste (plastic (bottles etc.), paper (newspapers, books etc.), glass (bottles, jars etc.), metal (cans, aluminum foil) etc.), organic waste (food scraps (fruits, vegetables, leftovers etc. ), yard waste compostable materials (leaves, grass etc.)), hazardous waste (electronics (old phones, old computers etc.), batteries (batteries, chargers etc.), medical waste (expired medicine, syringes etc.), chemicals (paint, cleaning supplies etc.)), non-recyclable waste (mixed waste, non-recyclable plastics).<br>
+1.2.2.2 The system shall include waste categories like recyclable waste (plastic (bottles etc.), paper (newspapers, books etc.), glass (bottles, jars etc.), metal (cans, aluminum foil) etc.), organic waste (food scraps (fruits, vegetables, leftovers etc. ), used oil, clothing waste, yard waste compostable materials (leaves, grass etc.)), hazardous waste (electronics (old phones, old computers etc.), batteries (batteries, chargers etc.), medical waste (expired medicine, syringes etc.), chemicals (paint, cleaning supplies etc.)), non-recyclable waste (mixed waste, non-recyclable plastics).<br>
 1.2.2.3 The system should allow users to request custom waste categories based on their needs and admin should categorize this waste and admin should determine scoring and metrics of this waste.<br>
 1.2.2.4 The system shall keep track of waste logs and update the user goals accordingly.
 
@@ -68,6 +69,28 @@
 
 1.2.3.1 The system should provide suggested actions to help users reduce their waste based on logged waste data.<br>
 1.2.3.2 The system should link waste reduction suggestions to relevant community challenges, eco-friendly product recommendations as alternatives.
+
+#### 1.2.4 Scoring System Requirements
+
+1.2.4.1 The system shall calculate an average waste reduction score based on different waste types.<br>
+1.2.4.2 Draft scoring system should be like in below table:
+
+| Waste Category         | Subcategory                               | Approximate Unit of Measurement | Score per Unit | Rationale |
+|------------------------|------------------------------------------|---------------------------------|---------------|-----------|
+| **Recyclable Waste**   | Plastic (bottles, packaging, etc.)       | 1 kg                            | 10 points     | Reducing plastic waste prevents long-term pollution and wildlife harm. |
+|                        | Paper (newspapers, books, etc.)          | 1 kg                            | 5 points      | Saves trees and reduces deforestation impact. |
+|                        | Glass (bottles, jars, etc.)              | 1 kg                            | 8 points      | 100% recyclable but energy-intensive. |
+|                        | Metal (cans, aluminum foil, etc.)        | 1 kg                            | 12 points     | High recyclability but requires energy for processing. |
+| **Organic Waste**      | Food Scraps (fruits, vegetables, leftovers) | 1 kg                            | 6 points      | Composting reduces methane emissions from landfills. |
+|                        | Yard Waste (leaves, grass, etc.)         | 1 kg                            | 5 points      | Can be composted into nutrient-rich soil. |
+| **Used Cooking Oil**   |                                          | 1 liter                         | 15 points     | Pollutes water sources and damages ecosystems. |
+| **Clothing Waste**     |                                          | 1 kg                            | 8 points      | Textile waste contributes significantly to landfill pollution. |
+| **Hazardous Waste**    | Electronics (old phones, computers, etc.) | 1 small item                    | 20 points     | Contains toxic materials, hard to recycle. |
+|                        | Electronics (laptops, TVs, large devices) | 1 large item                    | 50 points     | Requires specialized recycling processes. |
+|                        | Batteries (single-use & rechargeable)    | 1 battery                        | 25 points     | Heavy metals can contaminate soil and water. |
+|                        | Medical Waste (expired medicine, syringes) | 1 kg                            | 30 points     | Hazardous if disposed of improperly. |
+|                        | Chemicals (paint, cleaning supplies)     | 1 liter                         | 35 points     | Can release toxic fumes or contaminate water. |
+| **Non-Recyclable Waste** | Mixed Waste (non-recyclable plastics, contaminated items) | 1 kg                            | 3 points      | Landfill-bound, lowest environmental value. |
 
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
 
