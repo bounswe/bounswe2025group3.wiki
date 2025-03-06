@@ -17,7 +17,7 @@
 
 **Relevant Requirements**:
 
-1. User & Account Requirements
+**1. User & Account Requirements**
 
 1.1.2.1 - 1.1.2.9: Users shall be able to create an account, log in, and store their personal information such as username, email, and location.
 
