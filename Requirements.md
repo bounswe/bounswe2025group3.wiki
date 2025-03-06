@@ -151,7 +151,7 @@
 2.1.1.1 The system shall support at least 10,000 concurrent users without performance degradation.<br>
 2.1.1.2 The response time shall not exceed 2 seconds for 95% of user requests.<br>
 2.1.1.3 The platform shall process waste logging data within 1 second after submission.<br>
-2.1.1.5 The leaderboard updates shall not exceed a delay of 5 seconds after a user logs waste.
+2.1.1.4 The leaderboard updates shall not exceed a delay of 5 seconds after a user logs waste.
 
 #### 2.1.2 Scalability Requirements
 
