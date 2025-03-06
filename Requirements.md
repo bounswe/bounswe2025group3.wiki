@@ -19,22 +19,32 @@
 
 #### 1.1.1 User Requirements
 
-1.1.1.1 There should be admin and general user roles in the platform.<br>
+1.1.1.1 There shall be 3 user roles in the platform:
+  * Admin: Application owner<br>
+  * User: Regular user who interacts with the platform<br>
+  * Moderator: Reviews flagged content when inappropriate actions are reported
+
 1.1.1.2 Users shall be able to create an account.<br>
 1.1.1.3 Users shall be able to sign up and log in (with username and/or email, password).<br>
 1.1.1.4 Users shall be able to display their profiles.<br>
-1.1.1.5 Users shall be able to enable or disable notifications.
-
+1.1.1.5 Users shall be able to enable or disable notifications.<br>
+1.1.1.6 Users shall log in using a username (which must be unique). Other users shall be able to see their username.<br>
+1.1.1.7 Users shall be able to set their own passwords with no strict complexity rules.<br>
+1.1.1.8 Users shall have a profile picture.<br>
+1.1.1.9 Users shall be able to log in via email.<br>
+1.1.1.10 Users should be able to log in via Google (optional).<br>
+1.1.1.11 Users shall be able to reset their password ("Forgot Password" feature).
 
 #### 1.1.2 Account Management Requirements
 
 1.1.2.1 Account shall be able to keep user name.<br>
 1.1.2.2 Account shall be able to keep e-mail address for login and notifications.<br>
 1.1.2.3 Account shall store a password.<br>
-1.1.2.4 Account should be able to store the user's location.<br>
-1.1.2.5 Account should allow users to upload a profile picture.<br>
-1.1.2.6 Account should allow users to add a bio/short description.<br>
-1.1.2.7 Account shall provide an option to delete/inactive/active the account.
+1.1.2.4 Account shall be able to store the user's location.<br>
+1.1.2.5 Account shall allow users to upload a profile picture.<br>
+1.1.2.6 Account should have name and surname fields.<br>
+1.1.2.7 Account should allow users to add a bio/short description.<br>
+1.1.2.8 Account shall provide an option to delete/inactive/active the account.
 
 ### 1.2 Waste Tracking Requirements
 
