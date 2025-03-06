@@ -232,7 +232,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | Challenge Champion   | Complete **5 community challenges**        | 🏆 Extra challenge score                |
 | Zero Waste Legend    | Reach **5,000+ score**                     | 🌍💚 Name displayed in "Hall of Fame"  |
 
-### 1.7 System Requirements
+### 1.7 Other System Requirements
 
 #### 1.7.1 Authentication Requirements
 
