@@ -47,6 +47,25 @@
 1.1.2.8 Account shall provide an option to delete/inactive/active the account.
 1.1.2.9 The system should be location-based, and it shall store user location at the city and country level.
 
+#### 1.1.3 Admin Requirements
+
+1.1.3.1 Admin shall have full access to all user accounts and platform settings.<br>
+1.1.3.2 Admin shall be able to create, edit, and delete user accounts.<br>
+1.1.3.3 Admin shall be able to assign or remove moderator roles.<br>
+1.1.3.4 Admin shall be able to review and manage reported content.<br>
+1.1.3.5 Admin shall be able to disable or suspend accounts violating policies.<br>
+1.1.3.6 Admin shall have access to platform analytics and user activity logs.<br>
+1.1.3.7 Admin shall be able to modify platform-wide settings and configurations.<br>
+1.1.3.8 Admin shall be able to send notifications or announcements to all users.
+
+#### 1.1.4 Moderator Requirements
+
+1.1.4.1 Moderator shall be able to review and manage flagged content.<br>
+1.1.4.2 Moderator shall be able to warn, suspend, or ban users based on violations.<br>
+1.1.4.3 Moderator shall be able to escalate critical issues to the Admin.<br>
+1.1.4.4 Moderator shall have access to reported user activity logs.<br>
+1.1.4.5 Moderator shall be able to communicate with users regarding content violations.
+
 ### 1.2 Waste Tracking & Scoring System Requirements
 
 #### 1.2.1 Waste Logging Requirements
