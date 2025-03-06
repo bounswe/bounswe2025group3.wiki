@@ -191,7 +191,19 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
   * Badge collection (e.g., “Your aquarium now has X fish”, “Your forest now has Y trees”)
 
 1.6.3.4 The system shall provide badges or achievements for completing sustainability challenges.<br>
-1.6.3.5 The system shall allow users to earn points for sustainable actions.
+1.6.3.5 The system shall allow users to earn points for sustainable actions.<br>
+1.6.3.6 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.
+1.6.3.7 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
+### Score Tiers and Rewards
+
+| Score Range   | Tier Name                 | Rewards & Incentives  |
+|--------------|---------------------------|-----------------------|
+| 0 - 99      | 🌱 Eco Explorer            | Welcome badge + beginner sustainability tips |
+| 100 - 499   | 🍃 Green Starter           | Unlock first virtual tree in their eco-forest + digital certificate + community challenge access |
+| 500 - 999   | 🌍 Eco Advocate            | Unlock profile badge + Aquarium unlocks (1 virtual fish added) + name on sustainability leaderboard |
+| 1,000 - 2,499 | 🌿 Sustainability Hero   | Virtual eco-themed rewards (e.g., tree planted in your name) + Tree planted in real life (e.g., donation to TEMA Foundation) |
+| 2,500 - 4,999 | 🌟 Zero Waste Champion   | Personalized badge + Special in-app privileges (e.g., create exclusive challenges) |
+| 5,000+      | 🌎 Planet Guardian        | Forest expansion (10 virtual trees) + leaderboard recognition + 10 trees planted/donation made in their name |
 
 ### 1.7 System Requirements
 
