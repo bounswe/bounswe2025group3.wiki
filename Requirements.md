@@ -194,7 +194,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.6.3.5 The system shall allow users to earn points for sustainable actions.<br>
 1.6.3.6 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.
 1.6.3.7 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
-### Score Tiers and Rewards
+### Score-Based Reward System
 
 | Score Range   | Tier Name                 | Rewards & Incentives  |
 |--------------|---------------------------|-----------------------|
