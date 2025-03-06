@@ -96,8 +96,6 @@
 
 To encourage waste prevention, users can earn extra points for actions beyond just logging waste:
 
-# Bonus Points for Sustainable Actions
-
 | Sustainable Action                                      | Bonus Points               | Rationale                              |
 |--------------------------------------------------------|----------------------------|----------------------------------------|
 | Using a reusable water bottle instead of plastic      | +5 points per week         | Reduces single-use plastic waste.     |
