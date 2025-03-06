@@ -12,7 +12,7 @@
 - [ ] Mehmet Emin Atak
 - [x] Mustafa Taha Söylemez
 - [x] Nilsu Tüysüz
-- [x] Ömer Faruk Bayram
+- [ ] Ömer Faruk Bayram
 - [x] Selman Akman
 
 ## Agenda
