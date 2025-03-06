@@ -92,6 +92,17 @@
 |                        | Chemicals (paint, cleaning supplies)     | 1 liter                         | 35 points     | Can release toxic fumes or contaminate water. |
 | **Non-Recyclable Waste** | Mixed Waste (non-recyclable plastics, contaminated items) | 1 kg                            | 3 points      | Landfill-bound, lowest environmental value. |
 
+### Bonus Points for Sustainable Actions
+
+To encourage waste prevention, users can earn extra points for actions beyond just logging waste:
+
+| Sustainable Action                              | Bonus Points               | Rationale                              |
+|------------------------------------------------|----------------------------|----------------------------------------|
+| Using a reusable water bottle instead of plastic | +5 points per week         | Reduces single-use plastic waste.     |
+| Using a cloth bag instead of plastic bags      | +2 points per shopping trip | Prevents unnecessary plastic use.     |
+| Donating clothes instead of discarding them    | +10 points per donation     | Extends the lifecycle of textiles.    |
+| Repairing electronics instead of replacing them | +20 points per device      | Reduces e-waste generation.           |
+
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
 
 #### 1.3.1 Goal Setting Requirements
