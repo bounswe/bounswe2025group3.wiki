@@ -34,3 +34,5 @@
 - [bounswe2025group3 Project](bounswe2025group3-Project)
 ## Project Resources
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
+- [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
+- [Scenarios](https://github.com/bounswe/bounswe2025group3/wiki/Scenarios)
