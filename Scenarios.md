@@ -23,10 +23,6 @@
 
 1.1.1.5: Users shall have the ability to enable or disable notifications.
 
-1.1.1.8: Users shall be able to upload a profile picture.
-
-1.1.1.11: Users shall have the ability to reset their passwords.
-
 **2. Waste Tracking & Scoring System Requirements**
 
 1.2.1.1 - 1.2.1.6: Users shall be able to manually log their plastic waste daily, categorize it, input the quantity, and optionally upload images.
@@ -52,8 +48,6 @@
 **5. Challenge and Activity Tracking Requirements**
 
 1.5.1.1 - 1.5.1.12: Users shall be able to join the "Plastic-Free Week Challenge," track progress, and participate in leaderboards.
-
-1.5.2.1 - 1.5.2.2: The system may integrate with activity tracking APIs if needed.
 
 **6. Leaderboard, Data Visualization, Achievements & Rewards Requirements**
 
@@ -85,3 +79,4 @@
 9. After the challenge ends, the app shows them their total waste reduction (75 kg) and suggests new sustainable habits to maintain their progress.
 
 **Relevant Requirements**:
+
