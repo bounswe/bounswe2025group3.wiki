@@ -219,51 +219,6 @@
 2.5.2.1 The system shall support accessibility standards (WCAG 2.1) for inclusive design.<br>
 2.5.2.2 Users shall receive visual feedback (e.g., animations, progress bars) for their actions.
 
-## Elicitation Questions
 
-The following questions need further clarification:
-
-1. What user roles the platform will have (general users, admins, moderators etc.)? And what differences will be among them?
-Admin,Users,Moderators(examines reported cancelled comments)
-
-2. What are the attributes of a regular user profile? Is real name and surname necessary? Should user name be unique? Will there be an option for profile photo?
-No need to have name,surname could be anonymous, usernames are unique,profile picture option
-3. Should users be able to sign up with email, social media or with any other info?
-     -email field required , forgot my password
-4. Should there be minimum security requirements for password? what are they?
-     -we could decide min characters,secure
-5. Should account keep user location? will there be location-based challenges (neighborhood, city, school/university, workplace etc.)?
-     -manual entry for location 
-6. What waste categories should be supported for tracking?
-  -plastic paper battery medicine waste, oil
-7. How should we remind or motivate users log their waste, and what methods should be available for logging (manual entry, barcode scan, etc.)?
--manual entry of waste for most popular waste types, accumulating the badges and the good deed amount
-8. How should leaderboards be like?
-    -with periodic resets every type of waste has its own leaderboard for each city ,rewarded with badge
-9. What should be in visual progress reports?
-     -pie charts on types of wastes reduced monthly,bar charts on different months
-10. How can we ensure fairness in competitions (what if the data is not provable/hard to prove)?
-   * Maybe we can use steps from health apps to monitor or logs from local donation centers (then what is the geographical scale of this?)
-   * Maybe we can create physical pop-up competitions as well
-11. What info should we get and protect from the user for waste tracking and competition results?
-11. What are the most efficient ads for eco-friendly recommendations?
-13. Which metric(s) resonate most with users? Should they toggle between options (CO2 vs. water)?
-14. How much accuracy is enough?
-15. How should the system balance weight between quantity and regularity? (e.g., 80% quantity, 20% regularity)
-16. How to prevent users from logging trivial actions just to maintain streaks?
-17. Who is responsible for opening such groups?
-18. How will participation be permitted?
-19. Are we responsible for checking accuracy and honesty?
-20. Will there be a products tab? Are other users able to see another specific user's recommendations?
-21. Are they going to be basic graphs and charts?
-22. What will these leaderboards be based on?
-23. Are those challenges in daily, weekly or monthly basis?
--challenges created by users, creating a challenge :what type of waste,for how long,participants but challange points are fixed
-24. Is the ranking system based on an XP-like points or a real quantity?
-25. Should users be able to exchange points for real-world rewards? If so, what kind of rewards?
-26. Will there be marketplace or system where users can "spend" points on tangible rewards?
-- we donated this much accounting for your recycle
-27. Scoring system and metrics will be determined according to waste category and quantity details combinedly. How we should determine the score of every category&quantity?
-28. What are the non-functional requirements the customer wants?
 
 
