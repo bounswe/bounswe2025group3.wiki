@@ -154,7 +154,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.5.1.5 Users shall be able to exit a challenge before it ends.<br>
 1.5.1.6 Users shall form or join teams (e.g., "Istanbul University") to participate in group challenges.<br>
 1.5.1.7 The system should allow organizations, schools, or businesses to create and manage group challenges.<br>
-1.5.1.8 The system should encourage friendly competition by allowing users to challenge friends.
+1.5.1.8 The system should encourage friendly competition by allowing users to challenge friends.<br>
+1.5.1.9 Users shall be able to create sustainability challenges that others can join.<br>
+1.5.1.10 Challenges shall have a defined duration (e.g., “Recycle X amount of plastic in the next 30 days”).<br>
+1.5.1.11 Participants who complete a challenge shall earn extra challenge points.<br>
+1.5.1.12 The challenge creator shall not be able to set arbitrary challenge points (to prevent abuse, e.g., creating a 1 million-point challenge).
 
 #### 1.5.2 Activity Tracking Requirements
 
@@ -174,12 +178,16 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 1.6.1.5 The system should allow a global leaderboard, combining all waste types into a single ranking.<br>
 1.6.1.6 The system should allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
-1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.
+1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.<br>
+1.6.1.8 There should be leaderboard recognition like "top scorers highlighted monthly.".<br>
+1.6.1.9 There should be dynamic leaderboards like time-based (monthly, yearly) and category-based (plastic, paper, e-waste, etc.).
 
 #### 1.6.2 Data Visualization Requirements
 
 1.6.2.1 The system shall provide visual progress indicators, such as: progress bars, weekly/monthly charts, percentage of goal completion.<br>
-1.6.2.2 The system shall develop weekly reports that demonstrate changes of actions like increasing or decreasing in recession.
+1.6.2.2 The system shall generate progress reports with data visualizations, including:
+  * Pie charts to show waste distribution by type for category-based breakdown (Plastic: 20%, Paper: 30%, Battery: 10% etc.)
+  * Bar charts to show waste trends over time for time-based tracking (January, February, March comparison, January vs. February waste reduction etc.)<br>
 
 #### 1.6.3 Achievements and Rewards Requirements
 
@@ -190,10 +198,12 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
   * Virtual achievements (e.g., “10 trees were planted in your virtual forest”)
   * Badge collection (e.g., “Your aquarium now has X fish”, “Your forest now has Y trees”)
 
-1.6.3.4 The system shall provide badges or achievements for completing sustainability challenges.<br>
-1.6.3.5 The system shall allow users to earn points for sustainable actions.<br>
-1.6.3.6 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.<br>
-1.6.3.7 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
+1.6.3.4 There should be Virtual Rewards like "Users build a virtual eco-world (e.g., “Your forest now has 10 trees”)".<br>
+1.6.3.5 The system shall provide badges or achievements for completing sustainability challenges.<br>
+1.6.3.6 The system shall allow users to earn points for sustainable actions.<br>
+1.6.3.7 There should be collaborative goal rewards (Teams can unlock collective rewards (e.g., “Your group saved 1,000 kg of waste—special badge unlocked!”) etc.).<br>
+1.6.3.8 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.<br>
+1.6.3.9 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
 ### Score-Based Reward System
 
 | Score Range   | Tier Name                 | Rewards & Incentives  |
@@ -205,8 +215,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | 2,500 - 4,999 | 🌟 Zero Waste Champion   | Personalized badge + Special in-app privileges (e.g., create exclusive challenges) |
 | 5,000+      | 🌎 Planet Guardian        | Forest expansion (10 virtual trees) + leaderboard recognition + 10 trees planted/donation made in their name |
 
-1.6.3.8 Users should collect badges based on achievements. Badges should be displayed on their profile and leaderboard.<br>
-1.6.3.9 Badge system should be like in the below table:
+1.6.3.10 Users should collect badges based on achievements. Badges should be displayed on their profile and leaderboard.<br>
+1.6.3.11 Badge system should be like in the below table:
 ### Badge Requirements and Virtual Achievements
 
 | Badge Name             | Requirement                                | Virtual Achievement                     |
