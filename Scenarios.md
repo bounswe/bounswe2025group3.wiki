@@ -15,6 +15,8 @@
 7. Maya joins the challenge and sees her rank on the university leaderboard as she reduces her plastic use.
 8. At the end of three months, Maya receives a "Plastic Reducer" badge for meeting her 30% reduction goal.
 
+**Relevant Requirements**:
+
 ## Scenario 2: Family Competing in Community Challenge
 
 **User**: The Rodriguez family (parents and two children) wanting to reduce household waste
@@ -31,4 +33,5 @@
 7. By implementing these tips, they reduce their food waste by 40% in the following week.
 8. The app awards them "Most Improved Family" badge, moving them up in the challenge rankings.
 9. After the challenge ends, the app shows them their total waste reduction (75 kg) and suggests new sustainable habits to maintain their progress.
+
 **Relevant Requirements**:
