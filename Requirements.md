@@ -96,12 +96,15 @@
 
 To encourage waste prevention, users can earn extra points for actions beyond just logging waste:
 
-| Sustainable Action                              | Bonus Points               | Rationale                              |
-|------------------------------------------------|----------------------------|----------------------------------------|
-| Using a reusable water bottle instead of plastic | +5 points per week         | Reduces single-use plastic waste.     |
-| Using a cloth bag instead of plastic bags      | +2 points per shopping trip | Prevents unnecessary plastic use.     |
-| Donating clothes instead of discarding them    | +10 points per donation     | Extends the lifecycle of textiles.    |
-| Repairing electronics instead of replacing them | +20 points per device      | Reduces e-waste generation.           |
+# Bonus Points for Sustainable Actions
+
+| Sustainable Action                                      | Bonus Points               | Rationale                              |
+|--------------------------------------------------------|----------------------------|----------------------------------------|
+| Using a reusable water bottle instead of plastic      | +5 points per week         | Reduces single-use plastic waste.     |
+| Using a cloth bag instead of plastic bags             | +2 points per shopping trip | Prevents unnecessary plastic waste.   |
+| Donating clothes instead of discarding them          | +10 points per donation     | Extends the lifecycle of textiles.    |
+| Repairing electronics instead of replacing them       | +20 points per device      | Reduces e-waste generation.           |
+| Composting organic waste instead of throwing it away  | +10 points per composting action | Reduces methane emissions.    |
 
 1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.<br>
 1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).<br>
