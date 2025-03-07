@@ -173,7 +173,7 @@
 1.7.2.2: The system shall send motivational messages when users achieve milestones.
 
 
-## Scenario 9: User Looks For The Most Recommended Products
+## Scenario 9: Market Research on Sustainability Solutions & Products
 
 **User**: Birsel, a 42 year-old sustainability team manager for a top tier cleaning products company. 
 
