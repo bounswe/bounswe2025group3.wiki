@@ -181,7 +181,7 @@
 
 **System Facilitation**:
 1. Jack opens the app
-2. Jack navigates to the tracking screen (possibly the main screen)
+2. Jack navigates to the tracking screen.
 3. He chooses the plastic type and bottle from the charts easily.
 4. He cannot find the number on the charts with preassigned numbers, so he enters the number himself.
 5. He claims that he threw 7 plastic bottles to a recycle bin instead of a regular garbage bin, which is above his average. The application
@@ -205,7 +205,7 @@ updates the number from his weekly goal and offers increasing the goal since he 
 
 **System Facilitation**:
 1. Karen opens the application.
-2. She navigates to the tracking screen (possibly the main screen).
+2. She navigates to the tracking screen.
 3. At the end of the list of types of waste, there is a new-type-request button, she clicks to it.
 4. She properly writes what's in her mind out. Since she separates the plastic inner surface of her paper cups from the paper outer part,
 she thinks she contributes to the nature more than she could by just throwing the cups to the mixed waste bins. That is why she wants
@@ -213,6 +213,7 @@ her actions to be recognized as a different way of waste reduction.
 5. She also indicates the number of paper cups she bisected and threw to the separate appropriate bins.
 6. An admin evaluates the comment she made and gives a feedback accordingly. If positive, a new category of waste is added to the waste tracking page.
 7. Her goal is updated accordingly.
+
 
 **Relevant Requirements**:
 
@@ -225,6 +226,9 @@ her actions to be recognized as a different way of waste reduction.
 1.2.2.3 The system should allow users to request custom waste categories based on their needs and admin should categorize this waste and admin should determine scoring and metrics of this waste.
 
 1.2.2.4 The system shall keep track of waste logs and update the user goals accordingly.
+*Mockups:*  
+
+![mocupWasteTrack](https://github.com/user-attachments/assets/11de7573-1e1f-4c41-b9f3-10cd96893d54)
 
 ## Scenario 9: Market Research on Sustainability Solutions & Products
 
