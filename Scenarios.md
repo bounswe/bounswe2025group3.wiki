@@ -173,6 +173,38 @@
 1.7.2.2: The system shall send motivational messages when users achieve milestones.
 
 
+## Scenario 9: User Looks For The Most Recommended Products
+
+**User**: Erick, a 42 year-old sustainability team manager for a top tier company. 
+
+**Want**: Erick, aims to see which products users like the most, for market research purposes.
+
+**System Facilitation**:
+1. Erick downloads the app and creates an account.
+2. Erick navigates to recommendations tab. 
+3. Erick looks for eco-friendly alternatives.
+4. Erick goes into community challenges section.
+5. Erick looks for product recommendations. 
+
+**Relevant Requirements**:
+
+**1.1.1 User Requirements**
+
+1.1.1.2 Users shall be able to create an account.
+
+1.1.1.3 Users shall be able to sign up and log in (with username and/or email, password).
+
+1.1.1.6 Users shall log in using a username (which must be unique). Other users shall be able to see their username.
+
+1.1.1.7 Users shall be able to set their own passwords with no strict complexity rules.
+
+**1.4.2 Recommendations Requirements**
+
+1.4.2.2 The system shall provide recommendations for eco-friendly alternatives to common waste-generating products, such as: cloth bags instead of plastic bags etc.
+
+1.4.2.3 The system shall allow users to share eco-friendly product recommendations with friends or in community challenges.
+
+
 ## Scenario 13: User Interacts with the Leaderboard
 
 **User**: Aaron, a 19 year old nature lover with a competitive spirit.
