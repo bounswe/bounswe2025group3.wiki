@@ -226,6 +226,7 @@ her actions to be recognized as a different way of waste reduction.
 1.2.2.3 The system should allow users to request custom waste categories based on their needs and admin should categorize this waste and admin should determine scoring and metrics of this waste.
 
 1.2.2.4 The system shall keep track of waste logs and update the user goals accordingly.
+
 *Mockups:*  
 
 ![mocupWasteTrack](https://github.com/user-attachments/assets/11de7573-1e1f-4c41-b9f3-10cd96893d54)
