@@ -197,7 +197,7 @@ updates the number from his weekly goal and offers increasing the goal since he 
 
 1.2.2.4 The system shall keep track of waste logs and update the user goals accordingly.
 
-## Scenario 5: User wants to enter a new kind of waste
+## Scenario 6: User wants to enter a new kind of waste
 
 **User**: Karen, in her 50's, a retired teacher.
 
