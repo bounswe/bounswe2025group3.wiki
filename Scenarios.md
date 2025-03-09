@@ -231,6 +231,96 @@ her actions to be recognized as a different way of waste reduction.
 
 ![mocupWasteTrack](https://github.com/user-attachments/assets/11de7573-1e1f-4c41-b9f3-10cd96893d54)
 
+## Scenario 7: Individual User Reducing Waste and Participating in Challenges
+
+**User:** Alex, a 30-year-old office worker living in a city with good recycling facilities.
+
+**Want:** Alex wants to reduce their waste, particularly plastic, and participate in challenges to earn extra points.
+
+**System Facilitation:**
+- Alex logs into the Zero Waste Challenge app.
+- Alex sets a personal goal to reduce plastic waste by 50% over the next month.
+- During the month, Alex logs daily waste reduction activities:
+  - Recycles a total of 12 kg of plastic.
+  - Recycles 5 kg of paper.
+  - Uses a reusable water bottle for 20 days.
+- Alex joins the "Plastic Reduction Month" challenge.
+- The system calculates Alex’s score as follows:
+  - *Plastic*: 
+    - Base score from the table: 10 points/kg.
+    - Regional adjustment (good recycling facilities): 10 × 1.2 = 12 points/kg.
+    - 12 kg × 12 points/kg = 144 points.
+    - Since 12 kg > 10 kg, a bonus multiplier of 1.5× applies: 144 × 1.5 = 216 points.
+  - *Paper*: 
+    - Base score: 5 points/kg.
+    - Regional adjustment (less efficient): 5 × 0.8 = 4 points/kg.
+    - 5 kg × 4 points/kg = 20 points.
+  - *Sustainable Action*: 
+    - Using a reusable water bottle: +1 point/day.
+    - 20 days × 1 point/day = 20 points.
+  - *Total Regular Points*: 216 (plastic) + 20 (paper) + 20 (sustainable action) = 256 points.
+  - *Challenge Points*: 
+    - "Plastic Reduction Month" awards 10 points/kg of plastic reduced, capped at 100 points.
+    - 12 kg × 10 = 120, but capped at 100 points.
+  - *Regularity Bonus*: 
+    - Alex logs waste reduction every day for 30 days.
+    - System awards 5 points/day, capped at 100 points/month: 30 × 5 = 150, capped at 100 points.
+  - *Total Score*: 256 (regular) + 100 (challenge) + 100 (regularity) = 456 points.
+- At the end of the month, Alex receives a notification: "Congratulations! You completed the challenge and earned 456 points!" Alex also sees progress toward their goal and any badges earned.
+
+**Relevant Requirements:**
+- 1.2.4.1: Calculates scores for different waste types (plastic, paper).
+- 1.2.4.2: Uses the scoring table (e.g., 10 points/kg for plastic, +1 point/day for reusable bottle).
+- 1.2.4.3: Applies a 1.5× multiplier for 12 kg of plastic (>10 kg).
+- 1.2.4.4: Adjusts scores based on regional factors (1.2× for plastic, 0.8× for paper).
+- 1.2.4.5: Awards extra points for completing the challenge.
+- 1.2.4.6: Incentivizes regularity with a bonus for daily logging.
+- 1.2.4.7: Caps challenge points at 100.
+
+
+## Scenario 8: Team Participating in a Community Challenge
+
+**User:** The "Green Warriors" team, consisting of 5 members from a local community.
+
+**Want:** The team wants to participate in the "Community Cleanup Challenge" to reduce waste collectively and earn team-based rewards.
+
+**System Facilitation:**
+- The team leader creates a team account and invites members.
+- The team joins the "Community Cleanup Challenge," lasting two weeks.
+- During the challenge, members log their waste reduction activities. For example:
+  - *Member 1*: 
+    - Recycles 8 kg of plastic.
+    - Recycles 4 kg of paper.
+    - Uses a cloth bag for shopping 3 times.
+  - *Member 2*: 
+    - Recycles 6 kg of glass.
+    - Recycles 2 kg of metal.
+    - Composts organic waste 5 times.
+  - (Similarly for other members.)
+- The system calculates individual scores. For Member 1 (assuming no regional adjustments for simplicity):
+  - *Plastic*: 8 kg × 10 points/kg = 80 points.
+  - *Paper*: 4 kg × 5 points/kg = 20 points.
+  - *Cloth Bag*: +2 points/trip × 3 trips = 6 points.
+  - *Total Regular Points*: 80 + 20 + 6 = 106 points.
+  - *Regularity Bonus*: 
+    - Logs every day for 14 days.
+    - 5 points/day, capped at 50 points for the challenge period: 14 × 5 = 70, capped at 50 points.
+- The team reduces a total of 40 kg of waste.
+- *Challenge Points*: 
+  - Challenge awards 2 points/kg of team waste reduced, up to 100 points.
+  - 40 kg × 2 points/kg = 80 points.
+  - Each member receives these 80 points.
+- *Total Score for Member 1*: 106 (regular) + 50 (regularity) + 80 (challenge) = 236 points.
+- At the end of the challenge, the team sees their total waste reduction (40 kg) and points earned (80 challenge points per member), and each member views their individual scores.
+
+**Relevant Requirements:**
+- 1.2.4.1: Calculates scores for different waste types (plastic, paper, glass, metal).
+- 1.2.4.2: Uses the scoring table (e.g., 10 points/kg for plastic, +2 points/trip for cloth bag).
+- 1.2.4.5: Awards extra points for completing the challenge.
+- 1.2.4.6: Incentivizes regularity with a bonus for daily logging.
+- 1.2.4.7: Caps challenge points at 100 (80 points is within the limit).
+
+
 ## Scenario 9: Market Research on Sustainability Solutions & Products
 
 **User**: Birsel, a 42 year-old sustainability team manager for a top tier cleaning products company. 
