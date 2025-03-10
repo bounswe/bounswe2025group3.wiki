@@ -1,24 +1,25 @@
-## Scenario 3: User inputs the amount of waste to the application.
+### **Scenario 3: Comparing Waste Reduction Scores**
 
-**User**: Jack, in his 20's, a computer engineer.
+**User:** **Mark**, a **30-year-old software developer** who enjoys friendly competition and tracking progress.
 
-**Want**: Jack wants to track his plastic bottle waste daily and aim for automatically assigned goals.
+**Want:** **Mark wants to compare his waste reduction progress with his friends and see where he ranks in the community leaderboard.**
 
-**System Facilitation**:
-1. Jack opens the app
-2. Jack navigates to the tracking screen.
-3. He chooses the plastic type and bottle from the charts easily.
-4. He cannot find the number on the charts with preassigned numbers, so he enters the number himself.
-5. He claims that he threw 7 plastic bottles to a recycle bin instead of a regular garbage bin, which is above his average. The application
-updates the number from his weekly goal and offers increasing the goal since he exceeded his average.
- 
-**Relevant Requirements**:
+#### **System Facilitation:**
 
-**1.2.2 Waste Tracking System Requirements**
+1. **Mark logs into the Zero Waste Challenge app.**
+2. **He navigates to the Leaderboard section.**
+3. **He sees his waste reduction score and compares it with his friends.**
+4. **He notices that one of his friends has a higher score and clicks on their profile to check their sustainable actions.**
+5. **Mark explores their logged activities and finds new ideas to improve his own waste reduction efforts.**
+6. **He receives a notification that he has unlocked a "Top 10 Recycler" badge for reaching a milestone.**
+7. **Motivated, he shares his progress on social media and challenges his friends to improve their scores.**
+8. **He joins a Community Challenge to further engage with users who are working on similar waste reduction goals.**
+9. **The app sends him a weekly waste reduction summary, showing his trends and areas for improvement.**
+10. **Mark earns additional points for completing challenges and maintaining a sustainability streak.**
 
-1.2.2.1 The system shall categorize waste into the waste categories.
+#### **Relevant Requirements:**
 
-1.2.2.2 The system shall include waste categories like recyclable waste (plastic (bottles etc.), paper (newspapers, books etc.), glass (bottles, jars etc.), metal (cans, aluminum foil) etc.), organic waste (food scraps (fruits, vegetables, leftovers etc. ), used oil, clothing waste, yard waste compostable materials (leaves, grass etc.)), hazardous waste (electronics (old phones, old computers etc.), batteries (batteries, chargers etc.), medical waste (expired medicine, syringes etc.), chemicals (paint, cleaning supplies etc.)), non-recyclable waste (mixed waste, non-recyclable plastics).
-
-1.2.2.4 The system shall keep track of waste logs and update the user goals accordingly.
-
+- **1.6.1** The system shall provide a **leaderboard** to display rankings based on challenge performance.
+- **1.6.2.1** The system shall provide **visual progress indicators**, such as progress bars and charts.
+- **1.6.3.5** The system shall provide **badges or achievements** for completing sustainability challenges.
+- **1.6.3.9** Users shall earn **virtual and real-world rewards** based on their accumulated waste reduction score.
