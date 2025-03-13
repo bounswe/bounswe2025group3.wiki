@@ -8,11 +8,11 @@
 - [x] Barathan Aslan
 - [x] Berke Kartal
 - [x] Ege Uslu
-- [x] Mehmet Çağlar Kurt
+- [ ] Mehmet Çağlar Kurt
 - [x] Mehmet Emin Atak
 - [x] Mustafa Taha Söylemez
-- [x] Nilsu Tüysüz
-- [x] Ömer Faruk Bayram
+- [ ] Nilsu Tüysüz
+- [ ] Ömer Faruk Bayram
 - [x] Selman Akman
 
 ## Agenda
@@ -22,8 +22,17 @@
 
 ## Discussion
 
+* Reviewed the progress of the lecture and current software design topics.
+* Discussed approaches for creating various diagrams (use case, class, sequence, etc.).
+* Agreed to start with the use case diagram as the primary focus.
+* Decided to create a dedicated GitHub issue for the iterative development of the use case diagram, where comments and notes can be collected.
+* Addressed the need to complete missing mockups for various scenarios.
 
-## Action Items
+## Action 
 
+* [GitHub Issue](https://github.com/bounswe/bounswe2025group3/issues/48): Create an issue for the iterative development of the use case diagram, including spaces for comments and note collection.
+* Mockups: Team members with written scenarios but missing mockups are to complete these by Sunday.
 
 ## Notes
+
+* Target deadline for the use case diagram and associated mockups is Sunday.
