@@ -72,4 +72,5 @@
 
 1.4.1.8 The system should reward users for contributing valuable tips (leaderboard points etc.).
 
+![CamScanner 03-14-2025 14.47.pdf](https://github.com/user-attachments/files/19246803/CamScanner.03-14-2025.14.47.pdf)
 
