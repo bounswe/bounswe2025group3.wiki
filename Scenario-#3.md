@@ -23,3 +23,6 @@
 - **1.6.2.1** The system shall provide **visual progress indicators**, such as progress bars and charts.
 - **1.6.3.5** The system shall provide **badges or achievements** for completing sustainability challenges.
 - **1.6.3.9** Users shall earn **virtual and real-world rewards** based on their accumulated waste reduction score.
+
+
+![CamScanner 03-14-2025 14.48.pdf](https://github.com/user-attachments/files/19246855/CamScanner.03-14-2025.14.48.pdf)
