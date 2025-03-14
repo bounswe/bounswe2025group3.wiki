@@ -92,3 +92,9 @@
 1.7.2.1: The system shall send reminders to users when they are falling behind their goals.
 
 1.7.2.2: The system shall send motivational messages when users achieve milestones.
+
+![CamScanner 03-14-2025 13.30.pdf](https://github.com/user-attachments/files/19246883/CamScanner.03-14-2025.13.30.pdf)
+![CamScanner 03-14-2025 14.44.pdf](https://github.com/user-attachments/files/19246886/CamScanner.03-14-2025.14.44.pdf)
+![CamScanner 03-14-2025 14.48(1).pdf](https://github.com/user-attachments/files/19246888/CamScanner.03-14-2025.14.48.1.pdf)
+
+
