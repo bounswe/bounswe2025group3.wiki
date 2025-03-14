@@ -40,4 +40,7 @@
 - 1.2.4.6: Incentivizes regularity with a bonus for daily logging.
 - 1.2.4.7: Caps challenge points at 100 (80 points is within the limit).
 
+![CamScanner 03-14-2025 14.47(1).pdf](https://github.com/user-attachments/files/19246815/CamScanner.03-14-2025.14.47.1.pdf)
+
+
 
