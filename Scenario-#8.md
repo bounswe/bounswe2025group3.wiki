@@ -61,4 +61,10 @@
 **1.6.3 Achievements and Rewards Requirements**
 
 1.6.3.5: The system shall provide badges or achievements for completing sustainability challenges.
+![CamScanner 03-14-2025 14.50(1).pdf](https://github.com/user-attachments/files/19246729/CamScanner.03-14-2025.14.50.1.pdf)
+
+![CamScanner 03-14-2025 14.50.pdf](https://github.com/user-attachments/files/19246759/CamScanner.03-14-2025.14.50.pdf)
+
+
+
 
