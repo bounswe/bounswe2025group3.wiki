@@ -43,5 +43,8 @@
 - 1.2.4.5: Awards extra points for completing the challenge.
 - 1.2.4.6: Incentivizes regularity with a bonus for daily logging.
 - 1.2.4.7: Caps challenge points at 100.
+![CamScanner 03-14-2025 14.46.pdf](https://github.com/user-attachments/files/19246824/CamScanner.03-14-2025.14.46.pdf)
+
+
 
 
