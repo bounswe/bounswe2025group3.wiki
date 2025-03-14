@@ -29,3 +29,7 @@
 - **1.6.3.7** There should be collaborative goal rewards for teams.
 - **1.6.3.8** Users shall accumulate waste reduction scores and unlock non-monetary rewards.
 - **1.6.3.9** Users shall earn virtual and real-world rewards based on their accumulated waste reduction score.
+
+
+![mockup12](https://github.com/user-attachments/assets/a814c827-ffec-4cdc-b5ed-2b4f5582e9e4)
+
