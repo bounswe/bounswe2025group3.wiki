@@ -38,8 +38,8 @@
 - [Scenario #12](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2312)
 
 ## Software Design Diagrams
-- Use Case Diagram
-- Class Diagram
+- [Use Case Diagram](Use-Case-Diagram)
+- [Class Diagram](Class-Diagram)
 - Sequence Diagram #1
 
 ## Templates
