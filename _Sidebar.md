@@ -21,19 +21,6 @@
 - [Huddle #1](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231)
 - [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
 
-## Templates
-- [Issue Template](Issue-Template)
-- [Scenario Template](Scenario-Template)
-## Research on Git
-- [What is Git?](What-is-Git)
-- [Advantages of Git](Advantages-of-Git)
-- [Git Workflow](Git-Workflow)
-- [Git Commands](Git-Commands)
-- [Git Best Practices](Git-Best-Practices)
-- [FAQs on Git](FAQs-on-Git)
-
-## Projects
-- [bounswe2025group3 Project](bounswe2025group3-Project)
 ## Project Resources
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
 - [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
@@ -49,3 +36,23 @@
 - [Scenario #10](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2310)
 - [Scenario #11](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2311)
 - [Scenario #12](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2312)
+
+## Software Design Diagrams
+- Use Case Diagram
+- Class Diagram
+- Sequence Diagram #1
+
+## Templates
+- [Issue Template](Issue-Template)
+- [Scenario Template](Scenario-Template)
+## Research on Git
+- [What is Git?](What-is-Git)
+- [Advantages of Git](Advantages-of-Git)
+- [Git Workflow](Git-Workflow)
+- [Git Commands](Git-Commands)
+- [Git Best Practices](Git-Best-Practices)
+- [FAQs on Git](FAQs-on-Git)
+
+## Projects
+- [bounswe2025group3 Project](bounswe2025group3-Project)
+
