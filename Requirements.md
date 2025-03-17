@@ -176,7 +176,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 1.4.2 Recommendations Requirements
 
-1.4.2.1 The system should personalize tip recommendations based on user waste tracking data (if a user logs a lot of plastic waste, they get tips on plastic reduction etc.).<br>
+1.4.2.1 The system shall personalize tip recommendations based on user waste tracking data (if a user logs a lot of plastic waste, they get tips on plastic reduction etc.).<br>
 1.4.2.2 The system shall provide recommendations for eco-friendly alternatives to common waste-generating products, such as: cloth bags instead of plastic bags etc.<br>
 1.4.2.3 The system shall allow users to share eco-friendly product recommendations with friends or in community challenges.
 
@@ -188,7 +188,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.5.1.2 Users shall be able to create their own custom challenges, including: challenge name ("Plastic-Free Week Challenge" etc.), challenge description (rules, duration, objectives etc.), challenge goal ("Reduce food waste by 50% in 1 month" etc.), entry requirements (individual, team-based, open to all etc.).<br>
 1.5.1.3 The system shall provide predefined challenges.<br>
 1.5.1.4 Users shall be able to track their progress toward challenge goals.<br>
-1.5.1.5 Users should be able to exit a challenge before it ends.<br>
+1.5.1.5 Users should be able to exit a challenge before it ends. (optional)<br>
 1.5.1.6 Users should form or join teams (e.g., "Istanbul University") to participate in group challenges. (optional)<br>
 1.5.1.7 The system should allow organizations, schools, or businesses to create and manage group challenges. (optional)<br>
 1.5.1.8 The system should encourage friendly competition by allowing users to challenge friends. (optional)<br>
