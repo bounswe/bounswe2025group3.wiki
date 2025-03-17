@@ -56,15 +56,14 @@
 
 #### 1.1.2 Account Management Requirements
 
-1.1.2.1 Account shall be able to keep user name.<br>
-1.1.2.2 Account shall be able to keep e-mail address for login and notifications.<br>
-1.1.2.3 Account shall store a password.<br>
-1.1.2.4 Account shall be able to store the user's location.<br>
-1.1.2.5 Account shall allow users to upload a profile picture.<br>
+1.1.2.1 The system shall store the username for each user account.<br>
+1.1.2.2 The system shall store the user's email address for login and notifications.<br>
+1.1.2.3 The system shall store user passwords.<br>
+1.1.2.4 The system shall be able to store the user's location at the city and country level for location-based features.<br>
+1.1.2.5 Users shall upload a profile picture to their accounts.<br>
 1.1.2.6 Account should have name and surname fields.<br>
-1.1.2.7 Account should allow users to add a bio/short description.<br>
-1.1.2.8 Account shall provide an option to delete/inactive/active the account.
-1.1.2.9 The system should be location-based, and it shall store user location at the city and country level.
+1.1.2.7 Users shall add a bio/short description to their accounts.<br>
+1.1.2.8 The system shall provide an option to deactivate or delete an account.
 
 #### 1.1.3 Admin Requirements
 
