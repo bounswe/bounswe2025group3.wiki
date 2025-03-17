@@ -20,6 +20,8 @@
 - [Meeting #4 (with Assistant)](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%234-(with-Assistant))
 - [Huddle #1](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231)
 - [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
+- [Meeting #6](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%236)
+
 
 ## Project Resources
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
