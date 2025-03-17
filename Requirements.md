@@ -153,7 +153,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.3.1 Goal Setting Requirements
 
 1.3.1.1 Users shall be able to set personal waste reduction goals based on waste type (reduce plastic, food waste, electronic waste, etc.), time frame (daily, weekly, monthly, yearly etc.), reduction target (measured in weight, volume, item count, percentage etc.).<br>
-1.3.1.2 The system shall offer predefined goal templates for quick selection or users should have predefined goal templates, such as: "reduce plastic waste by 20% this month", "avoid food waste for 7 days", "recycle at least 5 kg of paper this month".<br>
+1.3.1.2 The system shall offer predefined goal templates for quick selection, such as: "Reduce plastic waste by 20% this month," "Avoid food waste for 7 days," or "Recycle at least 5 kg of paper this month."<br>
 1.3.1.3 Users should be able to create custom goals instead of using predefined templates.<br>
 1.3.1.4 Users shall be able to update or adjust their goals after setting them.
 
