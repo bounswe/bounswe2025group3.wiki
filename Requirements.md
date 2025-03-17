@@ -51,7 +51,7 @@
 1.1.1.6 Users shall have a unique username visible to other users.<br>
 1.1.1.7 Users shall be able to set their own passwords, but they must meet minimum security requirements (e.g., at least 8 characters including letters and numbers).<br>
 1.1.1.8 Users shall have a profile picture.<br>
-1.1.1.9 Users shall have the option to log in via Google. (optional).<br>
+1.1.1.9 Users should have the option to log in via Google. (optional).<br>
 1.1.1.10 Users shall be able to reset their password using a "Forgot Password" feature.
 
 #### 1.1.2 Account Management Requirements
@@ -60,9 +60,9 @@
 1.1.2.2 The system shall store the user's email address for login and notifications.<br>
 1.1.2.3 The system shall store user passwords.<br>
 1.1.2.4 The system shall be able to store the user's location at the city and country level for location-based features.<br>
-1.1.2.5 Users shall upload a profile picture to their accounts.<br>
-1.1.2.6 Account should have name and surname fields.<br>
-1.1.2.7 Users shall add a bio/short description to their accounts.<br>
+1.1.2.5 Users shall be able to upload a profile picture to their accounts.<br>
+1.1.2.6 Account shall have name and surname fields.<br>
+1.1.2.7 Users shall be able to add a bio/short description to their accounts.<br>
 1.1.2.8 The system shall provide an option to deactivate or delete an account.
 
 #### 1.1.3 Admin Requirements
@@ -153,13 +153,13 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 1.3.1.1 Users shall be able to set personal waste reduction goals based on waste type (reduce plastic, food waste, electronic waste, etc.), time frame (daily, weekly, monthly, yearly etc.), reduction target (measured in weight, volume, item count, percentage etc.).<br>
 1.3.1.2 The system shall offer predefined goal templates for quick selection, such as: "Reduce plastic waste by 20% this month," "Avoid food waste for 7 days," or "Recycle at least 5 kg of paper this month."<br>
-1.3.1.3 Users should be able to create custom goals instead of using predefined templates.<br>
+1.3.1.3 Users shall be able to create custom goals instead of using predefined templates.<br>
 1.3.1.4 Users shall be able to update or adjust their goals after setting them.
 
 #### 1.3.2 Achieving Waste Reduction Requirements
 
 1.3.2.1 Users shall be able to track progress toward their set goals or the system shall automatically track progress toward set goals based on logged waste data.<br>
-1.3.2.2 Users should be able to compare their current progress with past performance or the system should allow users to compare progress with previous periods.
+1.3.2.2 Users shall be able to compare their current progress with past performance.
 
 ### 1.4 Tips and Recommendations Requirements
 
@@ -185,14 +185,14 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.5.1 Challenge Requirements
 
 1.5.1.1 Users shall be able to join sustainability challenges.<br>
-1.5.1.2 Users should be able to create their own custom challenges, including: challenge name ("Plastic-Free Week Challenge" etc.), challenge description (rules, duration, objectives etc.), challenge goal ("Reduce food waste by 50% in 1 month" etc.), entry requirements (individual, team-based, open to all etc.).<br>
-1.5.1.3 The system should provide predefined challenges.<br>
+1.5.1.2 Users shall be able to create their own custom challenges, including: challenge name ("Plastic-Free Week Challenge" etc.), challenge description (rules, duration, objectives etc.), challenge goal ("Reduce food waste by 50% in 1 month" etc.), entry requirements (individual, team-based, open to all etc.).<br>
+1.5.1.3 The system shall provide predefined challenges.<br>
 1.5.1.4 Users shall be able to track their progress toward challenge goals.<br>
-1.5.1.5 Users shall be able to exit a challenge before it ends.<br>
-1.5.1.6 Users shall form or join teams (e.g., "Istanbul University") to participate in group challenges.<br>
-1.5.1.7 The system should allow organizations, schools, or businesses to create and manage group challenges.<br>
-1.5.1.8 The system should encourage friendly competition by allowing users to challenge friends.<br>
-1.5.1.9 Users shall be able to create sustainability challenges that others can join.<br>
+1.5.1.5 Users should be able to exit a challenge before it ends.<br>
+1.5.1.6 Users should form or join teams (e.g., "Istanbul University") to participate in group challenges. (optional)<br>
+1.5.1.7 The system should allow organizations, schools, or businesses to create and manage group challenges. (optional)<br>
+1.5.1.8 The system should encourage friendly competition by allowing users to challenge friends. (optional)<br>
+1.5.1.9 Users shall be able to create sustainability challenges that others can join.< (br>
 1.5.1.10 Challenges shall have a defined duration (e.g., “Recycle X amount of plastic in the next 30 days”).<br>
 1.5.1.11 Participants who complete a challenge shall earn extra challenge points.<br>
 1.5.1.12 The challenge creator shall not be able to set arbitrary challenge points (to prevent abuse, e.g., creating a 1 million-point challenge).
@@ -200,7 +200,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.5.2 Activity Tracking Requirements
 
 1.5.2.1 Users shall be able to track sustainable activities like walking or biking.<br>
-1.5.2.2 The system can get data directly from APIs like Apple Health or Google Fit.
+1.5.2.2 The system should be able to get data directly from APIs like Apple Health or Google Fit. (optional)
 
 ### 1.6 Leaderboard, Data Visualization, Achievements and Rewards Requirements
 
@@ -213,11 +213,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
   * Waste types (Plastic, Paper, Batteries, etc.)
   * City-based rankings
 
-1.6.1.5 The system should allow a global leaderboard, combining all waste types into a single ranking.<br>
-1.6.1.6 The system should allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
+1.6.1.5 The system shall allow a global leaderboard, combining all waste types into a single ranking.<br>
+1.6.1.6 The system shall allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
 1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.<br>
-1.6.1.8 There should be leaderboard recognition like "top scorers highlighted monthly.".<br>
-1.6.1.9 There should be dynamic leaderboards like time-based (monthly, yearly) and category-based (plastic, paper, e-waste, etc.).
+1.6.1.8 There should be leaderboard recognition like "top scorers highlighted monthly." (optional).<br>
+1.6.1.9 There should be dynamic leaderboards like time-based (monthly, yearly) and category-based (plastic, paper, e-waste, etc.). (optional)
 
 #### 1.6.2 Data Visualization Requirements
 
@@ -238,7 +238,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.6.3.4 There should be Virtual Rewards like "Users build a virtual eco-world (e.g., “Your forest now has 10 trees”)".<br>
 1.6.3.5 The system shall provide badges or achievements for completing sustainability challenges.<br>
 1.6.3.6 The system shall allow users to earn points for sustainable actions.<br>
-1.6.3.7 There should be collaborative goal rewards (Teams can unlock collective rewards (e.g., “Your group saved 1,000 kg of waste—special badge unlocked!”) etc.).<br>
+1.6.3.7 There should be collaborative goal rewards (Teams can unlock collective rewards (e.g., “Your group saved 1,000 kg of waste—special badge unlocked!”) etc.). (optional)<br>
 1.6.3.8 Users shall accumulate waste reduction scores and unlock non-monetary rewards to stay motivated.<br>
 1.6.3.9 Users shall earn virtual and real-world rewards based on their accumulated waste reduction score:
 ### Score-Based Reward System
@@ -252,8 +252,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | 2,500 - 4,999 | 🌟 Zero Waste Champion   | Personalized badge + Special in-app privileges (e.g., create exclusive challenges) |
 | 5,000+      | 🌎 Planet Guardian        | Forest expansion (10 virtual trees) + leaderboard recognition + 10 trees planted/donation made in their name |
 
-1.6.3.10 Users should collect badges based on achievements. Badges should be displayed on their profile and leaderboard.<br>
-1.6.3.11 Badge system should be like in the below table:
+1.6.3.10 Users shall collect badges based on achievements. Badges shall be displayed on their profile and leaderboard.<br>
+1.6.3.11 Badge system shall be like in the below table:
 ### Badge Requirements and Virtual Achievements
 
 | Badge Name             | Requirement                                | Virtual Achievement                     |
@@ -277,8 +277,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 1.7.2 Notification Requirements
 
-1.7.2.1 The system should send reminders to users when they are falling behind their goals.<br>
-1.7.2.2 The system should send motivational messages when users achieve milestones ("Great job! You've reduced 5 kg of waste!" etc.).  
+1.7.2.1 The system shall send reminders to users when they are falling behind their goals.<br>
+1.7.2.2 The system shall send motivational messages when users achieve milestones ("Great job! You've reduced 5 kg of waste!" etc.).  
 
 ## 2. Non-Functional Requirements
 
@@ -293,7 +293,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 2.1.2 Scalability Requirements
 
-2.1.2.1 The system should be able to scale horizontally to support future growth in users and data.<br>
+2.1.2.1 The system should be able to scale horizontally to support future growth in users and data. (optional)<br>
 
 ### 2.2 Security & Compliance Requirements
 
@@ -301,7 +301,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 2.2.1.1 The platform shall use OAuth 2.0 or similar authentication protocols for secure login.<br>
 2.2.1.2 User passwords shall be encrypted using industry-standard encryption methods (e.g., bcrypt, AES-256).<br>
-2.2.1.3 Multi-Factor Authentication (MFA) should be supported for additional security.<br>
+2.2.1.3 Multi-Factor Authentication (MFA) should be supported for additional security. (optional)<br>
 2.2.1.4 The system shall log all authentication attempts and access requests for security monitoring.<br>
 2.2.1.5 The platform shall automatically log out users after 30 minutes of inactivity.
 
@@ -332,7 +332,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 2.4.2 Compatibility Requirements
 
-2.4.2.1 The system should have a responsive design, ensuring seamless experience across devices.<br>
+2.4.2.1 The system shall have a responsive design, ensuring seamless experience across devices.<br>
 2.4.2.2 The system shall support integration with third-party authentication services (e.g., Google, Apple login).
 
 ### 2.5 Usability & User Experience Requirements
