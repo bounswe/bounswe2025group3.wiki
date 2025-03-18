@@ -80,6 +80,7 @@ package "Challenge & Activity Tracking" {
   usecase "Join Challenge" as JoinChallenge
   usecase "Create Challenge" as CreateChallenge
   usecase "Track Challenge Progress" as TrackChallengeProgress
+  usecase "Complete Challenge" as CompleteChallenge
   usecase "Exit Challenge" as ExitChallenge
   usecase "Form/Join Team" as JoinTeam
   usecase "Track Sustainable Activity" as TrackActivity
@@ -129,6 +130,7 @@ User --> ViewEcoProducts
 User --> JoinChallenge
 User --> CreateChallenge
 User --> TrackChallengeProgress
+User --> CompleteChallenge
 User --> ExitChallenge
 User --> JoinTeam
 User --> ViewLeaderboard
@@ -167,8 +169,8 @@ Login ..> AuthenticateLogin : "extends"
 EditProfile ..> ViewProfile : "includes"
 
 UploadWastePhoto ..> LogWaste : "extends"
-ViewSuggestions ..> ViewWasteLogs : "extends"
-LogWaste ..> ViewWasteLogs : "includes"
+ViewWasteLogs ..> LogWaste : "extends"
+ViewSuggestions ..> LogWaste : "extends"
 RequestCustomCategory ..> ApproveCustomCategory : "extends"
 
 SetGoal ..> SelectGoal : "includes"
@@ -179,19 +181,25 @@ CompareProgress ..> ViewDataViz : "includes"
 ViewTips ..> SearchTips : "includes"
 ViewTips ..> SaveTips : "includes"
 ShareTips ..> ViewTips : "extends"
-ViewEcoProducts ..> ViewRecommendations : "extends"
+ViewRecommendations ..> ViewEcoProducts : "includes"
 
-CreateChallenge ..> JoinTeam : "extends"
+JoinTeam ..> CreateChallenge : "extends"
+JoinTeam ..> JoinChallenge : "extends"
 TrackChallengeProgress ..> LogWaste : "extends"
 TrackChallengeProgress ..> TrackActivity : "extends"
+CompleteChallenge ..> TrackChallengeProgress : "extends"
+CompleteChallenge ..> EarnAchievements : "includes"
 ConnectHealthAPI ..> TrackActivity : "includes"
 
 ViewLeaderboard ..> FilterLeaderboard : "includes"
 ViewProgressReports ..> TrackGoalProgress : "extends"
 ViewProgressReports ..> ViewDataViz : "includes"
 EarnAchievements ..> TrackChallengeProgress : "extends"
+EarnAchievements ..> LogWaste : "extends"
 ViewBadges ..> EarnAchievements : "extends"
+ViewRewards ..> EarnAchievements : "extends"
 ViewEcoWorld ..> EarnAchievements : "extends"
+AwardChallengePoints ..> CompleteChallenge : "includes"
 
 SendNotifications ..> SendGoalReminders : "includes"
 SendNotifications ..> SendAchievementAlerts : "includes"
