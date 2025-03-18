@@ -11,5 +11,5 @@ I like sports, video games, series, animes, mangas and novels.
 ## Contact Information
 
 Emails:  
-[oktaahmet33@gmail.com](mailto:oktaahmet33@gmail.com) 
+[oktaahmet33@gmail.com](mailto:oktaahmet33@gmail.com)  
 [ahmet.okta@std.bogazici.edu.tr](mailto:ahmet.okta@std.bogazici.edu.tr)
