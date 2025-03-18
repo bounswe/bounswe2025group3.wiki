@@ -1,7 +1,7 @@
 ## Use Case Diagram
 
 ### Diagram
-![Image](https://github.com/user-attachments/assets/d9966d03-85e8-4578-a86b-acbdbc080b83)
+![use_case_diagram_2](https://github.com/user-attachments/assets/e929d5c2-3c75-426c-a095-a51661906d6d)
 
 ### Code
 ```plantuml
