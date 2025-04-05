@@ -150,6 +150,7 @@ end
 ## Access Analytics Dashboard
 ### Diagram
 ![image](https://github.com/user-attachments/assets/a7298b86-0a0f-4671-bc79-61d88883bd4c)
+
 ### Code
 ```plantuml
 @startuml
@@ -165,6 +166,41 @@ AdminObj --> Admin: displayAnalyticsDashboard()
 else Data Unavailable
 System --> AdminObj: error("Analytics unavailable")
 AdminObj --> Admin: showError("Failed to load analytics")
+end
+
+@enduml
+```
+## Modify Platform Settings
+### Diagram
+![image](https://github.com/user-attachments/assets/2ccdd2c5-2af6-4b72-a1f8-4144f7c5a032)
+### Code
+```plantuml
+@startuml
+actor Admin
+participant ":Admin" as AdminObj
+participant "System" as System
+
+Admin -> AdminObj: modifyPlatformSettings()
+AdminObj -> System: requestCurrentSettings()
+alt Success
+System --> AdminObj: returnSettings()
+Admin -> AdminObj: updateSettings(newSettings)
+alt Valid Settings
+AdminObj -> System: saveSettings(newSettings)
+alt Success
+System --> AdminObj: settingsUpdated()
+AdminObj --> Admin: showConfirmation("Settings updated")
+else Save Error
+System --> AdminObj: error("Save failed")
+AdminObj --> Admin: showError("Failed to update settings")
+end
+else Invalid Settings
+AdminObj --> Admin: error("Invalid settings")
+AdminObj --> Admin: showError("Settings not allowed")
+end
+else Fetch Error
+System --> AdminObj: error("Settings unavailable")
+AdminObj --> Admin: showError("Failed to load settings")
 end
 
 @enduml
