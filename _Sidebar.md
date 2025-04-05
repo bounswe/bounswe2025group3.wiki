@@ -42,7 +42,7 @@
 ## Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
-- Sequence Diagram #1
+- [Sequence Diagrams - Admin Management](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-Sequence-Diagrams)
 
 ## Templates
 - [Issue Template](Issue-Template)
