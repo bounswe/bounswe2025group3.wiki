@@ -105,3 +105,45 @@ end
 
 @enduml
 ```
+## Send Platform Notifications
+### Diagram
+![image](https://github.com/user-attachments/assets/2c6a3448-2f0d-4479-b545-283769d504cf)
+### Code
+```plantuml
+@startuml
+actor Admin
+participant ":Admin" as AdminObj
+participant "System" as System
+participant ":Notification" as NotificationObj
+participant ":User" as UserObj
+
+Admin -> AdminObj: sendPlatformNotifications()
+AdminObj -> System: prepareNotification(message)
+alt Valid Message
+System -> NotificationObj: createNotification(message)
+NotificationObj -> System: getAllUsers()
+alt Success
+System --> NotificationObj: returnUserList()
+loop For each user
+NotificationObj -> UserObj: receiveNotification(message)
+alt Delivery Success
+UserObj -> System: storeNotification()
+System --> UserObj: notificationStored()
+else Delivery Failure
+UserObj --> NotificationObj: error("User unreachable")
+end
+end
+NotificationObj --> AdminObj: notificationSent()
+AdminObj --> Admin: showConfirmation("Notifications sent")
+else User List Error
+System --> NotificationObj: error("Failed to fetch users")
+NotificationObj --> AdminObj: error("User list unavailable")
+AdminObj --> Admin: showError("Failed to send notifications")
+end
+else Empty Message
+System --> AdminObj: error("Message cannot be empty")
+AdminObj --> Admin: showError("Invalid message")
+end
+
+@enduml
+```
