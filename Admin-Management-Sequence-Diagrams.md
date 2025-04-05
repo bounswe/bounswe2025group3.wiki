@@ -147,3 +147,25 @@ end
 
 @enduml
 ```
+## Access Analytics Dashboard
+### Diagram
+![image](https://github.com/user-attachments/assets/a7298b86-0a0f-4671-bc79-61d88883bd4c)
+### Code
+```plantuml
+@startuml
+actor Admin
+participant ":Admin" as AdminObj
+participant "System" as System
+
+Admin -> AdminObj: accessAnalytics()
+AdminObj -> System: requestAnalyticsData()
+alt Success
+System --> AdminObj: returnAnalyticsData()
+AdminObj --> Admin: displayAnalyticsDashboard()
+else Data Unavailable
+System --> AdminObj: error("Analytics unavailable")
+AdminObj --> Admin: showError("Failed to load analytics")
+end
+
+@enduml
+```
