@@ -76,3 +76,32 @@ end
 
 @enduml
 ```
+## Review User Activity
+### Diagram
+![image](https://github.com/user-attachments/assets/7906e43f-583b-49c9-b6bb-102532d242d0)
+### Code
+```plantuml
+@startuml
+actor Admin
+participant ":Admin" as AdminObj
+participant "System" as System
+
+Admin -> AdminObj: reviewUserActivity()
+AdminObj -> System: requestActivityLogs(userID)
+
+alt Logs Found and User Exists ' System performs lookup internally
+    System --> AdminObj: returnActivityLogs(logData)
+    AdminObj --> Admin: displayActivityLogs(logData)
+else No Logs Found for User ' User exists, but has no log entries
+    System --> AdminObj: error("No logs available")
+    AdminObj --> Admin: showMessage("No activity logs found for this user") ' Use showMessage or similar for non-critical info
+else User Not Found
+    System --> AdminObj: error("User not found")
+    AdminObj --> Admin: showError("Invalid user ID")
+else System Error ' Optional: Catch other potential system failures
+    System --> AdminObj: error("Failed to retrieve logs")
+    AdminObj --> Admin: showError("An error occurred retrieving logs")
+end
+
+@enduml
+```
