@@ -148,11 +148,13 @@ end
 @enduml
 ```
 ## Access Analytics Dashboard
+
 ### Diagram
 
 ![image](https://github.com/user-attachments/assets/a7298b86-0a0f-4671-bc79-61d88883bd4c)
 
 ### Code
+
 ```plantuml
 @startuml
 actor Admin
