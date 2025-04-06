@@ -3,7 +3,7 @@
 
 # Code
 
-<pre>'''@startuml
+<pre>@startuml
 ' User management
 class User {
   -userID: int
@@ -249,5 +249,5 @@ EcoProduct "*" -- "1" WasteCategory : relates to
 
 LeaderboardEntry "*" -- "1" Leaderboard : belongs to
 LeaderboardEntry "*" -- "1" User : ranks
-@enduml'''</pre>
+@enduml</pre>
 
