@@ -45,6 +45,7 @@
 
 - [Class Diagram after Revision] (https://github.com/bounswe/bounswe2025group3/wiki/Class-Diagram-after-revision)
 - [Sequence Diagrams - Admin Management](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-Sequence-Diagrams)
+- [Sequence Diagrams - Rewards and Badges](https://github.com/bounswe/bounswe2025group3/wiki/Rewards-and-Badges-Sequence-Diagrams)
 
 ## Templates
 - [Issue Template](Issue-Template)
