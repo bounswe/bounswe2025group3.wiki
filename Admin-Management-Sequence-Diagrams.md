@@ -214,7 +214,7 @@ end
 ![communating_violation](https://github.com/user-attachments/assets/2dc87074-0283-4107-acde-32530370b0de)
 
 ### Code
-'''plantuml
+<pre>
 @startuml
 actor Moderator
 participant ":Moderator" as ModObj
@@ -241,7 +241,7 @@ alt User Responds
     ModObj --> Moderator: displayUserResponse(response)
 end
 @enduml
-'''
+</pre>
 
 
 
