@@ -209,7 +209,7 @@ end
 @enduml
 ```
 
-## Violating
+## Moderator Communating with Violating Users
 ### Diagram
 ![communating_violation](https://github.com/user-attachments/assets/2dc87074-0283-4107-acde-32530370b0de)
 
