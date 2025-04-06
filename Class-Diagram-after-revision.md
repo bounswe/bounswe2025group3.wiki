@@ -2,7 +2,7 @@
 ![pcaa](https://github.com/user-attachments/assets/64b6d825-92e1-46fa-8694-bc9c6ddf136f)
 
 # Code
-`@startuml
+@startuml
 ' User management
 class User {
   -userID: int
@@ -248,5 +248,5 @@ EcoProduct "*" -- "1" WasteCategory : relates to
 
 LeaderboardEntry "*" -- "1" Leaderboard : belongs to
 LeaderboardEntry "*" -- "1" User : ranks
-@enduml`
+@enduml
 
