@@ -208,3 +208,21 @@ end
 
 @enduml
 ```
+
+## Violating
+![violating](https://github.com/user-attachments/assets/3e379177-1f9c-4b51-8e13-60dea879509a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
