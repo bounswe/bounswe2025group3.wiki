@@ -42,6 +42,7 @@
 ## Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
+- [Class Diagram after Revision] (Class-Diagram-after-revision)
 - [Sequence Diagrams - Admin Management](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-Sequence-Diagrams)
 
 ## Templates
