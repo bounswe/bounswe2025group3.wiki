@@ -210,8 +210,36 @@ end
 ```
 
 ## Violating
-![violating](https://github.com/user-attachments/assets/3e379177-1f9c-4b51-8e13-60dea879509a)
+###Diagram
+![violating](https://github.com/user-attachments/assets/cb42da00-2fee-4c62-a3cc-e45750053f2b)
+###Code
+'''plantuml
+@startuml
+actor Moderator
+participant ":Moderator" as ModObj
+participant ":System" as System
+participant ":User" as UserObj
+participant ":Notification" as NotificationObj
 
+Moderator -> ModObj: communicateWithViolatingUser(userID, message)
+ModObj -> System: getUserDetails(userID)
+System --> ModObj: returnUserDetails(userData)
+ModObj -> NotificationObj: createCommunication(userID, moderatorID, message)
+NotificationObj -> System: storeMessage(communicationData)
+System --> NotificationObj: messageStored()
+NotificationObj -> UserObj: sendNotification(messageData)
+UserObj --> NotificationObj: notificationDelivered()
+NotificationObj --> ModObj: communicationSent()
+ModObj --> Moderator: showConfirmation("Message sent to user")
+
+alt User Responds
+    UserObj -> NotificationObj: respondToModerator(response)
+    NotificationObj -> System: storeResponse(responseData)
+    System --> NotificationObj: responseStored()
+    NotificationObj -> ModObj: deliverResponse(response)
+    ModObj --> Moderator: displayUserResponse(response)
+end
+@enduml'''
 
 
 
