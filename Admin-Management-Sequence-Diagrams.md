@@ -210,9 +210,10 @@ end
 ```
 
 ## Violating
-###Diagram
-![violating](https://github.com/user-attachments/assets/cb42da00-2fee-4c62-a3cc-e45750053f2b)
-###Code
+### Diagram
+![communating_violation](https://github.com/user-attachments/assets/2dc87074-0283-4107-acde-32530370b0de)
+
+### Code
 '''plantuml
 @startuml
 actor Moderator
@@ -239,7 +240,8 @@ alt User Responds
     NotificationObj -> ModObj: deliverResponse(response)
     ModObj --> Moderator: displayUserResponse(response)
 end
-@enduml'''
+@enduml
+'''
 
 
 
