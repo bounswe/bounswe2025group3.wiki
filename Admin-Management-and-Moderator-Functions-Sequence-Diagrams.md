@@ -209,37 +209,46 @@ end
 @enduml
 ```
 
-## Moderator Communating with Violating Users
+## Moderator Communicating with Violating Users
 ### Diagram
-![communating_violation](https://github.com/user-attachments/assets/2dc87074-0283-4107-acde-32530370b0de)
+![communicating_violation](https://github.com/user-attachments/assets/90031bf1-f3b0-4f00-b5b1-389c781d6ada)
 
 ### Code
 ```plantuml
 @startuml
+' Sequence Diagram for Communicate with Violating Users
 actor Moderator
 participant ":Moderator" as ModObj
-participant ":System" as System
+participant "System" as System
 participant ":User" as UserObj
 participant ":Notification" as NotificationObj
 
-Moderator -> ModObj: communicateWithViolatingUser(userID, message)
-ModObj -> System: getUserDetails(userID)
-System --> ModObj: returnUserDetails(userData)
-ModObj -> NotificationObj: createCommunication(userID, moderatorID, message)
-NotificationObj -> System: storeMessage(communicationData)
-System --> NotificationObj: messageStored()
-NotificationObj -> UserObj: sendNotification(messageData)
-UserObj --> NotificationObj: notificationDelivered()
-NotificationObj --> ModObj: communicationSent()
-ModObj --> Moderator: showConfirmation("Message sent to user")
+Moderator -> ModObj: communicateWithViolatingUsers(userID, message)
+ModObj -> System: getUser(userID)
+alt User Exists
+    System -> UserObj: retrieveUser(userID)
+    UserObj --> System: userData
+    System --> ModObj: returnUser(userData)
+    ModObj -> NotificationObj: createCommunication(userID, moderatorID, message)
+    NotificationObj -> System: storeMessage(communicationData)
+    System --> NotificationObj: messageStored(true)
+    NotificationObj -> UserObj: sendNotification(message)
+    UserObj --> NotificationObj: notificationDelivered(true)
+    NotificationObj --> ModObj: communicationSent(true)
+    ModObj --> Moderator: showConfirmation("Message sent to user")
+else User Not Found
+    System --> ModObj: error("User not found")
+    ModObj --> Moderator: showError("Invalid user ID")
+end
 
 alt User Responds
     UserObj -> NotificationObj: respondToModerator(response)
     NotificationObj -> System: storeResponse(responseData)
-    System --> NotificationObj: responseStored()
+    System --> NotificationObj: responseStored(true)
     NotificationObj -> ModObj: deliverResponse(response)
     ModObj --> Moderator: displayUserResponse(response)
 end
+
 @enduml
 ```
 
