@@ -394,7 +394,84 @@ end
 
 @enduml
 ```
+## Award Challenge Points
 
+### Diagram
+![image](https://github.com/user-attachments/assets/0d48ae57-20d1-4a5e-bd51-6bc761117dcb)
+
+### Code
+```plantuml
+@startuml
+title Award Challenge Points (Revised)
+
+actor Admin
+participant ":AdminUI" as AdminUI <<boundary>>
+participant ":CompletionService" as CompletionService <<control>>
+participant ":ChallengeService" as ChallengeService <<control>>
+participant ":ScoreService" as ScoreService <<control>>
+participant ":ChallengeCompletion" as ChallengeCompletion <<entity>>
+participant ":Challenge" as Challenge <<entity>>
+participant ":User" as User <<entity>>
+database DB <<entity>>
+
+autonumber
+
+' Pre-condition: Admin navigates to a view showing challenge completions needing award confirmation.
+Admin -> AdminUI: View Pending Awards
+AdminUI -> CompletionService: getPendingAwards()
+CompletionService -> DB: find(ChallengeCompletion where status='pending_award')
+DB --> CompletionService: List<completionData>
+CompletionService --> AdminUI: displayPendingAwards(List<completionData>)
+
+' Admin selects a specific completion event from the list to award points
+Admin -> AdminUI: Confirm Award (completionID)
+AdminUI -> CompletionService: confirmAward(completionID)
+
+alt Process Award Confirmation
+    CompletionService -> DB: findByID(ChallengeCompletion, completionID)
+    DB --> CompletionService: completionData ' includes userID, challengeID, status
+
+    alt [Completion Found and Status is 'pending_award']
+        ' Get points defined for this challenge
+        CompletionService -> ChallengeService: getChallengePoints(completionData.challengeID)
+        ChallengeService -> DB: findByID(Challenge, completionData.challengeID)
+        DB --> ChallengeService: challengeData ' includes pointsForCompletion
+        ChallengeService --> CompletionService: pointsForCompletion
+
+        ' Award the points via ScoreService
+        CompletionService -> ScoreService: awardPointsForCompletion(completionData.userID, pointsForCompletion, completionData.challengeID)
+
+        alt [Score Awarded Successfully]
+             ' ScoreService internally finds User, updates score, saves to DB
+             ScoreService -> DB: findUserByID(userID)
+             DB --> ScoreService: userData
+             ' ScoreService calculates new totalScore
+             ScoreService -> DB: updateUserScore(userID, newTotalScore)
+             DB --> ScoreService: userUpdateSuccess
+
+             ' Mark the completion record as awarded
+             CompletionService -> DB: updateStatus(ChallengeCompletion, completionID, 'awarded')
+             DB --> CompletionService: completionUpdateSuccess
+
+             CompletionService --> AdminUI: success("Points awarded successfully.")
+             AdminUI --> Admin: showConfirmation("Points Awarded for Completion ID: " + completionID)
+
+        else [Score Award Failed or Completion Update Failed]
+             ' Handle potential errors during score update or marking completion
+             ' (e.g., DB error, rollback logic might be needed)
+             ScoreService --> CompletionService: awardFailure("Reason...")
+             CompletionService --> AdminUI: failure("Failed to award points. Reason: ...")
+             AdminUI --> Admin: showError("Award Failed. Reason: ...")
+        end
+
+    else [Completion Not Found or Status Not Pending]
+         CompletionService --> AdminUI: failure("Completion not found or already processed.")
+         AdminUI --> Admin: showError("Cannot award: Completion invalid or already awarded.")
+    end
+end
+
+@enduml
+```
 
 
 
