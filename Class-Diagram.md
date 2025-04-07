@@ -1,12 +1,10 @@
 # Diagram
-![class](https://github.com/user-attachments/assets/81787f76-da1a-4e0e-8067-8223fc30df06)
-
+![pcaa](https://github.com/user-attachments/assets/64b6d825-92e1-46fa-8694-bc9c6ddf136f)
 
 # Code
 
-```plantuml
-@startuml
-' --- User Management Classes ---
+<pre>@startuml
+' User management
 class User {
   -userID: int
   -username: String
@@ -40,7 +38,7 @@ class Admin extends User {
   +modifyPlatformSettings(settings: PlatformSettings): boolean
   +approveCustomCategory(categoryID: int): boolean
   +manageGroupChallenges(challengeID: int, action: String): boolean
-  +awardChallengePoints(challengeID: int, userID: int, points: int): boolean ' Added challengeID for context
+  +awardChallengePoints(userID: int, points: int): boolean
   +rewardTipContribution(tipID: int, rewardType: String): boolean
 }
 
@@ -53,7 +51,7 @@ class Moderator extends User {
   +communicateWithViolatingUsers(userID: int, message: String): boolean
 }
 
-' --- Waste Tracking Classes ---
+' Waste tracking
 class WasteLog {
   -logID: int
   -userID: int
@@ -64,10 +62,10 @@ class WasteLog {
   -location: String
   -photo: String
   -score: int
-  +logWaste(userID: int, categoryID: int, quantity: float, unit: String, date: Date, location: String, photo: String): int ' Added userID, more params likely needed
-  +uploadWastePhoto(logID: int, image: File): String
+  +logWaste(categoryID: int, quantity: float, unit: String): int
+  +uploadWastePhoto(image: File): String  
   +viewWasteLogs(userID: int, filters: LogFilters): List<WasteLog>
-  +viewWasteReductionSuggestions(userID: int): List<Tip> ' Based on user's logs
+  +viewWasteReductionSuggestions(categoryID: int): List<Tip>
 }
 
 class WasteCategory {
@@ -78,74 +76,65 @@ class WasteCategory {
   -unit: String
   -isCustom: boolean
   -isApproved: boolean
-  +requestCustomCategory(userID: int, name: String, unit: String, description: String): int ' User makes request
-  ' approveCustomCategory is handled by Admin class
+  +requestCustomCategory(name: String, unit: String): int
+  +approveCustomCategory(categoryID: int): boolean
 }
 
-' --- Goal Management Classes ---
+' Goal management
 class Goal {
   -goalID: int
   -userID: int
   -categoryID: int
-  -type: String ' e.g., 'reduce', 'avoid'
-  -timeframe: String ' e.g., 'weekly', 'monthly'
-  -target: float ' e.g., quantity, percentage
+  -type: String
+  -timeframe: String
+  -target: float
   -progress: float
-  -startDate: Date
-  -endDate: Date
   -isComplete: boolean
-  +setGoal(userID: int, categoryID: int, type: String, target: float, timeframe: String): int
-  +selectPredefinedGoal(userID: int, predefinedGoalID: int): int
-  +createCustomGoal(userID: int, parameters: GoalParameters): int
+  +setGoal(categoryID: int, target: float, timeframe: String): int
+  +selectPredefinedGoal(predefinedGoalID: int): int
+  +createCustomGoal(parameters: GoalParameters): int
   +editGoal(goalID: int, parameters: GoalParameters): boolean
-  +trackProgress(goalID: int): GoalProgress ' Could be internal or triggered
+  +trackProgress(goalID: int): GoalProgress
   +compareProgress(goalID: int, timespan: String): ProgressComparison
 }
 
-' --- Tips & Recommendations Classes ---
+' Tips & Recommendations
 class Tip {
   -tipID: int
   -content: String
   -category: String
   -contributorID: int
   -likes: int
-  -status: String ' e.g., 'pending', 'approved'
-  +viewTips(categoryFilter: String): List<Tip> ' View approved tips
+  +viewTips(categoryID: int): List<Tip>
   +searchTips(query: String): List<Tip>
-  +saveTipForUser(userID: int, tipID: int): boolean ' User saves/favorites
-  +submitTip(userID: int, content: String, category: String): int ' User submits
-  +shareTip(tipID: int, platform: String): boolean
-  +likeTip(userID: int, tipID: int): boolean
+  +saveTips(tipID: int): boolean
+  +submitTips(content: String, category: String): int
+  +shareTips(tipID: int, platform: String): boolean
 }
 
 class EcoProduct {
   -productID: int
   -name: String
   -description: String
-  -categoryID: int ' Related Waste Category it helps reduce
+  -categoryID: int
   +viewEcoFriendlyProducts(categoryID: int): List<EcoProduct>
 }
 
-' --- Challenge & Activity Classes ---
+' Challenge & Activity
 class Challenge {
   -challengeID: int
   -creatorID: int
   -name: String
   -description: String
-  -goalDescription: String ' Textual goal
-  -targetWasteCategoryID: int ' Optional specific category targeted
-  -targetAmount: float ' Optional target
+  -goal: String
   -startDate: Date
   -endDate: Date
   -maxPoints: int
   -isTeamChallenge: boolean
-  -status: String ' e.g., 'active', 'completed', 'upcoming'
-  +createChallenge(creatorID: int, parameters: ChallengeParameters): int
-  +joinChallenge(userID: int): boolean  ' << UPDATED parameter >>
-  +trackChallengeProgress(userID: int): ChallengeProgress ' Progress for a specific user in this challenge
-  +exitChallenge(userID: int): boolean    ' << UPDATED based on logic >>
-  +viewChallengeDetails(): ChallengeDetails
-  +listParticipants(): List<User>
+  +joinChallenge(challengeID: int): boolean
+  +createChallenge(parameters: ChallengeParameters): int
+  +trackChallengeProgress(challengeID: int): ChallengeProgress
+  +exitChallenge(challengeID: int): boolean
 }
 
 class Team {
@@ -153,133 +142,95 @@ class Team {
   -name: String
   -creatorID: int
   -score: int
-  +formTeam(creatorID: int, name: String): int
-  +joinTeam(userID: int): boolean      ' << UPDATED parameter >>
-  +exitTeam(userID: int): boolean      ' << UPDATED parameter >>
-  +viewTeamProgress(teamID: int): TeamProgress ' Progress for the whole team
-  +listMembers(): List<User>
+  +formTeam(name: String): int
+  +joinTeam(teamID: int): boolean
+  +exitTeam(teamID: int): boolean
+  +viewTeamProgress(teamID: int): TeamProgress
 }
 
 class SustainableActivity {
   -activityID: int
   -userID: int
-  -type: String ' e.g., 'walking', 'biking', 'using_reusable_bottle'
-  -duration: int ' Optional, depends on type
-  -quantity: float ' Optional, depends on type
+  -type: String
+  -duration: int
   -date: Date
-  -score: int ' Points awarded for this activity
-  +trackActivity(userID: int, type: String, details: ActivityDetails): int
-  +connectHealthAPI(userID: int, apiType: String, apiToken: String): boolean
+  -score: int
+  +trackActivity(type: String, duration: int): int
+  +connectHealthAPI(apiToken: String): boolean
 }
 
-' --- Achievements & Rewards Classes ---
+' Achievements & Rewards
 class Badge {
   -badgeID: int
   -name: String
   -description: String
   -image: String
-  -requirementDescription: String ' Textual requirement
-  +viewBadges(userID: int): List<Badge> ' View badges earned by user
-  +getBadgeDetails(badgeID: int): Badge
+  -requirement: String
+  +viewBadges(userID: int): List<Badge>
 }
 
 class VirtualReward {
   -rewardID: int
   -userID: int
-  -type: String ' e.g., 'tree', 'fish', 'eco_point'
-  -itemType: String ' Specific item if applicable
+  -type: String
+  -itemType: String
   -quantity: int
-  -dateEarned: Date
-  +viewEcoWorld(userID: int): EcoWorldData ' Aggregated view of virtual rewards
-  +grantReward(userID: int, type: String, quantity: int): boolean
+  +viewEcoWorld(userID: int): EcoWorldData
 }
 
 class Achievement {
-  -achievementID: int ' Could represent earning a specific badge or reaching a score tier
+  -achievementID: int
   -userID: int
-  -type: String ' e.g., 'badge_earned', 'score_tier_reached'
-  -relatedID: int ' e.g., badgeID or tier level
-  -name: String ' e.g., "Plastic Buster Badge", "Eco Advocate Tier"
+  -name: String
   -description: String
+  -tierName: String
   -dateEarned: Date
-  +earnAchievement(userID: int, type: String, relatedID: int): boolean
-  +viewUserAchievements(userID: int): List<Achievement>
+  +earnAchievement(userID: int, achievementType: String): boolean
+  +viewRewards(achievementID: int): List<Reward>
 }
 
-' --- Leaderboard Classes ---
+' Leaderboard
 class Leaderboard {
   -leaderboardID: int
-  -type: String ' e.g., 'global_score', 'plastic_reduction', 'team_challenge_X'
-  -timeframe: String ' e.g., 'weekly', 'monthly', 'all_time', 'challenge_duration'
-  +viewLeaderboard(type: String, timeframe: String, filters: LeaderboardFilters): List<LeaderboardEntry>
-  ' Filtering logic might be complex, handled here or in service layer
+  -type: String
+  -timeframe: String
+  +viewLeaderboard(type: String, timeframe: String): List<LeaderboardEntry>
+  +filterLeaderboard(filters: LeaderboardFilters): List<LeaderboardEntry>
 }
 
 class LeaderboardEntry {
   -entryID: int
   -leaderboardID: int
-  -userID: int ' Or teamID if team leaderboard
+  -userID: int
   -rank: int
   -score: int
-  ' No methods needed, data container
+  +viewProgressReports(userID: int): ProgressReport
+  +viewDataVisualizations(userID: int, type: String): Visualization
 }
 
-' --- Notification Class ---
+' Notification
 class Notification {
   -notificationID: int
   -userID: int
   -message: String
-  -type: String ' e.g., 'achievement', 'reminder', 'system', 'moderator'
-  -relatedID: int ' e.g., goalID, achievementID, challengeID
-  -dateSent: Date
+  -type: String
+  -date: Date
   -isRead: boolean
-  +sendNotification(userID: int, message: String, type: String, relatedID: int): boolean ' Static or service method
-  +getUserNotifications(userID: int, onlyUnread: boolean): List<Notification>
-  +markAsRead(notificationID: int): boolean
+  +receiveNotifications(userID: int): List<Notification>
+  +sendNotifications(userID: int, message: String, type: String): boolean
+  +sendGoalReminders(goalID: int): boolean
+  +sendAchievementAlerts(achievementID: int): boolean
 }
 
-' --- Relationships ---
-User "1" -- "*" WasteLog : logs
-User "1" -- "*" Goal : sets
-User "1" -- "*" Tip : submits / saves
-User "1" -- "*" Challenge : participates in
-User "1" -- "*" Achievement : earns
-User "1" -- "*" Notification : receives
-User "1" -- "*" SustainableActivity : tracks
+' Relationships
 User "1" -- "*" VirtualReward : owns
-User "1" -- "*" Badge : collects (indirectly via Achievement)
-User "1" -- "*" Team : joins / creates
+User "1" -- "*" Badge : collects
+User "1" -- "*" Team : joins
 
-Admin "1" -- "*" WasteCategory : approves custom
-Admin "1" -- "*" Challenge : manages group challenges
-Admin "1" -- "*" Tip : rewards contributions
-
-Moderator "1" -- "*" Tip : reviews submitted (if needed)
-Moderator "1" -- "*" User : warns/suspends
-
-Team "1" -- "*" User : has members
-Team "1" -- "*" Challenge : participates in (if team challenge)
-
-WasteLog "*" -- "1" WasteCategory : categorized as
-Goal "*" -- "1" WasteCategory : targets (optional)
-
-Achievement "*" -- "1" Badge : grants (if badge achievement)
-Achievement "*" -- "*" VirtualReward : grants (if reward achievement)
-
-EcoProduct "*" -- "1" WasteCategory : relates to
+Admin "1" -- "*" WasteCategory : approves
+Admin "1" -- "*" Challenge : manages
 
 LeaderboardEntry "*" -- "1" Leaderboard : belongs to
-LeaderboardEntry "1" -- "1" User : ranks (for user leaderboards)
-LeaderboardEntry "1" -- "1" Team : ranks (for team leaderboards)
+LeaderboardEntry "*" -- "1" User : ranks
+@enduml</pre>
 
-Challenge "*" -- "*" User : participants (many-to-many through a join table/class likely)
-Challenge "*" -- "*" Team : participants (many-to-many if team challenge)
-
-Notification "*" -- "1" User : intended for
-
-@enduml
-```
-
-## Revision History
-
-- **07.04.2025** – [@barathanaslan] updated diagram and code based on recent feedback. Issue: [#57](https://github.com/bounswe/bounswe2025group3/issues/57)
