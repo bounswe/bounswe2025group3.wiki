@@ -43,7 +43,7 @@
 - [Use Case Diagram](Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
 
-- [Sequence Diagrams - Admin Management](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-Sequence-Diagrams)
+- [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
 - [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
 
 ## Templates
