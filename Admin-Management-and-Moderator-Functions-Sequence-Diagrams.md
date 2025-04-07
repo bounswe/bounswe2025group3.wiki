@@ -149,11 +149,9 @@ end
 ```
 ## Access Analytics Dashboard
 
-### Diagram
-
+### Diagram
 ![image](https://github.com/user-attachments/assets/a7298b86-0a0f-4671-bc79-61d88883bd4c)
-
-### Code
+### Code
 
 ```plantuml
 @startuml
@@ -208,58 +206,15 @@ end
 
 @enduml
 ```
+## Approve Custom Waste Category
 
-## Moderator Communicating with Violating Users
-### Diagram
-![communicating_violation](https://github.com/user-attachments/assets/90031bf1-f3b0-4f00-b5b1-389c781d6ada)
-
-### Code
-```plantuml
-@startuml
-' Sequence Diagram for Communicate with Violating Users
-actor Moderator
-participant ":Moderator" as ModObj
-participant "System" as System
-participant ":User" as UserObj
-participant ":Notification" as NotificationObj
-
-Moderator -> ModObj: communicateWithViolatingUsers(userID, message)
-ModObj -> System: getUser(userID)
-alt User Exists
-    System -> UserObj: retrieveUser(userID)
-    UserObj --> System: userData
-    System --> ModObj: returnUser(userData)
-    ModObj -> NotificationObj: createCommunication(userID, moderatorID, message)
-    NotificationObj -> System: storeMessage(communicationData)
-    System --> NotificationObj: messageStored(true)
-    NotificationObj -> UserObj: sendNotification(message)
-    UserObj --> NotificationObj: notificationDelivered(true)
-    NotificationObj --> ModObj: communicationSent(true)
-    ModObj --> Moderator: showConfirmation("Message sent to user")
-else User Not Found
-    System --> ModObj: error("User not found")
-    ModObj --> Moderator: showError("Invalid user ID")
-end
-
-alt User Responds
-    UserObj -> NotificationObj: respondToModerator(response)
-    NotificationObj -> System: storeResponse(responseData)
-    System --> NotificationObj: responseStored(true)
-    NotificationObj -> ModObj: deliverResponse(response)
-    ModObj --> Moderator: displayUserResponse(response)
-end
-
-@enduml
-```
-
-## Approve Custom Waste Category
 ### Diagram
 ![image](https://github.com/user-attachments/assets/357838fd-e5bb-4f65-8be0-ee8f6767415a)
 
 ### Code
 ```plantuml
 @startuml
-title Approve Custom Waste Category (Revised)
+title Approve Custom Waste Category
 
 actor Admin
 participant ":AdminUI" as AdminUI <<boundary>>
@@ -402,7 +357,7 @@ end
 ### Code
 ```plantuml
 @startuml
-title Award Challenge Points (Revised)
+title Award Challenge Points
 
 actor Admin
 participant ":AdminUI" as AdminUI <<boundary>>
@@ -473,6 +428,48 @@ end
 @enduml
 ```
 
+## Moderator Communicating with Violating Users
+### Diagram
+![communicating_violation](https://github.com/user-attachments/assets/90031bf1-f3b0-4f00-b5b1-389c781d6ada)
+
+### Code
+```plantuml
+@startuml
+' Sequence Diagram for Communicate with Violating Users
+actor Moderator
+participant ":Moderator" as ModObj
+participant "System" as System
+participant ":User" as UserObj
+participant ":Notification" as NotificationObj
+
+Moderator -> ModObj: communicateWithViolatingUsers(userID, message)
+ModObj -> System: getUser(userID)
+alt User Exists
+    System -> UserObj: retrieveUser(userID)
+    UserObj --> System: userData
+    System --> ModObj: returnUser(userData)
+    ModObj -> NotificationObj: createCommunication(userID, moderatorID, message)
+    NotificationObj -> System: storeMessage(communicationData)
+    System --> NotificationObj: messageStored(true)
+    NotificationObj -> UserObj: sendNotification(message)
+    UserObj --> NotificationObj: notificationDelivered(true)
+    NotificationObj --> ModObj: communicationSent(true)
+    ModObj --> Moderator: showConfirmation("Message sent to user")
+else User Not Found
+    System --> ModObj: error("User not found")
+    ModObj --> Moderator: showError("Invalid user ID")
+end
+
+alt User Responds
+    UserObj -> NotificationObj: respondToModerator(response)
+    NotificationObj -> System: storeResponse(responseData)
+    System --> NotificationObj: responseStored(true)
+    NotificationObj -> ModObj: deliverResponse(response)
+    ModObj --> Moderator: displayUserResponse(response)
+end
+
+@enduml
+```
 
 
 
