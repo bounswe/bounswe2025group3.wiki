@@ -252,6 +252,70 @@ end
 @enduml
 ```
 
+## Approve Custom Waste Category
+### Diagram
+![image](https://github.com/user-attachments/assets/357838fd-e5bb-4f65-8be0-ee8f6767415a)
+
+### Code
+```plantuml
+@startuml
+title Approve Custom Waste Category (Revised)
+
+actor Admin
+participant ":AdminUI" as AdminUI <<boundary>>
+participant ":CategoryService" as CategoryService <<control>>
+participant ":WasteCategory" as WasteCategoryObj <<entity>>
+participant ":NotificationService" as NotificationService <<control>>
+participant ":UserNotifier" as UserNotifier <<control>> ' Represents mechanism to notify user
+
+autonumber ' Optional: helps track steps
+
+' Pre-condition: Admin has identified a pending category request (e.g., from a list)
+' Let's assume the Admin gets the requestID and determines the score details off-diagram.
+
+Admin -> AdminUI: Initiate Approval (requestID, score, unit, rationale)
+AdminUI -> CategoryService: approveCustomCategory(requestID, score, unit, rationale)
+
+alt Request Processing
+    CategoryService -> WasteCategoryObj: findPendingByID(requestID)
+    database DB
+    WasteCategoryObj -> DB : fetch request data
+    DB --> WasteCategoryObj : pending category data
+    WasteCategoryObj --> CategoryService: Found(categoryInstance)
+
+    opt Check if already approved or invalid state
+         CategoryService --> AdminUI: failure("Request already processed or invalid")
+         AdminUI --> Admin: showError("Cannot approve: Request state invalid.")
+    else Request is valid and pending
+        CategoryService -> WasteCategoryObj: applyApprovalDetails(score, unit, rationale)
+        ' WasteCategoryObj internal state updated: isApproved=true, score, unit, rationale set
+
+        CategoryService -> WasteCategoryObj: save()
+        WasteCategoryObj -> DB: update category data (status=approved, score, unit...)
+        alt Save Successful
+            DB --> WasteCategoryObj: success
+            WasteCategoryObj --> CategoryService: saveSuccess()
+
+            CategoryService -> NotificationService: queueUserApprovalNotification(categoryInstance.getUserID(), categoryInstance.getName())
+            NotificationService -> UserNotifier: sendApproval(userID, categoryName) ' Async notification to user
+
+            CategoryService --> AdminUI: success("Category approved and saved.")
+            AdminUI --> Admin: showConfirmation("Category '" + categoryInstance.getName() + "' approved.")
+        else Save Failed
+            DB --> WasteCategoryObj: error
+             WasteCategoryObj --> CategoryService: saveFailure("Database error")
+            CategoryService --> AdminUI: failure("Failed to save approved category.")
+            AdminUI --> Admin: showError("Approval failed during save.")
+        end
+    end
+else Request Not Found
+    WasteCategoryObj --> CategoryService: NotFound()
+    CategoryService --> AdminUI: failure("Pending request not found.")
+    AdminUI --> Admin: showError("Invalid Request ID.")
+end
+
+@enduml
+```
 
 
 
