@@ -317,7 +317,83 @@ end
 @enduml
 ```
 
+## Manage Group Challenges
 
+### Diagram
+
+![image](https://github.com/user-attachments/assets/6c70db22-f19b-4ac8-a2c7-ac3c78fab86d)
+
+### Code
+
+```plantuml
+@startuml
+actor Admin
+participant ":Admin" as AdminObj
+participant ":Challenge" as ChallengeObj
+participant "System" as System
+
+Admin -> AdminObj: manageGroupChallenges()
+AdminObj -> System: requestChallengeList()
+alt Success
+System --> AdminObj: returnChallengeList()
+else Fetch Error
+System --> AdminObj: error("Challenges unavailable")
+AdminObj --> Admin: showError("Failed to load challenges")
+return
+end
+
+alt Create Challenge
+Admin -> AdminObj: createChallenge(challengeDetails)
+alt Valid Details
+AdminObj -> ChallengeObj: initialize(challengeDetails)
+ChallengeObj -> System: saveChallengeData()
+alt Success
+System --> AdminObj: challengeCreated()
+AdminObj --> Admin: showConfirmation("Challenge created")
+else Save Error
+System --> AdminObj: error("Save failed")
+AdminObj --> Admin: showError("Failed to create challenge")
+end
+else Invalid Details
+AdminObj --> Admin: error("Invalid challenge data")
+AdminObj --> Admin: showError("Invalid challenge details")
+end
+else Edit Challenge
+Admin -> AdminObj: editChallenge(challengeID, newDetails)
+alt Challenge Exists
+AdminObj -> ChallengeObj: updateDetails(newDetails)
+ChallengeObj -> System: updateChallengeData()
+alt Success
+System --> AdminObj: challengeUpdated()
+AdminObj --> Admin: showConfirmation("Challenge updated")
+else Update Error
+System --> AdminObj: error("Update failed")
+AdminObj --> Admin: showError("Failed to update challenge")
+end
+else Challenge Not Found
+AdminObj --> Admin: error("Challenge not found")
+AdminObj --> Admin: showError("Challenge does not exist")
+end
+else Delete Challenge
+Admin -> AdminObj: deleteChallenge(challengeID)
+alt Challenge Exists
+AdminObj -> ChallengeObj: remove()
+ChallengeObj -> System: deleteChallengeData()
+alt Success
+System --> AdminObj: challengeDeleted()
+AdminObj --> Admin: showConfirmation("Challenge deleted")
+else Delete Error
+System --> AdminObj: error("Delete failed")
+AdminObj --> Admin: showError("Failed to delete challenge")
+end
+else Challenge Not Found
+AdminObj --> Admin: error("Challenge not found")
+AdminObj --> Admin: showError("Challenge does not exist")
+end
+end
+
+@enduml
+```
 
 
 
