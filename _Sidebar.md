@@ -21,6 +21,7 @@
 - [Huddle #1](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231)
 - [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
 - [Meeting #6](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%236)
+- [Meeting #7](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%237)
 
 
 ## Project Resources
