@@ -279,3 +279,7 @@ Notification "*" -- "1" User : intended for
 
 @enduml
 ```
+
+## Revision History
+
+- **07.04.2025** – [@barathanaslan] updated diagram and code based on recent feedback. Issue: [#57](https://github.com/bounswe/bounswe2025group3/issues/57)
