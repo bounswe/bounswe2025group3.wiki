@@ -471,7 +471,49 @@ end
 @enduml
 ```
 
+## Warn and Suspend Users 
+![Image](https://github.com/user-attachments/assets/6c0b2abb-7913-4912-b193-c449490fd422)
 
+
+**Code:** 
+
+```plantuml
+@startuml
+' Sequence Diagram for Warn/Suspend Users
+actor Moderator
+participant ":Moderator" as ModObj
+participant "System" as System
+participant ":User" as UserObj
+
+Moderator -> ModObj: warnUsers(userID, reason)
+ModObj -> System: getUser(userID)
+alt User Exists
+    System -> UserObj: retrieveUser(userID)
+    UserObj --> System: userData
+    System --> ModObj: returnUser(userData)
+    ModObj -> System: sendWarning(userID, reason)
+    System --> ModObj: warningSent(true)
+    ModObj --> Moderator: showConfirmation("User warned")
+else User Not Found
+    System --> ModObj: error("User not found")
+    ModObj --> Moderator: showError("Invalid user ID")
+end
+
+Moderator -> ModObj: suspendUsers(userID, duration, reason)
+ModObj -> System: getUser(userID)
+alt User Exists
+    System -> UserObj: retrieveUser(userID)
+    UserObj --> System: userData
+    System --> ModObj: returnUser(userData)
+    ModObj -> System: suspendUser(userID, duration, reason)
+    System --> ModObj: suspensionApplied(true)
+    ModObj --> Moderator: showConfirmation("User suspended")
+else User Not Found
+    System --> ModObj: error("User not found")
+    ModObj --> Moderator: showError("Invalid user ID")
+end
+
+@enduml
 
 
 
