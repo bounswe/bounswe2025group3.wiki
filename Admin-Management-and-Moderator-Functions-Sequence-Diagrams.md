@@ -514,7 +514,68 @@ else User Not Found
 end
 
 @enduml
+```
 
+## Reviewed Flagged Content
 
+### Diagram 
+![Image](https://github.com/user-attachments/assets/4f918044-d649-41bf-8daa-e741f35a8575)
 
+### Code
+```plantuml
+
+@startuml
+' Sequence Diagram for Review Flagged Content
+actor Moderator
+participant ":Moderator" as ModObj
+participant "System" as System
+participant "Content" as ContentObj
+
+Moderator -> ModObj: reviewFlaggedContent(contentID)
+ModObj -> System: getFlaggedContent(contentID)
+alt Content Exists
+    System -> ContentObj: retrieveContentDetails(contentID)
+    ContentObj --> System: contentDetails
+    System --> ModObj: returnContent(contentDetails)
+    ModObj --> Moderator: displayContent(contentDetails)
+    Moderator -> ModObj: makeDecision(decision)
+    ModObj -> System: updateContentStatus(contentID, decision)
+    System --> ModObj: statusUpdated(true)
+    ModObj --> Moderator: showConfirmation("Content reviewed")
+else Content Not Found
+    System --> ModObj: error("Content not found")
+    ModObj --> Moderator: showError("Invalid content ID")
+end
+
+@enduml
+```
+
+## Escelate Issues to Admin
+### Diagram
+![Image](https://github.com/user-attachments/assets/ffe98276-ee25-4b44-a0c8-c0bbdc6ba699)
+
+### Code
+```plantuml
+@startuml
+' Sequence Diagram for Escalate Issues to Admin
+actor Moderator
+participant ":Moderator" as ModObj
+participant "System" as System
+participant ":Admin" as AdminObj
+
+Moderator -> ModObj: escalateIssues(issueID, notes)
+ModObj -> System: getIssue(issueID)
+alt Issue Exists
+    System --> ModObj: issueDetails
+    ModObj -> System: forwardToAdmin(issueID, notes)
+    System -> AdminObj: notifyAdmin(issueID, notes)
+    AdminObj --> System: issueReceived(true)
+    System --> ModObj: escalationSent(true)
+    ModObj --> Moderator: showConfirmation("Issue escalated to Admin")
+else Issue Not Found
+    System --> ModObj: error("Issue not found")
+    ModObj --> Moderator: showError("Invalid issue ID")
+end
+
+@enduml```
 
