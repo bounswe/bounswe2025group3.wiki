@@ -1,7 +1,7 @@
 ## Use Case Diagram
 
 ### Diagram
-![use_case_diagram_2](https://github.com/user-attachments/assets/e929d5c2-3c75-426c-a095-a51661906d6d)
+![Image](https://github.com/user-attachments/assets/d61ec34f-9eb3-4887-b720-85190dc211d7)
 
 ### Code
 ```plantuml
@@ -26,7 +26,6 @@ package "User & Account Management" {
   usecase "Set User Location" as SetLocation
   usecase "Enable/Disable Notifications" as ManageNotifications
   usecase "Delete/Deactivate Account" as DeleteAccount
-  usecase "Authenticate Login" as AuthenticateLogin
 }
 
 package "Admin Management" {
@@ -125,6 +124,7 @@ User --> TrackGoalProgress
 User --> CompareProgress
 User --> ViewTips
 User --> SubmitTips
+User --> ShareTips
 User --> ViewRecommendations
 User --> ViewEcoProducts
 User --> JoinChallenge
@@ -159,35 +159,34 @@ Moderator --> WarnUsers
 Moderator --> EscalateIssues
 Moderator --> CommunicateViolations
 
-' Key relationships
+' Key relationships - REVISED
 GoogleLogin ..> Login : "extends"
 UploadProfilePic ..> EditProfile : "extends"
 AddBio ..> EditProfile : "extends"
 SetLocation ..> EditProfile : "extends"
-SignUp ..> AuthenticateLogin : "extends"
-Login ..> AuthenticateLogin : "extends"
-EditProfile ..> ViewProfile : "includes"
+' Removed AuthenticateLogin as a separate use case
 
 UploadWastePhoto ..> LogWaste : "extends"
-ViewWasteLogs ..> LogWaste : "extends"
+ViewWasteLogs ..> LogWaste : "includes"
 ViewSuggestions ..> LogWaste : "extends"
 RequestCustomCategory ..> ApproveCustomCategory : "extends"
 
 SetGoal ..> SelectGoal : "includes"
 CreateCustomGoal ..> SetGoal : "extends"
-TrackGoalProgress ..> LogWaste : "extends"
+' Corrected relationship for TrackGoalProgress
+LogWaste ..> TrackGoalProgress : "includes"
 CompareProgress ..> ViewDataViz : "includes"
 
 ViewTips ..> SearchTips : "includes"
 ViewTips ..> SaveTips : "includes"
-ShareTips ..> ViewTips : "extends"
+' ShareTips is now separate, not an extension of ViewTips
+
 ViewRecommendations ..> ViewEcoProducts : "includes"
 
 JoinTeam ..> CreateChallenge : "extends"
 JoinTeam ..> JoinChallenge : "extends"
-TrackChallengeProgress ..> LogWaste : "extends"
 TrackChallengeProgress ..> TrackActivity : "extends"
-CompleteChallenge ..> TrackChallengeProgress : "extends"
+CompleteChallenge ..> TrackChallengeProgress : "includes"
 CompleteChallenge ..> EarnAchievements : "includes"
 ConnectHealthAPI ..> TrackActivity : "includes"
 
@@ -196,7 +195,8 @@ ViewProgressReports ..> TrackGoalProgress : "extends"
 ViewProgressReports ..> ViewDataViz : "includes"
 EarnAchievements ..> TrackChallengeProgress : "extends"
 EarnAchievements ..> LogWaste : "extends"
-ViewBadges ..> EarnAchievements : "extends"
+' Clarified relationship between achievements and badges
+EarnAchievements ..> ViewBadges : "includes"
 ViewRewards ..> EarnAchievements : "extends"
 ViewEcoWorld ..> EarnAchievements : "extends"
 AwardChallengePoints ..> CompleteChallenge : "includes"
