@@ -49,6 +49,7 @@
 - [Sequence Diagrams - Notification System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Notification-System)
 - [Sequence Diagrams - Tips and Recommendations](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Tips-and-Recommendations)
 - [Sequence Diagrams - Challenge and Activity Tracking](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Challenge-&-Activity-Tracking)
+- [Sequence Diagrams - Waste Tracking and Scoring System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Waste-Tracking-and-Scoring-System)
 
 ## Templates
 - [Issue Template](Issue-Template)
