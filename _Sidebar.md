@@ -48,6 +48,7 @@
 - [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
 - [Sequence Diagrams - Notification System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Notification-System)
 - [Sequence Diagrams - Tips and Recommendations](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Tips-and-Recommendations)
+- [Sequence Diagrams - Challenge and Activity Tracking](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Challenge-&-Activity-Tracking)
 
 ## Templates
 - [Issue Template](Issue-Template)
