@@ -5,7 +5,7 @@
 
 - [x] Ahmet Okta
 - [x] Baran Korkmaz
-- [] Barathan Aslan
+- [ ] Barathan Aslan
 - [x] Berke Kartal
 - [ ] Ege Uslu
 - [x] Mehmet Çağlar Kurt
