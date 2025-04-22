@@ -22,6 +22,7 @@
 - [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
 - [Meeting #6](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%236)
 - [Meeting #7](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%237)
+- [Meeting #8](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%238)
 
 
 ## Project Resources
