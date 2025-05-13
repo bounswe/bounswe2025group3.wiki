@@ -68,10 +68,10 @@
 - [Git Best Practices](Git-Best-Practices)
 - [FAQs on Git](FAQs-on-Git)
 
-## Manuals & Research Doc
-- [User Manual]()
-- [System Manual]()
-- [Research Documentation]()
+## Documentation(Manuals & Research Doc)
+- [User Manual for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/User%E2%80%90Manual%E2%80%90Frontend%E2%80%90Web.md)
+- [System Manual for Frontend-Web]()
+- [Research Documentation for Frontend-Web]()
 
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
