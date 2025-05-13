@@ -70,7 +70,7 @@
 
 ## Documentation(Manuals & Research Doc)
 - [User Manual for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/User%E2%80%90Manual%E2%80%90Frontend%E2%80%90Web)
-- [System Manual for Frontend-Web]()
+- [System Manual for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/System%E2%80%90Manual%E2%80%90Frontend%E2%80%90Web)
 - [Research Documentation for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/Research%E2%80%90Documentation%E2%80%90Frontend%E2%80%90Web)
 
 ## Projects
