@@ -186,6 +186,65 @@ The app uses a bottom tab bar for easy navigation between main features:
 - Use strong passwords
 - Regular password updates
 
+## Admin and Moderator Functions
+
+### User Management
+1. **View All Users**:
+   - Access the admin panel
+   - View list of all registered users
+   - See user details including:
+     - Account status
+     - Role
+     - Registration date
+     - Last login
+
+2. **User Account Management**:
+   - Activate/deactivate user accounts
+   - Change user roles
+   - Update user information
+   - Reset user passwords
+
+### Custom Category Management
+1. **Review Category Requests**:
+   - View pending category requests
+   - See request details:
+     - Category name
+     - Description
+     - Unit of measurement
+     - Requesting user
+
+2. **Approve/Reject Requests**:
+   - Review each request
+   - Add admin notes
+   - Approve or reject with feedback
+   - Notify users of decision
+
+### Content Moderation
+1. **Monitor User Activity**:
+   - Review reported content
+   - Check user logs
+   - Monitor goal progress
+   - Track eco-scores
+
+2. **Take Action**:
+   - Remove inappropriate content
+   - Issue warnings
+   - Suspend accounts if necessary
+   - Maintain community guidelines
+
+### System Management
+1. **Goal Templates**:
+   - Create and edit goal templates
+   - Set default parameters
+   - Update template descriptions
+   - Manage template categories
+
+2. **Waste Categories**:
+   - Manage waste categories
+   - Update category information
+   - Set scoring rules
+   - Maintain category hierarchy
+
 ## Conclusion
 
 The Greener mobile app is designed to make sustainability tracking easy and engaging. Regular use of the app's features will help you maintain eco-friendly habits and contribute to environmental conservation.
