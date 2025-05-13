@@ -68,6 +68,11 @@
 - [Git Best Practices](Git-Best-Practices)
 - [FAQs on Git](FAQs-on-Git)
 
+## Manuals & Research Doc
+- [User Manual]()
+- [System Manual]()
+- [Research Documentation]()
+
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
 
