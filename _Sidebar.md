@@ -27,6 +27,7 @@
 
 
 ## Project Resources
+- [Project Plan](https://github.com/bounswe/bounswe2025group3/wiki/Project-Plan-for-Waste-Tracking-App)
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
 - [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
 - [Scenario #1](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%231)
