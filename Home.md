@@ -3,6 +3,10 @@
 ## About Us
 We are a software project development group for the course ["CmpE352 Introduction to Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Boğaziçi University Computer Engineering Department.
 
+## Project Demo Video
+Please see the [video](https://drive.google.com/file/d/1X8JDeT5VKD1cqRL9XojuL5ndMAu0qMU0/view?usp=sharing).
+
+
 ## Our Team
 - [Ahmet Okta](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet's-Bio)
 - [Baran Korkmaz](https://github.com/bounswe/bounswe2025group3/wiki/Baran's-Bio)
@@ -30,3 +34,5 @@ We are a software project development group for the course ["CmpE352 Introductio
 ## Project Resources
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
 - [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
+
+
