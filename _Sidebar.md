@@ -77,6 +77,7 @@
 ----
 - [User Manual for Frontend-Mobile](https://github.com/bounswe/bounswe2025group3/wiki/User%E2%80%90Manual%E2%80%90Mobile%E2%80%90App)
 - [System Manual for Frontend-Mobile](https://github.com/bounswe/bounswe2025group3/wiki/System%E2%80%90Manual%E2%80%90Frontend%E2%80%90Mobile)
+- [Research Documentation for Mobile](https://github.com/bounswe/bounswe2025group3/wiki/Research-Documentation-for-Mobile)
 
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
