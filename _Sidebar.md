@@ -43,6 +43,7 @@
 - [Scenario #11](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2311)
 - [Scenario #12](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2312)
 - [Scenario #13](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2313)
+- [Scenario #14](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2314)
 
 ## Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
