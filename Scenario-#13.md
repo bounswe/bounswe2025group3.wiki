@@ -1,12 +1,12 @@
 
 
-### User: Jack, a 30-year-old sustainability advocate.
+### User: Efe, a 19-year-old sustainability advocate.
 
-### Want: Jack wants to set a personal waste reduction goal.
+### Want: Efe wants to set a personal waste reduction goal.
 
 ### System Facilitation:
 
-Jack logs into the app and navigates to the Personal Goals section.
+Efe logs into the app and navigates to the Personal Goals section.
 
 He sets a new goal to reduce 50 kg of waste within the next month.
 
