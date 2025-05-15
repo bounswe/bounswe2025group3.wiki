@@ -21,20 +21,28 @@ Visual leaderboards promote friendly competition, displaying top performers in w
 Individuals looking to adopt sustainable habits.
 Schools, businesses, and organizations aiming to engage their members in collective waste reduction efforts.
 Eco-conscious communities interested in tracking and sharing progress.
-Timeline:
-22 February: Selected the project topic and discussed potential features, prepared initial scenarios, elicitation questions, and discussed possible tech stacks.
-5 March: Conducted requirement elicitation by interviewing stakeholders and refining the elicitation questions.
+
+### Timeline:
+22 February-5 March: Selected the project topic and discussed potential features, prepared initial scenarios, elicitation questions, and discussed possible tech stacks.
+
+5 March - 12 March: Conducted requirement elicitation by interviewing stakeholders and refining the elicitation questions.
+
 12 March - 18 April: Completed mockups, class diagrams, UML diagrams, and finalized the system architecture.
-18 April: Formed backend, frontend, and mobile groups; discussed and finalized tech stack (Django, React Native, PostgreSQL).
+
+18 April - 22 April: Formed backend, frontend, and mobile groups; discussed and finalized tech stack (Django, React Native, PostgreSQL).
+
 22 April: Started coding the application; set up repositories and initial project structure.
+
 22 April - 10 May: Implemented authentication, login, waste tracking, and goal setting modules; frontend and mobile teams integrated these features.
+
 10 May - 15 May: Implemented challenge module and community recommendations; frontend team has yet to integrate these features.
+
 ### Methodology:
 SDLC Methodology: Agile, with sprints focused on specific features (authentication, challenges, recommendations).
 Project Management Tools: GitHub for issue tracking and documentation, Figma for mockups and UI design.
 ### Technical Stack:
-Backend: Django, DRF
-### Frontend: React, Tailwind CSS
+### Backend: Django, DRF
+### Frontend: React, CSS
 ### Database: PostgreSQL
 ### Version Control: GitHub
 ### Implementation Details:
@@ -46,6 +54,7 @@ Deployment will follow a CI/CD pipeline on GitHub Actions.
 Complete testing for community and recommendations module.
 Frontend integration for challenge and recommendation features.
 Implement additional user analytics for community engagement.
+
 ## Expected Outcomes from the App:
 
 Increased awareness of personal and community waste levels.
