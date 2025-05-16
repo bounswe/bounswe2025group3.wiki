@@ -42,7 +42,7 @@
 
 - Implemented the backend of goals part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/86). Also see [the commit](https://github.com/bounswe/bounswe2025group3/pull/112/commits/d2bb0b373cf0c35b374ae49ade45347641db6370). I created a feat-goals branch and Ömer merged it. See [the pull request](https://github.com/bounswe/bounswe2025group3/issues/86).
 
-- Implemented the backend of challenges part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/117). I created a branch feat-challenge, committed on it and merged it via [the pull] request(https://github.com/bounswe/bounswe2025group3/pull/130). Since this part is not implemented in frontend, it has no effect on the current application. 
+- Implemented the backend of challenges part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/117). I created a branch feat-challenge, committed on it and merged it via [the pull request](https://github.com/bounswe/bounswe2025group3/pull/130). Since this part is not implemented in frontend, it has no effect on the current application. 
 
 - I wrote a script for creating goal templates. See [the issue](https://github.com/bounswe/bounswe2025group3/issues/116). See [the commit](https://github.com/bounswe/bounswe2025group3/commit/5573674ee207d44c5a170c1359d3e57db02548ed). 
 
@@ -54,3 +54,8 @@
 
 #### Frontend Contributions
 - I created an information box, on which there is a definition fetched from Wikidata API. I prepared the template for my friends so that they can create other examples of it, too. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/133). Also see the [pull request](https://github.com/bounswe/bounswe2025group3/pull/134). 
+
+
+### 7. Milestone Preparations
+- I prepared the executive summary of milestone report. See [the page](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report).
+- I recorded the demo video. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/147).
