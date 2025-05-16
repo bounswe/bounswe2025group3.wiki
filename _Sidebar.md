@@ -89,7 +89,7 @@
 
 ## Documentation(Individual Contributions and/or Milestone Report)
 - [Individual Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Individual-Contributions)
-- [Milestone Report]()
+- [Milestone Report](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report)
 
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
