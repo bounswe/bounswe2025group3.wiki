@@ -40,7 +40,7 @@ Goals part are almost fully functional, except that a waste log does not automat
 Although some of the features are not implemented yet, users are able to try the core functionalities that form the underlying basis of our project. 
 
 
-# Status of Deliverables
+## Status of Deliverables
 
 | Deliverable            | Description                         | Status     | Related Link                      |
 |------------------------|-------------------------------------|------------|-----------------------------|
