@@ -4,7 +4,7 @@
 
 Greener is a sustainability-focused platform that empowers individuals to track and improve their environmental impact. Our application allow users to record their recycling and waste collection activities, earning points for their contributions, which can be used to climb leaderboards, join challenges, and set personal environmental goals. Greener also offers tips and suggestions to help users adopt more eco-friendly habits. By turning sustainable actions into a rewarding and engaging experience, Greener aims to raise awareness and inspire positive change for a greener future.
 
-### Current Status
+### Current Status of The Platform
 
 The Greener web and mobile applications are successfully implemented. You can see and try our platform through https://ecochallenge-frontend.onrender.com/ .
 However, not all the features are fully functional right now. Here are the current working functionalities:
@@ -37,9 +37,26 @@ We decided to leave Challenges part as a future feature, as well. Still, we have
 Goals part are almost fully functional, except that a waste log does not automatically increase the related goal progress yet. Despite that we have the necessary signal mechanism, there are some minor issues while deploying. 
 
 ### Overall Summary
-Although some of the features are not implemented yet, users are able to try the core functionalities that forms the underlying basis of our project. 
+Although some of the features are not implemented yet, users are able to try the core functionalities that form the underlying basis of our project. 
 
 
 # Status of Deliverables
+
+| Deliverable            | Description                         | Status     | Related Link                      |
+|------------------------|-------------------------------------|------------|-----------------------------|
+| User [Feature]              | Implement user/profile management        | ✅ Done     | See the code base of https://github.com/bounswe/bounswe2025group3 |
+| Authentication [Feature]              | Implement authentication (including Google and GitHub)         | ✅ Done | See the code base of https://github.com/bounswe/bounswe2025group3           |
+| Waste Log [Feature]          | Implement waste logging            | ✅ Done | See the code base of https://github.com/bounswe/bounswe2025group3                       |
+| Goals [Feature]          | Implement goal setting       | ✅ Done | See the code base of https://github.com/bounswe/bounswe2025group3        |
+| Challenges [Feature]       | Implement challenges part                | 🔄 In Progress |                             |
+| Leaderboard [Feature]        | Implement leaderboards part                | 🔄 In Progress |                             |
+| Final Deployment Web      | Deploy to production on web              | ✅ Done | https://ecochallenge-frontend.onrender.com/                         |
+| Final Deployment Mobile      | Deploy to production on mobile                | ✅ Done | Download the apk file  |
+| Wikipages    | Diagrams, Meeting Notes, Research Docs                | ✅ Done |  https://github.com/bounswe/bounswe2025group3/wiki               |
+| Demo Video       | 3-4 mins of video showcase                | ✅ Done | https://drive.google.com/file/d/1X8JDeT5VKD1cqRL9XojuL5ndMAu0qMU0/view?usp=sharing  |
+| Project Plan       | Describe the structure of project                | ✅ Done | https://github.com/bounswe/bounswe2025group3/wiki/Project-Plan-for-Waste-Tracking-App    |
+| Final Release     | Release a version of the project                | ✅ Done |https://github.com/bounswe/bounswe2025group3/releases/tag/v1.0.0  |
+| Milestone Report       | Report the progress               | ✅ Done | https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Repor |
+
 
 
