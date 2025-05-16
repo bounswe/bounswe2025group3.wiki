@@ -42,13 +42,4 @@ Although some of the features are not implemented yet, users are able to try the
 
 # Status of Deliverables
 
-| Deliverable            | Description                         | Due Date   | Status     | Notes                       |
-|------------------------|-------------------------------------|------------|------------|-----------------------------|
-| Feature A              | Implement core functionality        | 2025-05-20 | ✅ Done     | Completed ahead of schedule |
-| Feature B              | Add user authentication             | 2025-05-25 | 🔄 In Progress | Backend complete           |
-| Documentation          | Write user and API docs             | 2025-05-30 | ❌ Not Started |                             |
-| Testing & QA           | Unit and integration testing        | 2025-06-01 | 🔄 In Progress | Partial coverage            |
-| Final Deployment       | Deploy to production                | 2025-06-05 | ❌ Not Started |                             |
-| Feature A              | Implement core functionality        | 2025-05-20 | ✅ Done     | Completed ahead of schedule |
-| Feature A              | Implement core functionality        | 2025-05-20 | ✅ Done     | Completed ahead of schedule |
 
