@@ -1,5 +1,3 @@
-# Individual Contribution Reports
-
 ## Personal Information
 - **Name**: Mehmet Emin Atak
 - **Student ID**: 2021400282
