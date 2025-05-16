@@ -34,12 +34,23 @@
 - The team was split into backend, frontend-web, and frontend-mobile subteams. I was on the backend team.
 - Researched on Database tech-stack. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/76). 
 - Prepared a wiki page for gathering the research of the backend team. See [the related Wiki page](https://github.com/bounswe/bounswe2025group3/wiki/Backend-Research).
+- Researched on alternatives of Digital Ocean for deployment. We decided on Render with Ömer. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/109). 
 
 ### 6. Development Contributions
 #### Backend Contributions:
-- Implemented the waste logging part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/84). Also see [the commit](https://github.com/bounswe/bounswe2025group3/pull/89/commits/db62d9d364ad2e21eff9b60b82ee4e898d28d5ad). I created a feat/waste branch and Ömer merged it. See [the pull request](https://github.com/bounswe/bounswe2025group3/pull/89). 
+- Implemented the backend of waste part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/84). Also see [the commit](https://github.com/bounswe/bounswe2025group3/pull/89/commits/db62d9d364ad2e21eff9b60b82ee4e898d28d5ad). I created a feat/waste branch and Ömer merged it. See [the pull request](https://github.com/bounswe/bounswe2025group3/pull/89). 
 
-- Implemented the goals part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/86). Also see [the commit](https://github.com/bounswe/bounswe2025group3/pull/112/commits/d2bb0b373cf0c35b374ae49ade45347641db6370). I created a feat-goals branch and Ömer merged it. See [the pull request](https://github.com/bounswe/bounswe2025group3/issues/86).
+- Implemented the backend of goals part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/86). Also see [the commit](https://github.com/bounswe/bounswe2025group3/pull/112/commits/d2bb0b373cf0c35b374ae49ade45347641db6370). I created a feat-goals branch and Ömer merged it. See [the pull request](https://github.com/bounswe/bounswe2025group3/issues/86).
 
-- Implemented the challenges part. That included creating serializers, views, urls, models, apps, signals, services Python files.
+- Implemented the backend of challenges part. That included creating serializers, views, urls, models, apps, signals, services Python files. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/117). I created a branch feat-challenge, committed on it and merged it via [the pull] request(https://github.com/bounswe/bounswe2025group3/pull/130). Since this part is not implemented in frontend, it has no effect on the current application. 
 
+- I wrote a script for creating goal templates. See [the issue](https://github.com/bounswe/bounswe2025group3/issues/116). See [the commit](https://github.com/bounswe/bounswe2025group3/commit/5573674ee207d44c5a170c1359d3e57db02548ed). 
+
+- I wrote some unit tests for goals part. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/110). See [the commit](https://github.com/bounswe/bounswe2025group3/commit/8cf4f9280c0afd4d91754558496de43b3a3bc59c). 
+
+- Along with the Berke from the frontend team, we connected the backend and frontend of goals. Updated the code. Made some changes on the classes. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/141). See [one of the commits](https://github.com/bounswe/bounswe2025group3/commit/693c9205d313edcd77cf3acaa5e06e7a66560cd3). Also see [the pull request](https://github.com/bounswe/bounswe2025group3/pull/146).
+
+- I reviewed a [pull request](https://github.com/bounswe/bounswe2025group3/pull/143). I did not merge it, since it was not going to be in the deployed version. 
+
+#### Frontend Contributions
+- I created an information box, on which there is a definition fetched from Wikidata API. I prepared the template for my friends so that they can create other examples of it, too. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/133). Also see the [pull request](https://github.com/bounswe/bounswe2025group3/pull/134). 
