@@ -87,6 +87,10 @@
 - [System Manual for Frontend-Mobile](https://github.com/bounswe/bounswe2025group3/wiki/System%E2%80%90Manual%E2%80%90Frontend%E2%80%90Mobile)
 - [Research Documentation for Mobile](https://github.com/bounswe/bounswe2025group3/wiki/Research-Documentation-for-Mobile)
 
+## Documentation(Individual Contributions and/or Milestone Report)
+- [Individual Contributions]()
+- [Milestone Report]()
+
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
 
