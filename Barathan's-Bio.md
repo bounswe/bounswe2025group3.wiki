@@ -21,8 +21,8 @@ Fetches up-to-date environmental indicators from **global-warming.org** and guar
 
 Used by **EnvironmentalStat** component to show a random fact with context-aware iconography and styling in the mobile app.
 
-<details>
-<summary><strong>Implementation highlights (click)</strong></summary>
+
+### Implementation highlights
 
 * Written in **TypeScript**; zero external dependencies.
 * All I/O is `fetch`-based and wrapped in `try/catch`; each helper validates the upstream payload before use.
@@ -30,7 +30,7 @@ Used by **EnvironmentalStat** component to show a random fact with context-aware
 * Fallback pool covers plastic waste, deforestation, extinction rates, and water scarcity to ensure a stat is always shown.
 
 Source: merged in [#140](https://github.com/bounswe/bounswe2025group3/pull/140).
-</details>
+
 
 ---
 
