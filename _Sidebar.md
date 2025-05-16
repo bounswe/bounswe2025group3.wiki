@@ -88,8 +88,11 @@
 - [Research Documentation for Mobile](https://github.com/bounswe/bounswe2025group3/wiki/Research-Documentation-for-Mobile)
 
 ## Documentation(Individual Contributions and/or Milestone Report)
-- [Individual Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Individual-Contributions)
 - [Milestone Report](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report)
+### Individual Contributions
+- [Individual Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Individual-Contributions)
+- [Mehmet Emin's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mehmet-Emin's-Contributions)
+
 
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
