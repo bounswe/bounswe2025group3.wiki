@@ -58,5 +58,10 @@ Although some of the features are not implemented yet, users are able to try the
 | Final Release     | Release a version of the project                | ✅ Done |https://github.com/bounswe/bounswe2025group3/releases/tag/v1.0.0  |
 | Milestone Report       | Report the progress               | ✅ Done | https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Repor |
 
+## Personal Contribution Table
+
+| Name            | Summary of Work |
+|-----------------|-----------------|
+| Barathan Aslan  | Mobile-app features (admin/mod pages & UI tweaks [#120](https://github.com/bounswe/bounswe2025group3/issues/120), visual fixes [#122](https://github.com/bounswe/bounswe2025group3/issues/122))—built and iterated jointly with Ahmet Okta’s steady groundwork—plus fault-tolerant Environmental Stats API [#140](https://github.com/bounswe/bounswe2025group3/pull/140), Jest/RNTL test suite [link](https://github.com/bounswe/bounswe2025group3/tree/mobile-unit-tests/practice-app/MobileApp/__tests__), and cross-branch merge coordination [#127](https://github.com/bounswe/bounswe2025group3/issues/127). |
 
 
