@@ -38,7 +38,7 @@ Source: merged in [#140](https://github.com/bounswe/bounswe2025group3/pull/140).
 
 | ✔︎ | Work item | Proof |
 |----|-----------|-------|
-| ⬜ | Environmental Statistics Service API – design & implementation | PR [#140](https://github.com/bounswe/bounswe2025group3/pull/140) |
-| ⬜ | Mobile unit-test suite (Jest + React Native Testing Library) | [`mobile-unit-tests` branch → `/practice-app/MobileApp/__tests__`](https://github.com/bounswe/bounswe2025group3/tree/mobile-unit-tests/practice-app/MobileApp/__tests__) |
-| ⬜ | Code review / manual merge of multiple branches | Issue [#127](https://github.com/bounswe/bounswe2025group3/issues/127) |
-| ⬜ | Continuous commits across semester (features, refactors, hot-fixes) | [GitHub activity graph](https://github.com/barathanaslan?tab=overview) |
+| ✅ | Environmental Statistics Service API – design & implementation | PR [#140](https://github.com/bounswe/bounswe2025group3/pull/140) |
+| ✅ | Mobile unit-test suite (Jest + React Native Testing Library) | [`mobile-unit-tests` branch → `/practice-app/MobileApp/__tests__`](https://github.com/bounswe/bounswe2025group3/tree/mobile-unit-tests/practice-app/MobileApp/__tests__) |
+| ✅ | Code review / manual merge of multiple branches | Issue [#127](https://github.com/bounswe/bounswe2025group3/issues/127) |
+| ✅ | Continuous commits across semester (features, refactors, hot-fixes) | [GitHub activity graph](https://github.com/barathanaslan?tab=overview) |
