@@ -50,7 +50,7 @@
 - With help from Ömer, integrated Google Auth to Backend.
 - Created and worked on multiple branches and posted pull requests to ensure correct convention. [Example Pull Request](https://github.com/bounswe/bounswe2025group3/pull/134)
 - Posted, reviewed pull requests to the develop branch after created successful features : [Example Pull Request](https://github.com/bounswe/bounswe2025group3/pull/146)
-- Tried to implement unit tests, but for some reason jest was having compatibility issues with react-router-dom v7 (as mentioned in Selman's Contributions). The tests worked fine in lower versions, but I did not want to risk the dependancies of the main app, therefore successful frontend unit tests are not included by me.
+- Tried to implement unit tests, but for some reason jest was having compatibility issues with react-router-dom v7 (as mentioned in Selman's Contributions). The tests worked fine in lower versions, but I did not want to risk the dependancies of the main app, therefore I could not implement successful frontend unit tests.
 
 #### Backend Contributions:
 - Collaborated with Emin to enhance the goals/goals API for a better structure. [Issue Link](https://github.com/bounswe/bounswe2025group3/issues/141)
