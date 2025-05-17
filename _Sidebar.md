@@ -96,6 +96,7 @@
 - [Ahmet Okta's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet-Okta's-Contributions)
 - [Mehmet Caglar Kurt's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mehmet-Caglar-Kurt's-Contribution-Report)
 - [Berke Kartal's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Berke-Kartal's-Contributions)
+- [Ömer Faruq's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/%C3%96mer-Faruq's-Contributions)
 
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
