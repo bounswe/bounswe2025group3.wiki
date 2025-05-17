@@ -58,6 +58,12 @@ Although some of the features are not implemented yet, users are able to try the
 | Final Release     | Release a version of the project                | ✅ Done |https://github.com/bounswe/bounswe2025group3/releases/tag/v1.0.0  |
 | Milestone Report       | Report the progress               | ✅ Done | https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Repor |
 
+## Decision and Choices
+
+For documentation we kept things light on rules and heavy on usefulness. We drafted three short issue templates—bug, documentation, and testing—in .github/ISSUE_TEMPLATE so anyone could open a clear ticket in seconds, yet we never forced everything into a template when it didn’t fit. Meeting notes follow the same spirit: we jot down only what matters, and we even logged a spur-of-the-moment chat as Huddle #1 because a quick decision still deserved a paper-trail [see](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231). The [wiki](https://github.com/bounswe/bounswe2025group3/wiki)’s landing page then links out to these notes, diagrams, and research so newcomers can find things without digging. Everyone writes their own bits—no dedicated scribe—so pages stay fresh and the load is shared.
+
+Our development flow is equally flexible. Instead of passing tasks down an assembly line, each teammate grabs work that matches their bandwidth or interest, and we shuffle tickets around whenever someone slips behind schedule. Although we started with loose “backend / web / mobile” circles, anyone was free to hop branches, pair up, or finish a stalled feature the moment it mattered. That mix-and-match approach kept the project moving without bogging us down in process, while the links in every issue and pull request still let us trace who did what and when.
+
 ## Personal Contribution Table
 
 | Name            | Summary of Work |
