@@ -39,7 +39,11 @@
 
 ### 5. Technical Research and Team Structure
 - Joined subteam Backend.
-- Researched technologies : Django Rest Framework, React, CSS.
+- Researched technologies : Django REST Framework (Python 3.9+),
+Spring Boot (Java 17+),
+Database Systems,
+MySQL 8.0+,
+PostgreSQL 14.0+
 
 ---
 
