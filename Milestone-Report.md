@@ -81,7 +81,9 @@ Below is the table that provides a summary of contributions of each team member,
 
 
 # Evaluations of Tools & Lessons Learned
-We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. 
+We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. < br/>
+
+As tech stack on implementation, we chose Django, React, Figma and Render. Below you will find evaluations of those, as well. 
 
 ### GitHub
 Since almost none of us were used to GitHub before, we had some difficulties on tracking the issues and tasks on GitHub at first. Moreover, we did not pull request exactly as we should have done. For instance, we sometimes directly committed to a branch, which lead some confusions and conflicts. 
@@ -101,6 +103,11 @@ We set up regular team meetings on Google Meet. We took notes and shared with ev
 * We could set more team meetings, especially in the implementation part.
 * We could set private meetings, in order to speed up the process. For example, to solve a bug, someone from backend and someone from frontend should have met on Google Meet. We did this a few times, but it was rare. 
 
+### Django
+It was easy to use Django and its integration with PostgreSQL.
+
+* First creating a proper class diagram is crucial while using Django. It eases the process enormously. 
+
 ### Figma
 * We arrange some UI design here for different pages and share the links of them to show our team.
 * We set in Figma our color codes, our structure of pages and harmony of different pages.
@@ -109,4 +116,8 @@ We set up regular team meetings on Google Meet. We took notes and shared with ev
 * We can fastly manipulate css and js files and saw the difference we made instantaneously.
 * We clustered different groups, pages in pur folder so all the team and other teams like backend, can easily understand how our project works.
  
+### Render
+We deployed our project on Render, which provides a free tier both for backend and frontend. 
 
+* We could select other platforms, since sometimes our website is not displayed immediately. There can be a few seconds of loading screen, caused by Render. 
+* We could try deploying backend and frontend seperately. For instance, Vercel is very easy to deploy frontend. 
