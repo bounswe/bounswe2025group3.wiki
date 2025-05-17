@@ -18,14 +18,13 @@
 
 ### 3. Requirements Engineering
 - Contributed to brainstorming on requirements. Suggested my own requirements and questions. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/13).
-- Reviewed the Draft Requirements, Elicitation Questions. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/27).
 - Created scenarios [#9](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%239) and [#10](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2310). 
 - Drawed the mockup for scenario #9 and [#12](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2312). Also see [the related issue](https://github.com/bounswe/bounswe2025group3/issues/37).
 
 ### 4. Modeling and Design
 - Drawed the sequence diagram for Challenge and Activity Tracking part. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/43).
 - I reviewed and suggested a revision on the usecase/class diagrams. I proposed my own revisions as well. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/57).
-- I created an issue for updating our diagrams based on the feedback coming from the assistan. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/68). 
+- I created an issue for updating our diagrams based on the feedback coming from the assistant. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/68). 
 
 
 ### 5. Technical Research and Team Structure
