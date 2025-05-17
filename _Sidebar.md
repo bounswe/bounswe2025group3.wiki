@@ -98,7 +98,7 @@
 - [Berke Kartal's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Berke-Kartal's-Contributions)
 - [Ömer Faruq's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/%C3%96mer-Faruq's-Contributions)
 - [Nilsu Tüysüz's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Nilsu-Tüysüz's-Contributions)
-
+- [Mustafa Taha's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mustafa-Taha's-Contributions)
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
 
