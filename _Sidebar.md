@@ -93,6 +93,7 @@
 - [Selman Akman's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Selman-Akman's-Contributions)
 - [Mehmet Emin's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mehmet-Emin's-Contributions)
 - [Barathan Aslan's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Barathan-Aslan's-Contributions)
+- [Ahmet Okta's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet-Okta's-Contributions)
 
 
 ## Projects
