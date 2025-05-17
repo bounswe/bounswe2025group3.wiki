@@ -30,7 +30,7 @@ Hiding admin and moderator pages,[Issue](https://github.com/bounswe/bounswe2025g
 
 (https://github.com/bounswe/bounswe2025group3/commit/35707332a8c1ed3268e37429437a64fec2eaefb9)
 (https://github.com/bounswe/bounswe2025group3/commit/0c36c782bae838fbd3155b33778270b4b1100956)
-(https://github.com/bounswe/bounswe2025group3/commit/ecddfffcec16377a1321d26667a44582f99bd380)
+(https://github.com/bounswe/bounswe2025group3/commit/ecddfffcec16377a1321d26667a44582f99bd380)  
 Register fix, (https://github.com/bounswe/bounswe2025group3/commit/a405bec2bfd7e53f0a6000c5ff9be2b896a05979)
 
 Reviewed the pull requst for mobile branch into develop branch, [Pull Request](https://github.com/bounswe/bounswe2025group3/pull/140)
