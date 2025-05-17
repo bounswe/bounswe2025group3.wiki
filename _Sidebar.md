@@ -90,8 +90,9 @@
 ## Documentation(Individual Contributions and/or Milestone Report)
 - [Milestone Report](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report)
 ### Individual Contributions
-- [Individual Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Individual-Contributions)
+- [Selman Akman's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Selman-Akman's-Contributions)
 - [Mehmet Emin's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mehmet-Emin's-Contributions)
+- [Mehmet Emin's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Barathan-Aslan's-Contributions)
 
 
 ## Projects
