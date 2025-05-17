@@ -90,8 +90,14 @@ Since almost none of us were used to GitHub before, we had some difficulties on 
 * We should warn each other on other platforms, even if we created a related issue on GitHub. This ensures the proper communication. 
 * We should not create almost-duplicate issues, since they accumulate and may result in missing important issues. For example, one issue for sequence diagrams may be enough, instead of one for each diagram. 
 
-... to be continued
+### WhatsApp
 
+* We should have texted to each other more frequently, especially after a critical change. 
+* We could be more active, since it is the most common communication platform.
 
+### Google Meet
+We set up regular team meetings on Google Meet. We took notes and shared with everyone. 
 
+* We could set more team meetings, especially in the implementation part.
+* We could set private meetings, in order to speed up the process. For example, to solve a bug, someone from backend and someone from frontend should have met on Google Meet. We did this a few times, but it was rare. 
 
