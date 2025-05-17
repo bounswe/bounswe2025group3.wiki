@@ -54,5 +54,5 @@
 
 
 ### 7. Milestone Preparations
-- I prepared the executive summary of milestone report. See [the page](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report).
+- I prepared the executive summary of milestone report and contribution table. With Çağlar, we wrote evaluations part. See [the page](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report).
 - I recorded the demo video. See [the related issue](https://github.com/bounswe/bounswe2025group3/issues/147).
