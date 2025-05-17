@@ -101,3 +101,12 @@ We set up regular team meetings on Google Meet. We took notes and shared with ev
 * We could set more team meetings, especially in the implementation part.
 * We could set private meetings, in order to speed up the process. For example, to solve a bug, someone from backend and someone from frontend should have met on Google Meet. We did this a few times, but it was rare. 
 
+### Figma
+* We arrange some UI design here for different pages and share the links of them to show our team.
+* We set in Figma our color codes, our structure of pages and harmony of different pages.
+
+### React
+* We can fastly manipulate css and js files and saw the difference we made instantaneously.
+* We clustered different groups, pages in pur folder so all the team and other teams like backend, can easily understand how our project works.
+ 
+
