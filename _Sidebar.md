@@ -2,18 +2,18 @@
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
-- [Baran's Bio](Baran's-Bio)
 - [Barathan's Bio](Barathan's-Bio)
 - [Berke's Bio](Berke's-Bio)
 - [Caglar's Bio](Caglar's-Bio)
-- [Ege's Bio](Ege's-Bio)
 - [Mehmet Emin's Bio](Mehmet-Emin's-Bio)
 - [Nilsu's Bio](Nilsu's-Bio)
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 - [Ömer's Bio](Ömer's-Bio)
 
-## Meeting Notes
+
+## Archive
+### Meeting Notes
 - [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
 - [Meeting #2](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%232)
 - [Meeting #3](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%233)
