@@ -2,6 +2,7 @@
 
 ## Labs
 - [Lab 1](Lab-1)
+- [Lab 1 Meeting Notes](Lab-1-Meeting-Notes)
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
