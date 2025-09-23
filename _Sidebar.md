@@ -7,7 +7,7 @@
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
 - [Barathan's Bio](Barathan's-Bio)
-- Berkay's Bio
+- [Berkay's Bio](Berkay's-Bio)
 - [Berke's Bio](Berke's-Bio)
 - [Caglar's Bio](Caglar's-Bio)
 - [Mehmet Emin's Bio](Mehmet-Emin's-Bio)
