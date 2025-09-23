@@ -6,14 +6,14 @@
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
 - [Barathan's Bio](Barathan's-Bio)
+- Berkay's Bio
 - [Berke's Bio](Berke's-Bio)
 - [Caglar's Bio](Caglar's-Bio)
 - [Mehmet Emin's Bio](Mehmet-Emin's-Bio)
 - [Nilsu's Bio](Nilsu's-Bio)
+- [Ömer's Bio](Ömer's-Bio)
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
-- [Ömer's Bio](Ömer's-Bio)
-- Berkay's Bio
 
 
 ## Project Resources
