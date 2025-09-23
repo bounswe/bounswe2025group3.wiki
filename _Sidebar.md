@@ -1,5 +1,8 @@
 # [Home](Home)
 
+## Labs
+- [Lab 1](Lab-1)
+
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
 - [Barathan's Bio](Barathan's-Bio)
@@ -10,20 +13,6 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 - [Ömer's Bio](Ömer's-Bio)
-
-
-## Archive
-### Meeting Notes
-- [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
-- [Meeting #2](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%232)
-- [Meeting #3](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%233)
-- [Meeting #4 (with Assistant)](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%234-(with-Assistant))
-- [Huddle #1](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231)
-- [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
-- [Meeting #6](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%236)
-- [Meeting #7](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%237)
-- [Meeting #8](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%238)
-- [Meeting #9](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%239)
 
 
 ## Project Resources
@@ -101,4 +90,18 @@
 - [Mustafa Taha's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mustafa-Taha's-Contributions)
 ## Projects
 - [bounswe2025group3 Project](bounswe2025group3-Project)
+
+
+## Archive
+### Meeting Notes
+- [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
+- [Meeting #2](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%232)
+- [Meeting #3](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%233)
+- [Meeting #4 (with Assistant)](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%234-(with-Assistant))
+- [Huddle #1](https://github.com/bounswe/bounswe2025group3/wiki/Huddle-%231)
+- [Meeting #5](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%235)
+- [Meeting #6](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%236)
+- [Meeting #7](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%237)
+- [Meeting #8](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%238)
+- [Meeting #9](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%239)
 
