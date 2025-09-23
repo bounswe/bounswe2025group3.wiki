@@ -2,7 +2,7 @@ Lab 1 Attendees:
 
 - [Barathan Aslan](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90BA)
 - [Selman Akman](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90SA)
-- [Mustafa Taha Söylemez](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90MTS)
+- [Mustafa Taha Söylemez](https://github.com/bounswe/bounswe2025group3/wiki/lab1-MTS)
 - [Ömer Faruk Bayram](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90OFB)
 - [Çağlar Kurt](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90CK)
 - [Ahmet Okta](https://github.com/bounswe/bounswe2025group3/wiki/lab1%E2%80%90AO)
