@@ -13,6 +13,7 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 - [Ömer's Bio](Ömer's-Bio)
+- Berkay's Bio
 
 
 ## Project Resources
