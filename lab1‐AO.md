@@ -1,1 +1,1 @@
-To be edited
+- Participated in the discussions.
