@@ -13,6 +13,8 @@
 
 
 ### Berke Kartal
+- Contributed to project discussions.
+- Helped to create the updated format of the Lab Report, [here](https://github.com/bounswe/bounswe2025group3/issues/167)
 
 ### Çağlar Kurt
 
