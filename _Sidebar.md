@@ -1,7 +1,7 @@
 # [Home](Home)
 
 ## Labs
-- [Lab 1](Lab-1)
+- [Lab1](Lab1)
 - [Lab 1 Meeting Notes](Lab-1-Meeting-Notes)
 
 ## Team Members
