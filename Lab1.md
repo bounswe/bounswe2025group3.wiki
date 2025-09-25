@@ -19,6 +19,11 @@
 ### Çağlar Kurt
 
 ### Selman Akman
+- Contributed to discussions on requirements revision and identifying necessary changes
+- Participated in planning meetings and developing the communication plan
+- Helped organize repository branches and prepare a rough plan up to Milestone 
+- Brainstormed potential pitfalls before the first milestone
+- Assisted in documenting the lab report
 
 ### Ömer Faruk Bayram
 - Contributed to discussions.
