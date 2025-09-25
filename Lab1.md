@@ -1,7 +1,8 @@
 # Lab 1 Report:
 
 ### Barathan Aslan
-
+- Participated in the discussion on all matters.
+- Took the meeting notes during the meeting and later organized them to the document and written them to the [wiki page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-1-Meeting-Notes)
 ### Mustafa Taha Söylemez
 - Moved all the legacy code to a folder called **/archive** and opened a PR, [here](https://github.com/bounswe/bounswe2025group3/pull/157).
 - Created the initial GitHub Projects views, [here](https://github.com/orgs/bounswe/projects/124/views/1).
