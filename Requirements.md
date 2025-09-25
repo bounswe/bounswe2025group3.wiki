@@ -51,7 +51,7 @@
 1.1.1.6 Users shall have a unique username visible to other users.<br>
 1.1.1.7 Users shall be able to set their own passwords, but they must meet minimum security requirements (e.g., at least 8 characters including letters and numbers).<br>
 1.1.1.8 Users shall have a profile picture.<br>
-1.1.1.9 Users should have the option to log in via Google. (optional).<br>
+1.1.1.9 Users should have the option to log in via Google and Github. (optional).<br>
 1.1.1.10 Users shall be able to reset their password using a "Forgot Password" feature.
 
 #### 1.1.2 Account Management Requirements
@@ -71,10 +71,8 @@
 1.1.3.2 Admin shall be able to create, edit, and delete user accounts.<br>
 1.1.3.3 Admin shall be able to assign or remove moderator roles.<br>
 1.1.3.4 Admin shall be able to review and manage reported content.<br>
-1.1.3.5 Admin shall be able to disable or suspend accounts violating policies.<br>
-1.1.3.6 Admin shall have access to platform analytics and user activity logs.<br>
-1.1.3.7 Admin shall be able to modify platform-wide settings and configurations.<br>
-1.1.3.8 Admin shall be able to send notifications or announcements to all users.
+1.1.3.5 Admin shall be able to modify platform-wide settings and configurations.<br>
+1.1.3.6 Admin shall be able to send notifications or announcements to all users.
 
 #### 1.1.4 Moderator Requirements
 
@@ -82,7 +80,7 @@
 1.1.4.2 Moderator shall be able to warn, suspend, or ban users based on violations.<br>
 1.1.4.3 Moderator shall be able to escalate critical issues to the Admin.<br>
 1.1.4.4 Moderator shall have access to reported user activity logs.<br>
-1.1.4.5 Moderator shall be able to communicate with users regarding content violations.
+
 
 ### 1.2 Waste Tracking & Scoring System Requirements
 
