@@ -30,8 +30,8 @@
 ### Nilsu Tüysüz
 - Contacted the team about the missing Lab and introduced myself to new member and updated the WhatsApp Group members
 - Became the Group communicator
-- Examined the Greener App Second Term Roadmap ,recommendations, newly opened issues and assigned myself the revision of issue 1.2
-- Recommended to learn and use the GitHub's roadmap better this time since we couldn't manage it effectively last semester. Also recommendation of more frequent communication with the team through Whatsapp and creation/recreation of simpler scenarios since the last time we   couldn't find very basic scenarios on the demo day.
+- Examined the Greener App Second Term Roadmap ,recommendations, newly opened issues and assigned myself the revision of issue 1.1
+- Recommended to learn and use the GitHub's roadmap better this time since we couldn't manage it effectively last semester. Also recommendation of more frequent communication with the team through Whatsapp and creation/recreation of simpler scenarios since the last time we couldn't find very basic scenarios on the demo day.
 
 
 ### Ömer Faruk Bayram
