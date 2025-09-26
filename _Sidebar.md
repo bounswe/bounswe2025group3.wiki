@@ -16,8 +16,32 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 
+## Templates
+- [Issue Template](Issue-Template)
+- [Scenario Template](Scenario-Template)
+- [Pull Request Template](Pull-Request-Template)
+
+## Research on Git
+- [What is Git?](What-is-Git)
+- [Advantages of Git](Advantages-of-Git)
+- [Git Workflow](Git-Workflow)
+- [Git Commands](Git-Commands)
+- [Git Best Practices](Git-Best-Practices)
+- [FAQs on Git](FAQs-on-Git)
+
+## Projects
 
 ## Project Resources
+
+## Software Design Diagrams
+
+## Documentation(Manuals & Research Doc)
+
+## CMPE352 Archive
+### Projects
+- [bounswe2025group3 Project](bounswe2025group3-Project)
+
+### Project Resources
 - [Project Plan](https://github.com/bounswe/bounswe2025group3/wiki/Project-Plan-for-Waste-Tracking-App)
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
 - [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
@@ -36,7 +60,7 @@
 - [Scenario #13](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2313)
 - [Scenario #14](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2314)
 
-## Software Design Diagrams
+### Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
 
@@ -51,19 +75,9 @@
 - [Sequence Diagrams - Auth (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Authentication)
 - [Sequence Diagrams - Session Management (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Session-Management)
 
-## Templates
-- [Issue Template](Issue-Template)
-- [Scenario Template](Scenario-Template)
-- [Pull Request Template](Pull-Request-Template)
-## Research on Git
-- [What is Git?](What-is-Git)
-- [Advantages of Git](Advantages-of-Git)
-- [Git Workflow](Git-Workflow)
-- [Git Commands](Git-Commands)
-- [Git Best Practices](Git-Best-Practices)
-- [FAQs on Git](FAQs-on-Git)
 
-## Documentation(Manuals & Research Doc)
+
+### Documentation(Manuals & Research Doc)
 - [User Manual for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/User%E2%80%90Manual%E2%80%90Frontend%E2%80%90Web)
 - [System Manual for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/System%E2%80%90Manual%E2%80%90Frontend%E2%80%90Web)
 - [Research Documentation for Frontend-Web](https://github.com/bounswe/bounswe2025group3/wiki/Research%E2%80%90Documentation%E2%80%90Frontend%E2%80%90Web)
@@ -78,7 +92,7 @@
 - [System Manual for Frontend-Mobile](https://github.com/bounswe/bounswe2025group3/wiki/System%E2%80%90Manual%E2%80%90Frontend%E2%80%90Mobile)
 - [Research Documentation for Mobile](https://github.com/bounswe/bounswe2025group3/wiki/Research-Documentation-for-Mobile)
 
-## Documentation(Individual Contributions and/or Milestone Report)
+### Documentation(Individual Contributions and/or Milestone Report)
 - [Milestone Report](https://github.com/bounswe/bounswe2025group3/wiki/Milestone-Report)
 ### Individual Contributions
 - [Selman Akman's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Selman-Akman's-Contributions)
@@ -90,11 +104,7 @@
 - [Ömer Faruq's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/%C3%96mer-Faruq's-Contributions)
 - [Nilsu Tüysüz's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Nilsu-Tüysüz's-Contributions)
 - [Mustafa Taha's Contributions](https://github.com/bounswe/bounswe2025group3/wiki/Mustafa-Taha's-Contributions)
-## Projects
-- [bounswe2025group3 Project](bounswe2025group3-Project)
 
-
-## Archive
 ### Meeting Notes
 - [Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%231)
 - [Meeting #2](https://github.com/bounswe/bounswe2025group3/wiki/Meeting-%232)
