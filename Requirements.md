@@ -166,17 +166,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.4.1.1 The system should allow users to access a database of eco-friendly tips ("Use reusable shopping bags instead of plastic bags" etc.).<br>
 1.4.1.2 The system shall categorize tips by sustainability topic, such as: waste reduction ("Try composting your food waste" etc.), energy saving ("Unplug devices when not in use" etc.), water conservation ("Fix leaks to save water" etc.).<br>
 1.4.1.3 The system shall allow users to search for specific tips using keywords.<br>
-1.4.1.4 The system should allow users to save or favorite tips for later use.<br>
-1.4.1.5 The system should allow users to submit their own sustainability tips for others to see.<br>
-1.4.1.6 The system should display trending or most-liked tips to encourage engagement.<br>
-1.4.1.7 The system shall allow users to share tips with friends or in community challenges.<br>
-1.4.1.8 The system should reward users for contributing valuable tips (leaderboard points etc.).
-
-#### 1.4.2 Recommendations Requirements
-
-1.4.2.1 The system shall personalize tip recommendations based on user waste tracking data (if a user logs a lot of plastic waste, they get tips on plastic reduction etc.).<br>
-1.4.2.2 The system shall provide recommendations for eco-friendly alternatives to common waste-generating products, such as: cloth bags instead of plastic bags etc.<br>
-1.4.2.3 The system shall allow users to share eco-friendly product recommendations with friends or in community challenges.
+1.4.1.4 The system shall allow users to save or favorite tips for later use.<br>
+1.4.1.5 The system shall allow users to submit their own sustainability tips for others to see.<br>
+1.4.1.6 The system shall display trending or most-liked tips to encourage engagement.<br>
+1.4.1.7 The system shall allow users to share tips with friends.<br>
+1.4.1.8 The system shall reward users for contributing valuable tips (leaderboard points etc.).
 
 ### 1.5 Challenge and Activity Tracking Requirements
 
