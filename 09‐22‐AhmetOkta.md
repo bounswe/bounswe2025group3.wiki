@@ -1,0 +1,3 @@
+- Participated in the discussions
+- Revised the requirements 1.4. [Issue #163](https://github.com/bounswe/bounswe2025group3/issues/163)
+- This week I was recalling React Native and I was working on revising Mobile Application to make better UI and trying to fix bugs, also aiming for cleaner code. Will add codes later.
