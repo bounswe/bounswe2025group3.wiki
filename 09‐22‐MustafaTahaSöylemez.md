@@ -1,0 +1,3 @@
+- Discussed what we should do in the first week so that we can be ready from the beginning.
+- Made the revision of our 1.5 requirements. See the [issue #164 here](https://github.com/bounswe/bounswe2025group3/issues/164)
+- Also reviewed Mehmet Emin's revision of the requirements as he requested. Check the [Issue #162](https://github.com/bounswe/bounswe2025group3/issues/162)
