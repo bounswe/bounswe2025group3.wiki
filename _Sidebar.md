@@ -18,7 +18,9 @@
 
 ## Weekly Reports
 <details>
-<summary>Ahmet Okta</summary>
+ <summary>Ahmet Okta</summary>
+
+ - [09-22-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90AhmetOkta)
 </details>
 
 <details>
