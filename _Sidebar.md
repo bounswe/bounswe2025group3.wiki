@@ -34,8 +34,10 @@
 </details>
 
 <details>
-<summary>Mehmet Emin Atak</summary>
-* Week1
+  <summary>Mehmet Emin Atak</summary>
+
+  - [09-22-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90MehmetEminAtak)
+
 </details>
 
 <details>
