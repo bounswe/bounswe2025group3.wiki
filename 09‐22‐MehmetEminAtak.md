@@ -1,0 +1,4 @@
+- Participated to the brainstorming on domain picking, planning and other related tasks for this lab.
+- Reviewed the PR of Mustafa Taha. [Related review](https://github.com/bounswe/bounswe2025group3/pull/157#pullrequestreview-3259474011)
+- Revised the requirements 1.3. Was assigned to [Issue #162](https://github.com/bounswe/bounswe2025group3/issues/162)
+- Managed the individual reports page. Created and assigned myself to [Issue #171](https://github.com/bounswe/bounswe2025group3/issues/171)
