@@ -16,6 +16,50 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 
+## Weekly Reports
+<details>
+<summary>Ahmet Okta</summary>
+</details>
+
+<details>
+<summary>Barathan Aslan</summary>
+</details>
+
+<details>
+<summary>Berke Kartal</summary>
+</details>
+
+<details>
+<summary>Mehmet Çağlar Kurt</summary>
+</details>
+
+<details>
+<summary>Mehmet Emin Atak</summary>
+* Week1
+</details>
+
+<details>
+<summary>Muhammed Berkay Keskin</summary>
+</details>
+
+<details>
+<summary>Mustafa Taha Söylemez</summary>
+</details>
+
+<details>
+<summary>Nilsu Tüysüz</summary>
+</details>
+
+<details>
+<summary>Selman Akman</summary>
+</details>
+
+<details>
+<summary>Ömer Faruk Bayram</summary>
+</details>
+
+
+
 ## Templates
 - [Issue Template](Issue-Template)
 - [Scenario Template](Scenario-Template)
