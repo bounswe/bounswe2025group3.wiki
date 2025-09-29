@@ -87,11 +87,11 @@
 #### 1.2.1 Waste Logging Requirements
 
 1.2.1.1 Users shall be able to manually log their waste (e.g., “I reduced plastic bottle usage by X amount”).<br>
-1.2.1.2 Waste details shall include "date of disposal" and users shall be able to enter date of disposal.<br>
-1.2.1.3 Waste details shall include "waste category/type (plastic, food, electronic, etc.)" and users shall be able to choose waste category.<br>
-1.2.1.4 Waste details shall include "quantity (weight, volume, or item count)" and users shall be able to choose quantity (scoring system and metrics will be determined according to waste category and quantity details combinedly. we should determine the score of every category&quantity.).<br>
-1.2.1.5 Waste details should include "location (optional)" and users should be able to enter location.<br>
-1.2.1.6 Users should be able to upload a photo of their waste for confirmation and controlling purposes.
+1.2.1.2 Waste details shall include "date of disposal," automatically set to the current date but editable by users.<br>
+1.2.1.3 Waste details shall include "waste category/type (plastic, food, electronic, etc.)" and users shall be able to select from predefined categories.<br>
+1.2.1.4 Waste details shall include "quantity (item count or estimated weight or volume)" and users shall select or input quantity. Scoring will be based on category and quantity.<br>
+1.2.1.5 Waste details should include "location" (optional, e.g., city or country) selected from a dropdown to standardize input.<br>
+1.2.1.6 The system shall provide a simple interface to log waste, with dropdown menus for categories and quantities to minimize input errors.
 
 #### 1.2.2 Waste Tracking System Requirements
 
@@ -103,7 +103,7 @@
 #### 1.2.3 Waste Reduction Suggestion Requirements
 
 1.2.3.1 The system should provide suggested actions to help users reduce their waste based on logged waste data.<br>
-1.2.3.2 The system should link waste reduction suggestions to relevant community challenges, eco-friendly product recommendations as alternatives.
+1.2.3.2 The system shall offer optional community challenges (e.g., “Zero plastic week”) that users can join to earn extra points.
 
 #### 1.2.4 Scoring System Requirements
 
@@ -142,7 +142,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.<br>
 1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).<br>
 1.2.4.5 Users shall earn extra points by completing challenges.<br>
-1.2.4.6 The scoring system shall incentivize not just the quantity, but regularity of users' waste reduction activities.<br>
+1.2.4.6 The system shall incentivize regular waste reduction by awarding +5 points for logging waste at least 5 days in a week.<br>
 1.2.4.7 System shall allow a maximum of 100 points per challenge.
 
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
