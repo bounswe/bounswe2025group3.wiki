@@ -27,6 +27,7 @@ We are a software project development group for the courses ["CmpE451 Project De
 
 ## CMPE451 Project
 ### Project Resources
+- [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
 ### Project Demo Video
 
 ## CMPE352 Archive
