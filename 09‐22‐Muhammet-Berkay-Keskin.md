@@ -2,3 +2,4 @@
 - Talked about the contact platform.
 - Reviewed Mehmet Emin's PR. [Related review](https://github.com/bounswe/bounswe2025group3/issues/171#issuecomment-3344312958)
 - Created [my wiki bio page](https://github.com/bounswe/bounswe2025group3/wiki/Berkay's-Bio)
+- Revised section 1.6 of requirements, see related issue [here](https://github.com/bounswe/bounswe2025group3/issues/165#issuecomment-3345211396).
