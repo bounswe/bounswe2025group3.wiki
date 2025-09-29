@@ -35,7 +35,7 @@
 
 <details>
 <summary>Mehmet Çağlar Kurt</summary>
-  - [09-22-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/9.22-contribution-caglar)
+  - [09-22-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90CaglarKurt)
 </details>
 
 <details>
