@@ -46,7 +46,9 @@
 </details>
 
 <details>
-<summary>Muhammed Berkay Keskin</summary>
+<summary>Muhammet Berkay Keskin</summary>
+
+  - [09-22-Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90Muhammet-Berkay-Keskin)
 </details>
 
 <details>
