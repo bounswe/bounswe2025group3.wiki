@@ -1,2 +1,3 @@
 - Contributed to brainstorming of revision of requirements.
 - Reviewed the sub issue of revised requirement.
+- I participated that issue no:161 for the requirement 1.2 includings.
