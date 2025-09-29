@@ -1,0 +1,3 @@
+- Had a medical report, couldn't participate in the discussions in class. Made my comments/recommendations later on.
+- Revised the requirements 1.1. [Issue #163](https://github.com/bounswe/bounswe2025group3/issues/163)
+- This week I revised all the previous documents, became the communicator and edited the whatsapp group members.
