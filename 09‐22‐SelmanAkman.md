@@ -1,0 +1,3 @@
+- I have updated the existing wiki page and sidebar from CMPE352 and adapt it to the CMPE451 course and the current project group. See the [issue #168 here](https://github.com/bounswe/bounswe2025group3/issues/168)
+- I have participated to discussions and expressed my opinions about: planning the revision of the requirements, identifying and discussing the points in the requirements that need changes, meeting planning, communication plan, organizing the branches, rough plan preparation until Milestones 1, brainstorming on potential pitfalls until the first milestone  
+- I have assisted to lab report documentation.  
