@@ -1,0 +1,2 @@
+- Contributed to the discussions on the project plan and team organization for the current semester.
+- Took the notes and wrote the [lab 1 report](https://github.com/bounswe/bounswe2025group3/wiki/Lab-1-Meeting-Notes).
