@@ -27,6 +27,8 @@
 <summary>Barathan Aslan</summary>
 </details>
 
+ - [09-22-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90BarathanAslan)
+
 <details>
 <summary>Berke Kartal</summary>
 </details>
