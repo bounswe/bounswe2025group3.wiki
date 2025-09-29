@@ -18,7 +18,9 @@
 - Helped to create the updated format of the Lab Report, [here](https://github.com/bounswe/bounswe2025group3/issues/167)
 
 ### Çağlar Kurt
-
+- Contributed to brainstorming sessions on domain selection, planning, and other related tasks for this lab.
+- Presented opinions about updates for revisions of requirements.
+- Participated in discusses.
 ### Selman Akman
 - Contributed to discussions on requirements revision and identifying necessary changes
 - Participated in planning meetings and developing the communication plan
