@@ -34,7 +34,7 @@ We are a software project development group for the courses ["CmpE451 Project De
 Please see the [video](https://drive.google.com/file/d/1X8JDeT5VKD1cqRL9XojuL5ndMAu0qMU0/view?usp=sharing).
 
 ### Project Resources
-- [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/Requirements)
+- [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352-Requirements)
 - [Elicitation Questions & Answers](https://github.com/bounswe/bounswe2025group3/wiki/Elicitation-Questions-&-Answers)
 
 
