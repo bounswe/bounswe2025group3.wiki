@@ -274,7 +274,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 ### 1.7.3 Internationalization (i18n) Standards Requirements
 
-1.7.3.1 The system shall provide the correct format of date, according to user's location.
+1.7.3.1 The system shall provide the correct format of date, according to user's location.<br>
 1.7.3.2 The system shall interpret the decimal formatting correctly, according to user's location. 
 
 ## 2. Non-Functional Requirements
