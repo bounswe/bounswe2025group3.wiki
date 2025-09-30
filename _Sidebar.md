@@ -67,7 +67,7 @@
 <summary>Nilsu Tüysüz</summary>
 
   - [09-22-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90NilsuTüysüz)
-
+  - [09-30-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9030%E2%80%90NilsuTüysüz)
 
 </details>
 
