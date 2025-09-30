@@ -1,24 +1,21 @@
-# Lab 1 Report:
+# Lab 2 Report:
+
+### Ahmet Okta
 
 ### Barathan Aslan
-
-
-### Mehmet Emin Atak
-
 
 ### Berke Kartal
 
 ### Çağlar Kurt
 
-### Selman Akman
+### Muhammet Berkay Keskin
 
+### Mehmet Emin Atak
+
+### Mustafa Taha Söylemez
 
 ### Nilsu Tüysüz
 
-
 ### Ömer Faruk Bayram
 
-### Ahmet Okta
-
-
-### Muhammet Berkay Keskin
+### Selman Akman
