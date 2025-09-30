@@ -6,16 +6,22 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 - Ensure sufficient color contrast and scalable text.
 - Support full keyboard navigation.
 - Follow consistent and predictable navigation patterns.
-- Ensure compatibility with assistive technologies.
+- Ensure compatibility with assistive technologies. 
+
+
 ## 2. Activity Streams 2.0 – RELEVANT
 - Represent user activities in a standardized format.
 - Enable interoperability and data portability.
 - Support social engagement through activity feeds, sharing, and reactions.
+
+
 ## 3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
 - Use consistent device descriptions for IoT integration.
 - Ensure smart devices interoperate across systems.
 - Support event-based interactions (e.g., alerts, triggers).
+
+
 ## 4. Internationalization (i18n) Standards – RELEVANT
-- Use standard language tags (BCP 47).
+- _Use standard language tags (BCP 47)._ Since we have only English as a language option, we do not need any language tag. 
 - Support both left-to-right and right-to-left scripts.
-- Apply locale-appropriate formats for dates, numbers, and currencies.
+- _Apply locale-appropriate formats for dates, numbers, and currencies._ We can update the waste log part for numbers (decimals). We can update the date typing according to the locale of user.
