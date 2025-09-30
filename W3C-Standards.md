@@ -22,6 +22,8 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 
 
 ## 4. Internationalization (i18n) Standards – RELEVANT
-- _Use standard language tags (BCP 47)._ Since we have only English as a language option, we do not need any language tag. 
+- Use standard language tags (BCP 47). 
+> Since we have only English as a language option, we do not need any language tag. 
 - Support both left-to-right and right-to-left scripts.
-- _Apply locale-appropriate formats for dates, numbers, and currencies._ We can update the waste log part for numbers (decimals). We can update the date typing according to the locale of user.
+- Apply locale-appropriate formats for dates, numbers, and currencies.
+> We can update the waste log part for numbers (decimals). We can update the date typing according to the locale of user.
