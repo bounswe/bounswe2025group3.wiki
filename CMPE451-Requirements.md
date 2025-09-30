@@ -272,6 +272,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.7.2.1 The system shall send reminders to users when they are falling behind their goals.<br>
 1.7.2.2 The system shall send motivational messages when users achieve milestones ("Great job! You've reduced 5 kg of waste!" etc.).  
 
+### 1.7.3 Internationalization (i18n) Standards Requirements
+
+1.7.3.1 The system shall provide the correct format of date, according to user's location.
+1.7.3.2 The system shall interpret the decimal formatting correctly, according to user's location. 
+
 ## 2. Non-Functional Requirements
 
 ### 2.1 Performance & Scalability Requirements
