@@ -207,7 +207,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 1.6.1.5 The system shall allow a global leaderboard, combining all waste types into a single ranking.<br>
 1.6.1.6 The system shall allow users to filter the leaderboard by timeframe (daily, weekly, monthly).<br>
-1.6.1.7 Team progress should be displayed on a public leaderboard with filters for institution type, or region.<br>
+1.6.1.7 Team progress displayed on public leaderboards shall also show community impact summaries (e.g., total kg diverted and participation count) for the selected timeframe.<br>
 1.6.1.8 There should be leaderboard recognition like "top scorers highlighted monthly." (optional).<br>
 1.6.1.9 There should be dynamic leaderboards like time-based (monthly, yearly) and category-based (plastic, paper, e-waste, etc.). (optional)
 
@@ -217,6 +217,9 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.6.2.2 The system shall generate progress reports with data visualizations, including:
   * Pie charts to show waste distribution by type for category-based breakdown (Plastic: 20%, Paper: 30%, Battery: 10% etc.)
   * Bar charts to show waste trends over time for time-based tracking (January, February, March comparison, January vs. February waste reduction etc.)<br>
+
+1.6.2.3 The system shall provide a community impact dashboard (global/city/team) showing total reductions, trends, and category breakdowns with timeframe filters and a visible “last updated” timestamp.<br>
+1.6.2.4 The system shall provide a “Your Impact → Community” view that attributes a user’s logged actions and challenge results to community totals (e.g., “You contributed 2.3% of plastic reduction this month”).<br>
 
 #### 1.6.3 Achievements and Rewards Requirements
 
