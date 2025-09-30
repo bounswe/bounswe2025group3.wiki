@@ -1,3 +1,17 @@
+#### **Attendees**
+
+* Barathan  
+* Selman  
+* Çağlar  
+* Berke  
+* Ömer  
+* Emin  
+* Berkay  
+* Ahmet  
+* Taha  
+
+---
+
 #### **Agenda**
 
 * Organizing the branches  
