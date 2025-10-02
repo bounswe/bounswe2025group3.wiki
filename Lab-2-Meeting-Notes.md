@@ -52,4 +52,4 @@
 - **Add Requirements**:
   - Needed requirements will be added.
   - Ensure each team member completes their assigned sub-requirement review and revisions.
-  - W3C Standards Page and evaluation with our project added. [W3C Standards](https://github.com/bounswe/bounswe2025group3/wiki/W3C-Standards)
+- W3C Standards Page and evaluation with our project added. [W3C Standards](https://github.com/bounswe/bounswe2025group3/wiki/W3C-Standards)
