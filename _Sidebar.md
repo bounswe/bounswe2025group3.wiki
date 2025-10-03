@@ -75,6 +75,7 @@
 <summary>Selman Akman</summary>
 
   - [09-22-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90SelmanAkman)
+  - [09-30-SelmanAkman]()
 </details>
 
 <details>
