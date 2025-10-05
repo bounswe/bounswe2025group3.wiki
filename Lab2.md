@@ -11,6 +11,8 @@
 - Participated in the discussions about smart environment and community health.
 - Added related requirements to smart environments, valueing contributions, [here](https://github.com/bounswe/bounswe2025group3/issues/178)
 ### Muhammet Berkay Keskin
+- Contributed to the discussions on implementing W3C standards.
+- Started editing requirements according to the criteria on [this issue](https://github.com/bounswe/bounswe2025group3/issues/179#issue-3469272307)
 
 ### Mehmet Emin Atak
 - Participated in the brainstorming on integrating the W3C standards.
