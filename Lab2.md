@@ -1,6 +1,7 @@
 # Lab 2 Report:
 
 ### Ahmet Okta
+- Participated in the discussions.
 
 ### Barathan Aslan
 
