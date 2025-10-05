@@ -1,7 +1,7 @@
 # Welcome to the bounswe2025group3 wiki!
 
 ## About Us
-We are a software project development group for the courses ["CmpE451 Project Developlment in Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) and ["CmpE352 Introduction to Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Boğaziçi University Computer Engineering Department.
+We are a software project development group for the courses ["CmpE451 Project Development in Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) and ["CmpE352 Introduction to Software Engineering"](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) at Boğaziçi University Computer Engineering Department.
 
 ## Our Team
 - [Ahmet Okta](https://github.com/bounswe/bounswe2025group3/wiki/Ahmet's-Bio)
