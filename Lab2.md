@@ -8,7 +8,8 @@
 - Participated in the discussions about integrating the Activity Streams 2.0 protocol.
 - Added and changed the related requirements for adopting to the Smart Environments ‐ Visibility of Community Impact, [here](https://github.com/bounswe/bounswe2025group3/issues/181)
 ### Çağlar Kurt
-
+- Participated in the discussions about smart environment and community health.
+- Added related requirements to smart environments, valueing contributions, [here](https://github.com/bounswe/bounswe2025group3/issues/178)
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
