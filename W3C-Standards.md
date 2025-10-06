@@ -3,7 +3,9 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 
 ## 1. Web Content Accessibility Guidelines (WCAG) 2.1 AA – RELEVANT
 - Provide text alternatives for non-text content.
+> We can provide image names in case the image is not visible or in case the cursor is on the image for a period. 
 - Ensure sufficient color contrast and scalable text.
+> Although we have a color palette with a good contrast in general, we can update some parts where bright green and white are hard to distinguish.
 - Support full keyboard navigation.
 - Follow consistent and predictable navigation patterns.
 - Ensure compatibility with assistive technologies. 
@@ -19,6 +21,7 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 - Use consistent device descriptions for IoT integration.
 - Ensure smart devices interoperate across systems.
 - Support event-based interactions (e.g., alerts, triggers).
+> We do not have any features related to WoT technologies, therefore these are not related for our project.
 
 
 ## 4. Internationalization (i18n) Standards – RELEVANT
