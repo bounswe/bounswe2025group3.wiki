@@ -1,5 +1,5 @@
 - Created the issue about the integrations of W3C standards. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/172)
-- Created the wiki page on W3C standards. Also edited the page according to our final decisions on part "Internationalization (i18n)". [Related page](https://github.com/bounswe/bounswe2025group3/wiki/W3C-Standards)
+- Created the wiki page on W3C standards. Also edited the page according to our final decisions on parts "WCAG", "WoT" and "Internationalization (i18n)". [Related page](https://github.com/bounswe/bounswe2025group3/wiki/W3C-Standards)
 - Added the requirements 1.7.3 & 1.7.5 accordingly. [Related page.](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
 - I analyzed the "Fairness & Non-Discrimination" and "Privacy by Design" specifications, wrote new requirements accordingly. [Issue #175](https://github.com/bounswe/bounswe2025group3/issues/175) & [Issue #173](https://github.com/bounswe/bounswe2025group3/issues/173)
 - I reviewed the issue #178. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/178)
