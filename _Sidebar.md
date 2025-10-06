@@ -39,6 +39,8 @@
 <summary>Berke Kartal</summary>
 
  - [09-22-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90BerkeKartal)
+ - [09-29-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90BerkeKartal)
+
 </details>
 
 <details>
