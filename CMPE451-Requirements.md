@@ -273,6 +273,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 1.7.3.1 The system shall provide the correct format of date, according to user's location.<br>
 1.7.3.2 The system shall interpret the decimal formatting correctly, according to user's location. 
+
 #### 1.7.4 Recognition & Feedback Requirements
 1.7.4.1 The system shall recognize and highlight positive contributions through achievements, badges, and community leaderboards.
 
@@ -283,6 +284,10 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.7.4.4 User feedback data shall be moderated and monitored for abusive content by Moderators.
 
 1.7.4.5 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).
+
+#### 1.7.5 Privacy Requirements
+1.7.5.1 The system shall ask for only relevant data from the users.
+1.7.5.2 The system shall provide a contract for consent on data use.
 
 ## 2. Non-Functional Requirements
 
