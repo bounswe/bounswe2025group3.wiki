@@ -39,8 +39,12 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 
 
 ## 4. Internationalization (i18n) Standards – RELEVANT
+
 - Use standard language tags (BCP 47). 
-> Since we have only English as a language option, we do not need any language tag. 
+> Current single-language implementation does not require language tagging.
+
 - Support both left-to-right and right-to-left scripts.
+> Addressed in requirements 1.7.3.3 and 1.7.3.4 - Text input fields (waste descriptions, challenge descriptions, tips, user bios) will support both LTR and RTL text entry with automatic direction detection. This future-proofs the platform for potential Arabic, Hebrew, or other RTL language support without requiring immediate multi-language implementation.
+
 - Apply locale-appropriate formats for dates, numbers, and currencies.
-> We can update the waste log part for numbers (decimals). We can update the date typing according to the locale of user.
+> Addressed in new requirement 1.7.3.5 - Date formats will adapt to user location (DD/MM/YYYY vs MM/DD/YYYY vs YYYY-MM-DD). Decimal formatting in waste logging and number displays will follow locale conventions (comma vs. point separators).
