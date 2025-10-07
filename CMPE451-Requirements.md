@@ -274,9 +274,13 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.7.3 Internationalization (i18n) Standards Requirements
 
 1.7.3.1 The system shall provide the correct format of date, according to user's location.<br>
+
 1.7.3.2 The system shall interpret the decimal formatting correctly, according to user's location. 
-1.7.3.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.
+
+1.7.3.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.  
+
 1.7.3.4 The system shall display text content based on the detected text direction of the input (automatic RTL/LTR detection for user-generated content).
+
 1.7.3.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).
 
 #### 1.7.4 Recognition & Feedback Requirements
