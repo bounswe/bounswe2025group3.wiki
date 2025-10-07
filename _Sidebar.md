@@ -18,6 +18,12 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 
+## Milestones
+
+- [Milestone 1 Report](milestone1-report)
+- [Milestone 2 Report](milestone2-report)
+- [Milestone 3 Report](milestone3-report)
+
 ## Weekly Reports
 <details>
  <summary>Ahmet Okta</summary>
