@@ -50,9 +50,8 @@
 1.1.1.5 Users shall be able to enable or disable notifications.<br>
 1.1.1.6 Users shall have a unique username visible to other users.<br>
 1.1.1.7 Users shall be able to set their own passwords, but they must meet minimum security requirements (e.g., at least 8 characters including letters and numbers).<br>
-1.1.1.8 Users shall be able to have a profile picture.<br>
-1.1.1.9 Users should have the option to log in via Google and Github. (optional).<br>
-1.1.1.10 Users shall be able to reset their password using a "Forgot Password" feature.
+1.1.1.8 Users should have the option to log in via Google and Github. (optional).<br>
+1.1.1.9 Users shall be able to reset their password using a "Forgot Password" feature.
 
 #### 1.1.2 Account Management Requirements
 
