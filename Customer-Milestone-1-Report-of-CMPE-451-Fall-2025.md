@@ -1,6 +1,7 @@
-# Milestone 1 Report
-
 ## Due Dates
+
+- Pre-release of the software (21/10/2025, 08:00)
+- Other deliverables (24/10/2025, 17:00)
 
 ## Deliverables
 
@@ -12,6 +13,7 @@
 - Milestone review 
 - Individual contributions 
 - A pre-release version of the software
+- A demo of the project
 
 ## Roadmap
 
