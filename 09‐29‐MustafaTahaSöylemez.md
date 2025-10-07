@@ -1,0 +1,2 @@
+- Contributed to the discussion about internationalization of our product.
+- Updated the roadmap according to our plan [here](https://github.com/orgs/bounswe/projects/124)
