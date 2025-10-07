@@ -183,10 +183,6 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.5.1.11 Participants who complete a challenge shall earn extra challenge points.<br>
 1.5.1.12 The challenge creator shall not be able to set arbitrary challenge points (to prevent abuse, e.g., creating a 1 million-point challenge).
 
-#### 1.5.2 Activity Tracking Requirements
-
-1.5.2.1 Users shall be able to track sustainable activities like walking or biking.<br>
-1.5.2.2 The system should be able to get data directly from APIs like Apple Health or Google Fit. (optional)
 
 ### 1.6 Leaderboard, Data Visualization, Achievements and Rewards Requirements
 
