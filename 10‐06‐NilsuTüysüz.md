@@ -1,13 +1,13 @@
-Completed the issue [#180](url), contributed to the discussions about roadmap,enhancements,elicitation questions.
+Completed the issue [#180](https://github.com/bounswe/bounswe2025group3/issues/180), and the issue [#](url) contributed to the discussions about roadmap,enhancements,elicitation questions.
 
 Revised and closed issues:
 
-[text](url)
+[#164](https://github.com/bounswe/bounswe2025group3/issues/164)
 
-[text](url)
+[#167](https://github.com/bounswe/bounswe2025group3/issues/167)
 
-[text](url)
+[#177](https://github.com/bounswe/bounswe2025group3/issues/177)
 
-[text](url)
+[#182](https://github.com/bounswe/bounswe2025group3/issues/182)
 
-[text](url)
+[#184](https://github.com/bounswe/bounswe2025group3/issues/184)
