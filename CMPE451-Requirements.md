@@ -165,8 +165,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.4.1.4 The system shall allow users to favorite tips for later use.<br>
 1.4.1.5 The system shall allow users to submit their own sustainability tips for others to see.<br>
 1.4.1.6 The system shall display trending or most-liked tips to encourage engagement.<br>
-1.4.1.7 The system shall allow users to share tips with friends.<br>
-1.4.1.8 The system shall reward users for contributing valuable tips (leaderboard points etc.).
+1.4.1.7 The system shall reward users for contributing valuable tips (leaderboard points etc.).
 
 ### 1.5 Challenge and Activity Tracking Requirements
 
