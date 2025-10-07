@@ -28,7 +28,7 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 > Addressed in requirements 2.2.2.5 and 2.2.2.6 (enhanced 2.2.2.3) - Users can export their complete activity data (waste logs, challenges, achievements) in machine-readable format (JSON or CSV) within 48 hours. This satisfies both Activity Streams principles and GDPR/KVKK data portability requirements.
 
 - Support social engagement through activity feeds, sharing, and reactions.
-> Addressed in requirements 1.6.4.1 - Community-wide statistics and milestones are displayed to encourage engagement (challenge participation counts, daily waste totals, community achievements). Tip sharing already supported with activity logging. Focus is on aggregate social updates rather than individual activity streams for simpler implementation.
+> Addressed in requirements 1.6.4.1 - Community-wide statistics and milestones are displayed to encourage engagement (challenge participation counts, daily waste totals, community achievements).
 
 
 ## 3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
