@@ -2,13 +2,21 @@ W3C Standards
 These standards are relevant guidelines for all projects. They ensure accessibility, interoperability, inclusivity, and sustainability across platforms. Not every project will apply all of them, but each team should consider the relevance of each.
 
 ## 1. Web Content Accessibility Guidelines (WCAG) 2.1 AA – RELEVANT
+
 - Provide text alternatives for non-text content.
-> We can provide image names in case the image is not visible or in case the cursor is on the image for a period. 
+> Addressed in requirement 2.5.2.3 - Critical navigation elements (homepage, profile, settings icons) will include descriptive alt text. Chart and visualization elements covered in 1.6.2.2 with alt text for context.
+
 - Ensure sufficient color contrast and scalable text.
-> Although we have a color palette with a good contrast in general, we can update some parts where bright green and white are hard to distinguish.
+> Addressed in requirement 2.5.2.7 - Text will be scalable up to 200%. Color contrast maintained through existing UI design guidelines, with attention to bright green/white combinations in current palette.
+
 - Support full keyboard navigation.
+> Addressed in requirements 2.5.2.4 and 2.5.2.5 - All interactive elements (waste logging, challenge creation, goal setting, leaderboards, navigation) will be accessible via keyboard with visible focus indicators.
+
 - Follow consistent and predictable navigation patterns.
-- Ensure compatibility with assistive technologies. 
+> Addressed in requirement 2.5.2.6 - Navigation patterns will remain consistent across all features (dashboard, challenges, tips, leaderboard, profile) to ensure predictability.
+
+- Ensure compatibility with assistive technologies.
+> Partially addressed through requirements 2.5.2.3, 2.5.2.4, and 2.5.2.7 - Basic compatibility through proper HTML semantics, alt text for navigation, and keyboard support.
 
 
 ## 2. Activity Streams 2.0 – RELEVANT
