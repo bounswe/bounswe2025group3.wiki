@@ -20,7 +20,7 @@
 
 ## Milestones
 
-- [Milestone 1 Report](milestone1-report)
+- [Customer Milestone 1 Report of CMPE 451 Fall 2025](Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 - [Milestone 2 Report](milestone2-report)
 - [Milestone 3 Report](milestone3-report)
 
