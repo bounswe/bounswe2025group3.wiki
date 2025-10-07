@@ -256,6 +256,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | Challenge Champion   | Complete **5 community challenges**        | 🏆 Extra challenge score                |
 | Zero Waste Legend    | Reach **5,000+ score**                     | 🌍💚 Name displayed in "Hall of Fame"  |
 
+
+#### 1.6.4 Community Activity Updates Requirements
+
+1.6.4.1 The system shall display aggregated community statistics to foster social engagement, including: challenge participation counts (e.g., "600 people joined this challenge today"), daily/weekly waste reduction totals (e.g., "25 tons of waste recycled today"), milestone celebrations (e.g., "Community reached 1 million points!").
+
 ### 1.7 Other System Requirements
 
 #### 1.7.1 Authentication Requirements
@@ -282,8 +287,14 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.7.4.4 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).
 
 #### 1.7.5 Privacy Requirements
+
 1.7.5.1 The system shall ask for only relevant data from the users.
 1.7.5.2 The system shall provide a contract for consent on data use.
+
+#### 1.7.6 Activity Data Standards Requirements
+
+1.7.6.1 The system shall store user activities (waste logging, challenge participation, goal achievements, badge earnings) in a structured, standardized format to enable future interoperability.
+1.7.6.2 Activity data shall include: activity type (waste logged, challenge joined, goal achieved, etc.), timestamp, actor (user), object (waste item, challenge, goal), and result (points earned, badge unlocked).
 
 ## 2. Non-Functional Requirements
 
@@ -315,8 +326,10 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 2.2.2.1 The platform shall comply with GDPR/KVKK regulations to ensure user data privacy.<br>
 2.2.2.2 User data shall be anonymized before being used for analytics or research purposes.<br>
-2.2.2.3 The platform shall allow users to request data deletion in compliance with GDPR/KVKK.
+2.2.2.3 The platform shall allow users to request data export and data deletion in compliance with GDPR/KVKK requirements.
 2.2.2.4 The system shall retain user data only for as long as necessary to provide services or as required, with inactive accounts archived after 12 months and deleted after 24 months of inactivity.
+2.2.2.5 The system shall provide users with the ability to export their personal data (profile information, waste logs, challenge history, achievements, and activity history) in a machine-readable format (JSON or CSV).
+2.2.2.6 Data export shall be available within 48 hours of user request and downloadable from the user's profile settings.
 
 ### 2.3 Availability & Reliability Requirements
 
