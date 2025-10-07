@@ -287,13 +287,13 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 #### 1.7.5 Privacy Requirements
 
-1.7.5.1 The system shall ask for only relevant data from the users.
+1.7.5.1 The system shall ask for only relevant data from the users.  
 1.7.5.2 The system shall provide a contract for consent on data use.
 
 #### 1.7.6 Activity Data Standards Requirements
 
-1.7.6.1 The system shall store user activities (waste logging, challenge participation, goal achievements, badge earnings) in a structured, standardized format to enable future interoperability.
-1.7.6.2 Activity data shall include: activity type (waste logged, challenge joined, goal achieved, etc.), timestamp, actor (user), object (waste item, challenge, goal), and result (points earned, badge unlocked).
+1.7.6.1 The system shall store user activities (waste logging, challenge participation, goal achievements, badge earnings) in a structured, standardized format to enable future interoperability.  
+1.7.6.2 Activity data shall include: activity type (waste logged, challenge joined, goal achieved, etc.), timestamp, actor (user), object (waste item, challenge, goal), and result (points earned, badge unlocked).  
 
 ## 2. Non-Functional Requirements
 
@@ -371,6 +371,14 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.2.6 The system shall maintain consistent navigation patterns across all pages and features to ensure predictability.<br>
 2.5.2.7 Text content shall be scalable up to 200% without loss of functionality or content.
 
+#### 2.5.3 Inclusive Design Requirements
+
+2.5.3.1 The system should provide at least two language options (Turkish and English).  
+2.5.3.2 The system shall ensure readable font sizes and sufficient text/background contrast.  
+2.5.3.3 The system shall provide text labels alongside icons for clarity.  
+2.5.3.4 The system shall not use only color to indicate status (error, success) but also symbols and text.  
+2.5.3.5 The system shall allow full navigation using the keyboard (Tab, Enter).  
+2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.
 
 
 
