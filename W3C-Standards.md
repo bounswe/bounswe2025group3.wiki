@@ -20,9 +20,15 @@ These standards are relevant guidelines for all projects. They ensure accessibil
 
 
 ## 2. Activity Streams 2.0 – RELEVANT
+
 - Represent user activities in a standardized format.
+> Addressed in requirements 1.7.6.1 and 1.7.6.2 - User activities (waste logging, challenges, achievements, badge earnings) will be stored in a structured format with standard fields: activity type, timestamp, actor, object, and result. This enables consistent data representation and future interoperability without requiring immediate JSON-LD implementation.
+
 - Enable interoperability and data portability.
+> Addressed in requirements 2.2.2.5 and 2.2.2.6 (enhanced 2.2.2.3) - Users can export their complete activity data (waste logs, challenges, achievements) in machine-readable format (JSON or CSV) within 48 hours. This satisfies both Activity Streams principles and GDPR/KVKK data portability requirements.
+
 - Support social engagement through activity feeds, sharing, and reactions.
+> Addressed in requirements 1.6.4.1 - Community-wide statistics and milestones are displayed to encourage engagement (challenge participation counts, daily waste totals, community achievements). Tip sharing already supported with activity logging. Focus is on aggregate social updates rather than individual activity streams for simpler implementation.
 
 
 ## 3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
