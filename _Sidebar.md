@@ -70,6 +70,7 @@
 <summary>Mustafa Taha Söylemez</summary>
 
   - [09-22-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90MustafaTahaS%C3%B6ylemez)
+  - [09-29-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90MustafaTahaS%C3%B6ylemez)
 
 </details>
 
