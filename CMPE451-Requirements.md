@@ -351,28 +351,21 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.3.3 The system shall provide text labels alongside icons for clarity.  
 2.5.3.4 The system shall not use only color to indicate status (error, success) but also symbols and text.  
 2.5.3.5 The system shall allow full navigation using the keyboard (Tab, Enter).  
-2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.
+2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.  
 2.5.3.7 The system shall display a documentation on how the points & bonuses are calculated and how the badges are earned. 
 
 #### 2.5.4 Internationalization (i18n) Standards Requirements
 
 2.5.4.1 The system shall provide the correct format of date, according to user's location.<br>
-
 2.5.4.2 The system shall interpret the decimal formatting correctly, according to user's location. 
-
 2.5.4.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.  
-
 2.5.4.4 The system shall display text content based on the detected text direction of the input (automatic RTL/LTR detection for user-generated content).
-
 2.5.4.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).
 
 #### 2.5.5 Recognition & Feedback Requirements
 2.5.5.1 The system shall recognize and highlight positive contributions through achievements, badges, and community leaderboards.
-
 2.5.5.2 Each recognition event (badge, eco-forest growth, etc.) shall be securely logged to prevent tampering.
-
 2.5.5.3 User feedback data shall be moderated and monitored for abusive content by Moderators.
-
 2.5.5.4 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).
 
 #### 2.5.6 Privacy Requirements
