@@ -189,7 +189,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.6.1 Leaderboard Requirements
 
 1.6.1.1 The system shall provide a leaderboard to display rankings based on challenge performance.<br>
-1.6.1.2 Team progress displayed on public leaderboards shall also show community impact summaries (e.g., total kg diverted and participation count) for the selected timeframe.<br>
+1.6.1.2 Team progress displayed on public leaderboards should also show community impact summaries (e.g., total kg diverted and participation count) for the selected timeframe. (optional)<br>
 1.6.1.3 The leaderboard shall be time-based, resetting periodically (e.g., weekly, monthly) while keeping historical records.<br>
 1.6.1.4 The leaderboard shall support multiple categories, including:
   * Waste types (Plastic, Paper, Batteries, etc.)
