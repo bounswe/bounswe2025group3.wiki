@@ -140,10 +140,9 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | Composting organic waste instead of throwing it away  | +10 points per composting action | Reduces methane emissions.    |
 
 1.2.4.3 Larger reductions (e.g., 10+ kg of plastic saved) should receive bonus multipliers.<br>
-1.2.4.4 Scores should vary based on regional recycling capabilities (e.g., some cities recycle paper more efficiently than others).<br>
-1.2.4.5 Users shall earn extra points by completing challenges.<br>
-1.2.4.6 The system shall incentivize regular waste reduction by awarding +5 points for logging waste at least 5 days in a week.<br>
-1.2.4.7 System shall allow a maximum of 100 points per challenge.
+1.2.4.4 Users shall earn extra points by completing challenges.<br>
+1.2.4.5 The system shall incentivize regular waste reduction by awarding +5 points for logging waste at least 5 days in a week.<br>
+1.2.4.6 System shall allow a maximum of 100 points per challenge.
 
 ### 1.3 Goal Setting and Achieving Waste Reduction Requirements
 
