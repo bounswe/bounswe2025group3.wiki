@@ -1,7 +1,6 @@
-## Due Dates
+## Project Status
 
-- Pre-release of the software (21/10/2025, 08:00)
-- Other deliverables (24/10/2025, 17:00)
+## Customer Feedback and Reflections
 
 ## Deliverables
 
@@ -15,5 +14,10 @@
 - A pre-release version of the software
 - A demo of the project
 
-## Roadmap
+## Evaluation of the status of deliverables
 
+## Evaluation of tools and processes
+
+## Requirements addressed in this milestone
+
+## Individual Contributions
