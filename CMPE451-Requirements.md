@@ -353,6 +353,11 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 2.5.2.1 The system shall support accessibility standards (WCAG 2.1) for inclusive design.<br>
 2.5.2.2 Users shall receive visual feedback (e.g., animations, progress bars) for their actions.
+2.5.2.3 Critical navigation elements (homepage icon, profile icon, settings icon, and other primary navigation controls) shall include descriptive alternative text for screen readers.
+2.5.2.4 The system shall support full keyboard navigation, allowing users to access all interactive elements and features without requiring a mouse.
+2.5.2.5 Interactive elements shall provide visible focus indicators when navigated via keyboard.
+2.5.2.6 The system shall maintain consistent navigation patterns across all pages and features to ensure predictability.
+2.5.2.7 Text content shall be scalable up to 200% without loss of functionality or content.
 
 
 
