@@ -351,6 +351,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.3.4 The system shall not use only color to indicate status (error, success) but also symbols and text.  
 2.5.3.5 The system shall allow full navigation using the keyboard (Tab, Enter).  
 2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.
+2.5.3.7 The system shall display a documentation on how the points & bonuses are calculated and how the badges are earned. 
 
 #### 2.5.4 Internationalization (i18n) Standards Requirements
 
