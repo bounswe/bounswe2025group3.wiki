@@ -266,36 +266,6 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.7.2.1 The system shall send reminders to users when they are falling behind their goals.<br>
 1.7.2.2 The system shall send motivational messages when users achieve milestones ("Great job! You've reduced 5 kg of waste!" etc.).  
 
-#### 1.7.3 Internationalization (i18n) Standards Requirements
-
-1.7.3.1 The system shall provide the correct format of date, according to user's location.<br>
-
-1.7.3.2 The system shall interpret the decimal formatting correctly, according to user's location. 
-
-1.7.3.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.  
-
-1.7.3.4 The system shall display text content based on the detected text direction of the input (automatic RTL/LTR detection for user-generated content).
-
-1.7.3.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).
-
-#### 1.7.4 Recognition & Feedback Requirements
-1.7.4.1 The system shall recognize and highlight positive contributions through achievements, badges, and community leaderboards.
-
-1.7.4.2 Each recognition event (badge, eco-forest growth, etc.) shall be securely logged to prevent tampering.
-
-1.7.4.3 User feedback data shall be moderated and monitored for abusive content by Moderators.
-
-1.7.4.4 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).
-
-#### 1.7.5 Privacy Requirements
-
-1.7.5.1 The system shall ask for only relevant data from the users.  
-1.7.5.2 The system shall provide a contract for consent on data use.
-
-#### 1.7.6 Activity Data Standards Requirements
-
-1.7.6.1 The system shall store user activities (waste logging, challenge participation, goal achievements, badge earnings) in a structured, standardized format to enable future interoperability.  
-1.7.6.2 Activity data shall include: activity type (waste logged, challenge joined, goal achieved, etc.), timestamp, actor (user), object (waste item, challenge, goal), and result (points earned, badge unlocked).  
 
 ## 2. Non-Functional Requirements
 
@@ -381,6 +351,37 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.3.4 The system shall not use only color to indicate status (error, success) but also symbols and text.  
 2.5.3.5 The system shall allow full navigation using the keyboard (Tab, Enter).  
 2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.
+
+#### 2.5.4 Internationalization (i18n) Standards Requirements
+
+2.5.4.1 The system shall provide the correct format of date, according to user's location.<br>
+
+2.5.4.2 The system shall interpret the decimal formatting correctly, according to user's location. 
+
+2.5.4.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.  
+
+2.5.4.4 The system shall display text content based on the detected text direction of the input (automatic RTL/LTR detection for user-generated content).
+
+2.5.4.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).
+
+#### 2.5.5 Recognition & Feedback Requirements
+2.5.5.1 The system shall recognize and highlight positive contributions through achievements, badges, and community leaderboards.
+
+2.5.5.2 Each recognition event (badge, eco-forest growth, etc.) shall be securely logged to prevent tampering.
+
+2.5.5.3 User feedback data shall be moderated and monitored for abusive content by Moderators.
+
+2.5.5.4 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).
+
+#### 2.5.6 Privacy Requirements
+
+2.5.6.1 The system shall ask for only relevant data from the users.  
+2.5.6.2 The system shall provide a contract for consent on data use.
+
+#### 2.5.7 Activity Data Standards Requirements
+
+2.5.7.1 The system shall store user activities (waste logging, challenge participation, goal achievements, badge earnings) in a structured, standardized format to enable future interoperability.  
+2.5.7.2 Activity data shall include: activity type (waste logged, challenge joined, goal achieved, etc.), timestamp, actor (user), object (waste item, challenge, goal), and result (points earned, badge unlocked).  
 
 
 
