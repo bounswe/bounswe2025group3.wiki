@@ -201,11 +201,13 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.6.2 Data Visualization Requirements
 
 1.6.2.1 The system shall provide a “Your Impact → Community” view that attributes a user’s logged actions and challenge results to community totals (e.g., “You contributed 2.3% of plastic reduction this month”).<br>
-1.6.2.2 The system shall generate progress reports with data visualizations, including:
+1.6.2.2 The system should generate progress reports with data visualizations, including:
   * Pie charts to show waste distribution by type for category-based breakdown (Plastic: 20%, Paper: 30%, Battery: 10% etc.)
-  * Bar charts to show waste trends over time for time-based tracking (January, February, March comparison, January vs. February waste reduction etc.)<br>
+  * Bar charts to show waste trends over time for time-based tracking (January, February, March comparison, January vs. February waste reduction etc.)
 
-1.6.2.3 The system shall provide a community impact dashboard (global/city/team) showing total reductions, trends, and category breakdowns with timeframe filters and a visible “last updated” timestamp.<br>
+(optional)<br>
+
+1.6.2.3 The system should provide a community impact dashboard (global/city/team) showing total reductions, trends, and category breakdowns with timeframe filters and a visible “last updated” timestamp. (optional)<br>
 
 #### 1.6.3 Achievements and Rewards Requirements
 
