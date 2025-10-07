@@ -369,7 +369,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.2.4 The system shall support full keyboard navigation, allowing users to access all interactive elements and features without requiring a mouse.<br>
 2.5.2.5 Interactive elements shall provide visible focus indicators when navigated via keyboard.<br>
 2.5.2.6 The system shall maintain consistent navigation patterns across all pages and features to ensure predictability.<br>
-2.5.2.7 Text content shall be scalable up to 200% without loss of functionality or content.
+2.5.2.7 Text content shall be scalable up to 150% without loss of functionality or content.
 
 #### 2.5.3 Inclusive Design Requirements
 
