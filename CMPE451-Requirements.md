@@ -291,16 +291,15 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.2.1.3 The system shall support Multi-Factor Authentication (MFA) as an available security option for all users, with mandatory MFA for Admin and Moderator accounts.<br>
 2.2.1.4 The system shall log all authentication attempts and access requests for security monitoring.<br>
 2.2.1.5 The platform shall automatically log out users after 30 minutes of inactivity.<br>
-
 2.2.1.6 The system shall encrypt all sensitive user data (including personal information, email addresses, and location data) at rest using encryption standards.
 
 #### 2.2.2 Compliance Requirements
 
 2.2.2.1 The platform shall comply with GDPR/KVKK regulations to ensure user data privacy.<br>
 2.2.2.2 User data shall be anonymized before being used for analytics or research purposes.<br>
-2.2.2.3 The platform shall allow users to request data export and data deletion in compliance with GDPR/KVKK requirements.
-2.2.2.4 The system shall retain user data only for as long as necessary to provide services or as required, with inactive accounts archived after 12 months and deleted after 24 months of inactivity.
-2.2.2.5 The system shall provide users with the ability to export their personal data (profile information, waste logs, challenge history, achievements, and activity history) in a machine-readable format (JSON or CSV).
+2.2.2.3 The platform shall allow users to request data export and data deletion in compliance with GDPR/KVKK requirements.<br>
+2.2.2.4 The system shall retain user data only for as long as necessary to provide services or as required, with inactive accounts archived after 12 months and deleted after 24 months of inactivity.<br>
+2.2.2.5 The system shall provide users with the ability to export their personal data (profile information, waste logs, challenge history, achievements, and activity history) in a machine-readable format (JSON or CSV).<br>
 2.2.2.6 Data export shall be available within 48 hours of user request and downloadable from the user's profile settings.
 
 ### 2.3 Availability & Reliability Requirements
