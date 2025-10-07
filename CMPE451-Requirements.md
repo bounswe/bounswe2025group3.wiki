@@ -288,9 +288,10 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 
 2.2.1.1 The platform shall use OAuth 2.0 or similar authentication protocols for secure login.<br>
 2.2.1.2 User passwords shall be encrypted using industry-standard encryption methods (e.g., bcrypt, AES-256).<br>
-2.2.1.3 The system shall support Multi-Factor Authentication (MFA) as an available security option for all users, with mandatory MFA for Admin and Moderator accounts.
+2.2.1.3 The system shall support Multi-Factor Authentication (MFA) as an available security option for all users, with mandatory MFA for Admin and Moderator accounts.<br>
 2.2.1.4 The system shall log all authentication attempts and access requests for security monitoring.<br>
-2.2.1.5 The platform shall automatically log out users after 30 minutes of inactivity.
+2.2.1.5 The platform shall automatically log out users after 30 minutes of inactivity.<br>
+
 2.2.1.6 The system shall encrypt all sensitive user data (including personal information, email addresses, and location data) at rest using encryption standards.
 
 #### 2.2.2 Compliance Requirements
