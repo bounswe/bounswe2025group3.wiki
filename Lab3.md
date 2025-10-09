@@ -15,6 +15,8 @@
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
+- Contributed to the discussions.
+- Updated many requirements. 
 
 ### Mustafa Taha Söylemez
 
