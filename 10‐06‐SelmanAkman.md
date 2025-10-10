@@ -1,3 +1,3 @@
-- Issue #185 reviewed and closed. [see issue 185](https://github.com/bounswe/bounswe2025group3/issues/185)
+- Issues #179 & #185 reviewed and closed. [see issue 179](https://github.com/bounswe/bounswe2025group3/issues/179) [see issue 185](https://github.com/bounswe/bounswe2025group3/issues/185)
 - Actively contributed to discussions on requirements finalization.
 - All requirements were evaluated one by one and they were finalized. Actively contributed to finalization process.
