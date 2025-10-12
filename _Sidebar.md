@@ -20,9 +20,6 @@
 - [Selman's Bio](Selman's-Bio)
 - [Taha's Bio](taha's-bio)
 
-## Milestones
-
-- [Customer Milestone 1 Report of CMPE 451 Fall 2025](Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 ## Weekly Reports
 <details>
@@ -104,6 +101,12 @@
   - [09-22-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90%C3%96merFarukBayram)
 </details>
 
+## Meetings 
+
+- [Customer Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Client-Meeting-Report)
+## Milestones
+
+- [Customer Milestone 1 Report of CMPE 451 Fall 2025](Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 
 ## Templates
