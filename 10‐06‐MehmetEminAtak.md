@@ -1,0 +1,3 @@
+- Updated many requirements. [Related Page](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
+- Participated to the customer meeting and prepared the meeting notes page. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Client-Meeting-Report) and [related issue](https://github.com/bounswe/bounswe2025group3/issues/191)
+- Created issues [#193](https://github.com/bounswe/bounswe2025group3/issues/193), [194](https://github.com/bounswe/bounswe2025group3/issues/194) and [#195](https://github.com/bounswe/bounswe2025group3/issues/195), which are about the new features we will implement until the next milestone. 
