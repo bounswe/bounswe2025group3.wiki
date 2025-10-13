@@ -1,0 +1,3 @@
+- Participated to the customer meeting.
+- Created issues [#186](https://github.com/bounswe/bounswe2025group3/issues/186), [#188](https://github.com/bounswe/bounswe2025group3/issues/188), [#189](https://github.com/bounswe/bounswe2025group3/issues/189) , [#190](https://github.com/bounswe/bounswe2025group3/issues/190) about milestone 1.
+- Implemented the initial template of the milestone 1 report, [here](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
