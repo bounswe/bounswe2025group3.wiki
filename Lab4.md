@@ -6,6 +6,10 @@
 
 ### Berke Kartal
 
+- Participated to the discussion about user scenarios and UX design choices.
+- Documented the [Lab 4 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-4-Meeting-Notes)
+- Created issues [#200](https://github.com/bounswe/bounswe2025group3/issues/200), [#202](https://github.com/bounswe/bounswe2025group3/issues/202), [#203](https://github.com/bounswe/bounswe2025group3/issues/203) regarding the user scenarios
+
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
