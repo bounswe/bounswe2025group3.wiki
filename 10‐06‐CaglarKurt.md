@@ -1,0 +1,3 @@
+- Updated some of requirements. [Here](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
+- I created usecase diagram for our updated version of the app [new use case diagram](https://github.com/bounswe/bounswe2025group3/wiki/new_usecase)
+- Also I attended to customer meeting and revised our approach to frontend and gained a new trait in our app.
