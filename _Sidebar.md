@@ -7,6 +7,8 @@
 - [Lab 2 Meeting Notes](Lab-2-Meeting-Notes)
 - [Lab3](Lab3)
 - [Lab 3 Meeting Notes](Lab-3-Meeting-Notes)
+- [Lab4](Lab4)
+- [Lab4 Meeting Notes](Lab-4-Meeting-Notes)
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
