@@ -111,6 +111,7 @@
 ## Milestones
 
 - [Customer Milestone 1 Report of CMPE 451 Fall 2025](Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+- [Milestone 1 Demo Structure](https://github.com/bounswe/bounswe2025group3/wiki/Demo-Structure)
 
 
 ## Templates
