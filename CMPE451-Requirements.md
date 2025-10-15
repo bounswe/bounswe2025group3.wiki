@@ -11,8 +11,10 @@
 **Data Visualization**: Graphs, charts, and reports that display waste reduction trends and performance.<br>
 **Eco-Forest**: A virtual representation of trees users earn by completing sustainability actions.<br>
 **Eco-Friendly Product**: A sustainable alternative to commonly used items that generate waste.<br>
+**Event**: A time-bound activity or initiative (e.g., "Plastic-Free Week," "Community Cleanup") created by Admins, Moderators, or designated users to promote sustainability, which users can view and interact with.<br>
+**Event Interaction**: User actions on an event, such as marking "Attending"/"Not Attending" or leaving predefined emoji reactions, restricted to logged-in users.<br>
+**Event Type**: A predefined category for events (e.g., "Plastic-Free Week," "Recycling Workshop") selectable during event creation to standardize event organization.<br>
 **Goal**: A target set by users to reduce waste in a specific category within a timeframe.<br>
-**Google Fit Integration**: A feature allowing waste tracking and sustainable activity monitoring via Google Fit.<br>
 **Leaderboard**: A ranking system displaying top users based on their waste reduction scores and achievements.<br>
 **Location Tracking**: A feature that allows users to log waste disposal locations at the city and country level.<br>
 **Moderator**: A user with permissions to review and manage flagged content and enforce platform guidelines.<br>
@@ -266,6 +268,63 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 1.7.2.1 The system shall send reminders to users when they are falling behind their goals.<br>
 1.7.2.2 The system shall send motivational messages when users achieve milestones ("Great job! You've reduced 5 kg of waste!" etc.).  
 
+To incorporate the instructor's request for an events/forum screen into the existing project requirements, we need to define new functional requirements that cover the creation, management, display, and interaction with events. These requirements should align with the existing structure and integrate seamlessly with the user roles, authentication, and usability standards already defined. Below, I outline the new requirements and suggest where they should be added within the provided document structure. The requirements account for the instructor's specifications, such as a template-based event creation system, restricted user inputs, automatic event lifecycle management, and mandatory login for interactions.
+
+### 1.8 Events Management Requirements
+
+#### 1.8.1 Event Creation Requirements
+1.8.1.1 The system shall provide a template-based event creation interface for users with appropriate permissions (e.g., Admin, Moderator, or designated event organizers) to create events.  
+1.8.1.2 The system shall maintain a predefined list of event types (e.g., "Plastic-Free Week," "Community Cleanup," "Recycling Workshop") that users can select from during event creation.  
+1.8.1.3 Event creation shall require the following mandatory fields:  
+  - **Event Type**: Selected from the predefined list.  
+  - **Title**: Auto-generated based on the event type but editable to allow customization (e.g., "Plastic-Free Week 2025").  
+  - **Date and Time**: Start and end date/time for the event.  
+  - **Location**: City and country, selected from a dropdown to standardize input.  
+  - **Photo**: An optional image upload to visually represent the event.  
+  - **Description**: A short text field (max 100 characters) for a brief introduction to the event.  
+
+1.8.1.4 The system shall restrict event creation to predefined fields and dropdowns, preventing free-text input beyond the description field to maintain consistency and moderation ease.  
+1.8.1.5 The system shall allow Admins to manage (add, edit, remove) the predefined list of event types.  
+1.8.1.6 The system shall assign a default visibility status of "Active" to newly created events.  
+
+#### 1.8.2 Event Display Requirements
+1.8.2.1 The system shall provide an "Events" page accessible to all users, displaying a list of active events.  
+1.8.2.2 Each event listing shall display:  
+  - Event title.  
+  - Event type.  
+  - Date and time.  
+  - Location (city, country).  
+  - Photo (if provided).  
+  - Short description.  
+  - Interaction options (e.g., "Attending"/"Not Attending" buttons, emoji reactions).  
+
+1.8.2.3 The Events page shall allow users to filter events by:  
+  - Event type (e.g., "Plastic-Free Week").  
+  - Location (city, country).  
+  - Date range (upcoming, ongoing).  
+
+1.8.2.4 The system shall automatically move events to an "Inactive" status once the event end date/time is reached, removing them from the active events list.  
+1.8.2.5 Inactive events shall be archived and accessible in a separate "Past Events" section for reference, visible to all users.  
+
+#### 1.8.3 Event Interaction Requirements
+1.8.3.1 Users shall be required to log in to interact with events (e.g., mark attendance, leave emoji reactions).  
+1.8.3.2 The system shall redirect non-logged-in users to the login screen when attempting to interact with an event.  
+1.8.3.3 Logged-in users shall be able to:  
+  - Indicate attendance with "Attending" or "Not Attending" buttons.  
+  - Leave predefined emoji reactions (e.g., thumbs up, heart, recycle symbol) from a system-provided list to avoid inappropriate content.  
+1.8.3.4 The system shall display the total number of users marked as "Attending" and the count of each emoji reaction for each event.  
+1.8.3.5 The system shall prevent users from submitting free-text comments to maintain moderation simplicity and avoid abuse.  
+1.8.3.6 The system shall allow Moderators to review and remove inappropriate event interactions (e.g., misuse of emojis).  
+
+#### 1.8.4 Event Notification Requirements
+1.8.4.1 The system shall send notifications to users who marked "Attending" for an event, reminding them 24 hours before the event start time.  
+1.8.4.2 The system shall allow users to opt out of event-specific notifications via their profile settings.  
+1.8.4.3 Admins shall be able to send announcements to all users about new or upcoming events.  
+
+#### 1.8.5 Event Scoring Integration Requirements
+1.8.5.1 The system shall award points to users for participating in events (e.g., +10 points for marking "Attending" and confirmed participation, verified by Admin/Moderator if needed).  
+1.8.5.2 Event participation points shall integrate with the existing Scoring System (Section 1.2.4) and contribute to user achievements and leaderboards.  
+1.8.5.3 The system shall allow Admins to define point values for each event type during creation, with a maximum of 50 points per event to prevent abuse.  
 
 ## 2. Non-Functional Requirements
 
@@ -331,7 +390,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 2.5.1 Usability Requirements
 
 2.5.1.1 The system shall provide an intuitive UI, ensuring users can complete core actions within 3 clicks.<br>
-2.5.1.2 The onboarding process shall not take longer than 2 minutes for a new user.
+2.5.1.2 The onboarding process shall not take longer than 2 minutes for a new user.<br>
+2.5.1.3 The Events page shall allow users to view and interact with events within 3 clicks from the homepage.
 
 #### 2.5.2 Accessibility Requirements
 
@@ -341,7 +401,9 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.2.4 The system shall support full keyboard navigation, allowing users to access all interactive elements and features without requiring a mouse.<br>
 2.5.2.5 Interactive elements shall provide visible focus indicators when navigated via keyboard.<br>
 2.5.2.6 The system shall maintain consistent navigation patterns across all pages and features to ensure predictability.<br>
-2.5.2.7 Text content shall be scalable up to 150% without loss of functionality or content.
+2.5.2.7 Text content shall be scalable up to 150% without loss of functionality or content.<br>
+2.5.2.8 The Events page shall comply with WCAG 2.1 accessibility standards, including descriptive alternative text for event photos and interaction buttons.<br>
+2.5.2.9 Event interaction buttons (e.g., "Attending," emoji reactions) shall include visible focus indicators for keyboard navigation.
 
 #### 2.5.3 Inclusive Design Requirements
 
@@ -351,7 +413,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.3.4 The system shall not use only color to indicate status (error, success) but also symbols and text.  
 2.5.3.5 The system shall allow full navigation using the keyboard (Tab, Enter).  
 2.5.3.6 The system shall display a short “How to Use” guide when the user first logs in.  
-2.5.3.7 The system shall display a documentation on how the points & bonuses are calculated and how the badges are earned. 
+2.5.3.7 The system shall display a documentation on how the points & bonuses are calculated and how the badges are earned.<br>
+2.5.3.8 The Events page shall support at least two language options (Turkish and English), consistent with the system’s internationalization standards.
 
 #### 2.5.4 Internationalization (i18n) Standards Requirements
 
@@ -359,7 +422,8 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 2.5.4.2 The system shall interpret the decimal formatting correctly, according to user's location.<br>
 2.5.4.3 Text input fields (waste descriptions, challenge descriptions, tips, bio/short description) shall support both left-to-right (LTR) and right-to-left (RTL) text entry to accommodate future language expansion.<br>
 2.5.4.4 The system shall display text content based on the detected text direction of the input (automatic RTL/LTR detection for user-generated content).<br>
-2.5.4.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).
+2.5.4.5 Number formatting in waste logging (quantity input, weight, volume) shall follow the user's locale conventions (e.g., decimal point vs. comma separator).<br>
+2.5.4.6 Event date and time fields shall follow the user’s locale conventions for formatting (e.g., DD/MM/YYYY vs. MM/DD/YYYY).  
 
 #### 2.5.5 Recognition & Feedback Requirements
 2.5.5.1 The system shall recognize and highlight positive contributions through achievements, badges, and community leaderboards.<br>
