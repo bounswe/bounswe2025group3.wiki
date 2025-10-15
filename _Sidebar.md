@@ -137,6 +137,16 @@
 ## Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
+- [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
+- [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
+- [Sequence Diagrams - Notification System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Notification-System)
+- [Sequence Diagrams - Tips and Recommendations](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Tips-and-Recommendations)
+- [Sequence Diagrams - Challenge and Activity Tracking](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Challenge-&-Activity-Tracking)
+- [Sequence Diagrams - Waste Tracking and Scoring System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Waste-Tracking-and-Scoring-System)
+- [Sequence Diagrams - User and Account Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-User-&-Account-Management)
+- [Sequence Diagrams - Goal Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Goal-Management)
+- [Sequence Diagrams - Auth (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Authentication)
+- [Sequence Diagrams - Session Management (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Session-Management)
 ## Documentation(Manuals & Research Doc)
 
 ## CMPE352 Archive
@@ -165,16 +175,16 @@
 ### Software Design Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Class-Diagram)
-- [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
-- [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
-- [Sequence Diagrams - Notification System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Notification-System)
-- [Sequence Diagrams - Tips and Recommendations](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Tips-and-Recommendations)
-- [Sequence Diagrams - Challenge and Activity Tracking](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Challenge-&-Activity-Tracking)
-- [Sequence Diagrams - Waste Tracking and Scoring System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Waste-Tracking-and-Scoring-System)
-- [Sequence Diagrams - User and Account Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-User-&-Account-Management)
-- [Sequence Diagrams - Goal Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Goal-Management)
-- [Sequence Diagrams - Auth (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Authentication)
-- [Sequence Diagrams - Session Management (new)](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Session-Management)
+- [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/CMPE-352%E2%80%90Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
+- [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/CMPE-352%E2%80%90Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
+- [Sequence Diagrams - Notification System](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Notification-System)
+- [Sequence Diagrams - Tips and Recommendations](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Tips-and-Recommendations)
+- [Sequence Diagrams - Challenge and Activity Tracking](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Challenge-&-Activity-Tracking)
+- [Sequence Diagrams - Waste Tracking and Scoring System](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Waste-Tracking-and-Scoring-System)
+- [Sequence Diagrams - User and Account Management](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-User-&-Account-Management)
+- [Sequence Diagrams - Goal Management](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Goal-Management)
+- [Sequence Diagrams - Auth](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Authentication)
+- [Sequence Diagrams - Session Management](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Sequence-Diagrams-%E2%80%90-Session-Management)
 
 
 
