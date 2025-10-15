@@ -13,6 +13,9 @@
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
+- Participated to the discussion on demo scenarios. 
+- Created the issue for Demo Structure Document. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/201)
+- Prepared the necessary Wiki page for demo structure. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Demo-Structure)
 
 ### Mustafa Taha Söylemez
 
