@@ -135,7 +135,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
 
 ## Software Design Diagrams
-- [Use Case Diagram](https://github.com/bounswe/bounswe2025group3/wiki/new_usecase)
+- [Use Case Diagram](Use-Case-Diagram)
 ## Documentation(Manuals & Research Doc)
 
 ## CMPE352 Archive
@@ -162,7 +162,7 @@
 - [Scenario #14](https://github.com/bounswe/bounswe2025group3/wiki/Scenario-%2314)
 
 ### Software Design Diagrams
-- [Use Case Diagram](Use-Case-Diagram)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2025group3/wiki/CMPE352%E2%80%90Use-Case-Diagram)
 - [Class Diagram](Class-Diagram)
 - [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
 - [Sequence Diagrams - Rewards,Badges and Leaderboard System](https://github.com/bounswe/bounswe2025group3/wiki/Rewards,Badges-and-Leaderboard-System-Sequence-Diagrams)
