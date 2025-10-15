@@ -136,6 +136,7 @@
 
 ## Software Design Diagrams
 - [Use Case Diagram](Use-Case-Diagram)
+- [Class Diagram](Class-Diagram)
 ## Documentation(Manuals & Research Doc)
 
 ## CMPE352 Archive
