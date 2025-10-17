@@ -145,7 +145,7 @@
 - [Sequence Diagrams - Waste Tracking and Scoring System](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Waste-Tracking-and-Scoring-System)
 - [Sequence Diagrams - User and Account Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-User-&-Account-Management)
 - [Sequence Diagrams - Goal Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Goal-Management)
-- [Sequence Diagrams - Auth](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Authentication)
+- [Sequence Diagrams - Authentication](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Authentication)
 - [Sequence Diagrams - Session Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Session-Management)
 ## Documentation(Manuals & Research Doc)
 
