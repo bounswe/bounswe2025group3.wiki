@@ -146,7 +146,7 @@
 - [Sequence Diagrams - User and Account Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-User-&-Account-Management)
 - [Sequence Diagrams - Goal Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Goal-Management)
 - [Sequence Diagrams - Authentication](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Authentication)
-- [Sequence Diagrams - Session Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-(new)-%E2%80%90-Session-Management)
+- [Sequence Diagrams - Session Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Session-Management)
 ## Documentation(Manuals & Research Doc)
 
 ## CMPE352 Archive
