@@ -24,3 +24,11 @@
 ### Ömer Faruk Bayram
 
 ### Selman Akman
+- Events/Forum Page: Contributed to discussions on a template-based events page with notifications and user interactions.
+- Color Modes: Participated in talks on dual color modes for accessibility, including high-contrast for color-blind users.
+- Scenario Updates: Engaged in revising simplistic scenarios for realistic event interactions per instructor feedback.
+- Sign-Up Screen: Suggested GDPR/KVKK consent checkboxes in discussions to ensure compliance.
+- Demo Planning: Contributed to ideas for demo scenarios with age-based personas for UX.
+
+
+
