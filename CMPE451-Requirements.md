@@ -321,11 +321,6 @@ To incorporate the instructor's request for an events/forum screen into the exis
 1.8.4.2 The system shall allow users to opt out of event-specific notifications via their profile settings.  
 1.8.4.3 Admins shall be able to send announcements to all users about new or upcoming events.  
 
-#### 1.8.5 Event Scoring Integration Requirements
-1.8.5.1 The system shall award points to users for participating in events (e.g., +10 points for marking "Attending" and confirmed participation, verified by Admin/Moderator if needed).  
-1.8.5.2 Event participation points shall integrate with the existing Scoring System (Section 1.2.4) and contribute to user achievements and leaderboards.  
-1.8.5.3 The system shall allow Admins to define point values for each event type during creation, with a maximum of 50 points per event to prevent abuse.  
-
 ## 2. Non-Functional Requirements
 
 ### 2.1 Performance & Scalability Requirements
