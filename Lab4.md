@@ -20,6 +20,9 @@
 ### Mustafa Taha Söylemez
 
 ### Nilsu Tüysüz
+- Events/Forum Page: For events page I suggested a similar approach to MacFits mobile app.
+- Color Modes: Participated in talks on dual color modes for accessibility, including high-contrast for color-blind users.
+- Scenario Updates: Simplified scenarios on 13 & 14 
 
 ### Ömer Faruk Bayram
 
