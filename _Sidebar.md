@@ -29,6 +29,7 @@
 
  - [09-22-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90AhmetOkta)
  - [09-30-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9030%E2%80%90AhmetOkta)
+ - [10-06-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90AhmetOkta)
 
 </details>
 
