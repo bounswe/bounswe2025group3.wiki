@@ -1,0 +1,4 @@
+- I revised sequence diagrams for the milestone 1. [Issue 216](https://github.com/bounswe/bounswe2025group3/issues/216),[Issue 212](https://github.com/bounswe/bounswe2025group3/issues/212),[Issue 213](https://github.com/bounswe/bounswe2025group3/issues/213),[Issue 214](https://github.com/bounswe/bounswe2025group3/issues/214)
+- Tested frontend PR s and merged verified ones. [Pr226](https://github.com/bounswe/bounswe2025group3/pull/226)
+- Created the issue [#230](https://github.com/bounswe/bounswe2025group3/issues/230),[#225](https://github.com/bounswe/bounswe2025group3/issues/225)
+- I designed toggle buttons for theme and language selection [#240](https://github.com/bounswe/bounswe2025group3/pull/240)
