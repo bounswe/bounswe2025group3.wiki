@@ -2,6 +2,8 @@
 
 ### Ahmet Okta
 
+- Participated in the discussions about design choices with frontend team, and overall discussions.
+
 ### Barathan Aslan
 
 ### Berke Kartal
