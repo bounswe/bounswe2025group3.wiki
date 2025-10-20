@@ -1,0 +1,7 @@
+- Created the issue for Demo Structure Document. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/201)
+- Prepared the necessary Wiki page for demo structure. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Demo-Structure)
+- Created the issue [#222](https://github.com/bounswe/bounswe2025group3/issues/222)
+- Designed the Events page, prepared the frontend. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/223)
+- Together with Taha, we fixed the problems in authentication. [Related PR & Review](https://github.com/bounswe/bounswe2025group3/pull/224)
+- Added Terms & Conditions feature. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/226) & [Related Issue](https://github.com/bounswe/bounswe2025group3/issues/193)
+- Fixed a bug about the progress of the goals. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/234)
