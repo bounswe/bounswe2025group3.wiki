@@ -1,2 +1,4 @@
-Participated in the discussions.  
-Improved mobile app UI and functionality.
+- Participated in the discussions.  
+- Improved mobile app UI and functionality.
+- Attended customer meeting
+- Reviewed some sequence diagrams.
