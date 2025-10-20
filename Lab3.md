@@ -2,6 +2,8 @@
 
 ### Ahmet Okta
 
+- Contributed to the discussion.
+
 ### Barathan Aslan
 
 ### Berke Kartal
