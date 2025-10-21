@@ -1,2 +1,2 @@
 - Discussed with the team about the todos of the upcoming milestone.
-- Assumed some of the responsibilities, fixing the auth issue is assigned to me, in the coming days I will implement it.
+- Assumed some of the responsibilities, fixing the auth issue is assigned to me, in the coming days I will implement it. (edit, you can find the [pr here](https://github.com/bounswe/bounswe2025group3/pull/224/files))
