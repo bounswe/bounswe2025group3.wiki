@@ -1,0 +1,2 @@
+- Discussed with the team about the todos of the upcoming milestone.
+- Assumed some of the responsibilities, fixing the auth issue is assigned to me, in the coming days I will implement it.
