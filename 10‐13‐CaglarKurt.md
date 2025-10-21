@@ -2,3 +2,4 @@
 - Tested frontend PR s and merged verified ones. [Pr226](https://github.com/bounswe/bounswe2025group3/pull/226)
 - Created the issue [#230](https://github.com/bounswe/bounswe2025group3/issues/230),[#225](https://github.com/bounswe/bounswe2025group3/issues/225)
 - I designed toggle buttons for theme and language selection [#240](https://github.com/bounswe/bounswe2025group3/pull/240)
+- I arranged frontend to correctly fetch and show the data from leaderboard backend. [Pr243](https://github.com/bounswe/bounswe2025group3/pull/243)
