@@ -1,2 +1,2 @@
-- I implemented leaderboard feature on backend, helped to resolve the mismatch between backend and frontend leaderboard features.
+- I implemented [leaderboard feature](https://github.com/bounswe/bounswe2025group3/issues/228#issue-3529931362) on backend, helped to resolve the mismatch between backend and frontend leaderboard features.
 - Automated some of the features on our app like signing up and logging to test leaderboard.
