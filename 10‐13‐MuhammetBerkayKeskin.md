@@ -1,0 +1,2 @@
+- I implemented leaderboard feature on backend, helped to resolve the mismatch between backend and frontend leaderboard features.
+- Automated some of the features on our app like signing up and logging to test leaderboard.
