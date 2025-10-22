@@ -1,0 +1,2 @@
+- Updated some of requirements. [issue](https://github.com/bounswe/bounswe2025group3/issues/179#issue-3469272307)
+- Attended the customer meeting and brainstormed about the features of our app.
