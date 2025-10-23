@@ -22,7 +22,12 @@ An old-man who wants to keep track of recycled items, setting goals, trying the 
 
 ## Scenario 3 (Mobile) - Ahmet
 
-A color blind person...
+A color blind person logins app, 
+1. Likes a post
+2. Switches to colorblind mode
+3. Observes badges
+4. Makes a category request
+5. Filters goals
 
 ## UX Strategy - Çağlar
 Explain our approach in order to make this application more inclusive. Give examples about the participatory design choices we made.
