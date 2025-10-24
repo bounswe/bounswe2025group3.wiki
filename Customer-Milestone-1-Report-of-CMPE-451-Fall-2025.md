@@ -206,6 +206,7 @@ above.
 - **Code-related significant issues:** 
     - **[Issue #192](https://github.com/bounswe/bounswe2025group3/issues/192):** Implemented the Challenges screen for the mobile application, ensuring integration with backend APIs and design consistency with the frontend.
 - **Non-code-related significant issues:**
+    - **[Lab 1 Report](https://github.com/bounswe/bounswe2025group3/issues/169):** Write the lab report for Lab 1
     - **[Issue #183](https://github.com/bounswe/bounswe2025group3/issues/183):** Evaluated the project against W3C's Web Content Accessibility Guidelines (WCAG) 2.1 AA standards.
     - **[Issue #184](https://github.com/bounswe/bounswe2025group3/issues/184):** Evaluated the project against W3C's Activity Streams 2.0 standard.
     - **[Issue #185](https://github.com/bounswe/bounswe2025group3/issues/185):** Evaluated the project against W3C's Internationalization (i18n) standards.
