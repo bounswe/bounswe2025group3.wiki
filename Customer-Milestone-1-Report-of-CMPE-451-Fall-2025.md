@@ -204,14 +204,14 @@ above.
 - **Responsibilities:** Contributing to requirements analysis and documentation based on W3C standards evaluation, developing the mobile application features, coordinating with frontend and backend teams to ensure consistent implementation across platforms.
 - **Main contributions:** My main work for Customer Milestone 1 focused on both documentation tasks and mobile application development. I actively participated in requirements engineering by evaluating the project against W3C standards as well as analyzing requirements for ethics and data protection. For implementation, I developed the Challenges screen for our mobile application, working closely with the frontend team to maintain design consistency and integrating the APIs provided by our backend team.
 - **Code-related significant issues:** 
-    - **[[Issue #192](https://github.com/bounswe/bounswe2025group3/issues/192)](https://github.com/bounswe/bounswe2025group3/issues/192):** Implemented the Challenges screen for the mobile application, ensuring integration with backend APIs and design consistency with the frontend.
+    - **[Issue #192](https://github.com/bounswe/bounswe2025group3/issues/192):** Implemented the Challenges screen for the mobile application, ensuring integration with backend APIs and design consistency with the frontend.
 - **Non-code-related significant issues:**
-    - **[[Issue #183](https://github.com/bounswe/bounswe2025group3/issues/183)](https://github.com/bounswe/bounswe2025group3/issues/183):** Evaluated the project against W3C's Web Content Accessibility Guidelines (WCAG) 2.1 AA standards.
-    - **[[Issue #184](https://github.com/bounswe/bounswe2025group3/issues/184)](https://github.com/bounswe/bounswe2025group3/issues/184):** Evaluated the project against W3C's Activity Streams 2.0 standard.
-    - **[[Issue #185](https://github.com/bounswe/bounswe2025group3/issues/185)](https://github.com/bounswe/bounswe2025group3/issues/185):** Evaluated the project against W3C's Internationalization (i18n) standards.
-    - **[[Issue #176](https://github.com/bounswe/bounswe2025group3/issues/176)](https://github.com/bounswe/bounswe2025group3/issues/176):** Analyzed and modified requirements related to ethics and data protection, focusing on encryption, access controls, and data retention policies.
-    - **[[Issue #196](https://github.com/bounswe/bounswe2025group3/issues/196)](https://github.com/bounswe/bounswe2025group3/issues/196):** Created this issue for coordinating mobile app revisions and identifying missing functionality in preparation for Milestone 1.
+    - **[Issue #183](https://github.com/bounswe/bounswe2025group3/issues/183):** Evaluated the project against W3C's Web Content Accessibility Guidelines (WCAG) 2.1 AA standards.
+    - **[Issue #184](https://github.com/bounswe/bounswe2025group3/issues/184):** Evaluated the project against W3C's Activity Streams 2.0 standard.
+    - **[Issue #185](https://github.com/bounswe/bounswe2025group3/issues/185):** Evaluated the project against W3C's Internationalization (i18n) standards.
+    - **[Issue #176](https://github.com/bounswe/bounswe2025group3/issues/176):** Analyzed and modified requirements related to ethics and data protection, focusing on encryption, access controls, and data retention policies.
+    - **[Issue #196](https://github.com/bounswe/bounswe2025group3/issues/196) :** Created this issue for coordinating mobile app revisions and identifying missing functionality in preparation for Milestone 1.
 - **Pull requests that you have created, merged, and reviewed:** 
-    - Created [[#231](https://github.com/bounswe/bounswe2025group3/pull/231)](https://github.com/bounswe/bounswe2025group3/pull/231) for the Challenges screen implementation, which was reviewed and approved by Ahmet.
+    - Created [#231](https://github.com/bounswe/bounswe2025group3/pull/231) for the Challenges screen implementation, which was reviewed and approved by Ahmet.
 
 ---
