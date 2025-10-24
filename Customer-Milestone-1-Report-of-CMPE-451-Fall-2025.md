@@ -98,7 +98,59 @@ We deployed our project on Render, which provides a free tier both for backend a
 
 
 ## 6. Requirements Addressed in This Milestone
-...
+Elbette, raporunuzun 1, 2, 4 ve 7. bölümlerinde anlattıklarınıza dayanarak 5 ve 6. başlıklar için aşağıdaki içerikleri oluşturdum.
+
+Raporunuzun tamamını (özellikle 1. ve 4. bölümleri) analiz ederek bu milestone'da hangi gereksinimlerin tamamlandığını (Bölüm 6) ve kullandığınız araç/süreçleri nasıl değerlendirdiğinizi (Bölüm 5) çıkardım.
+
+Aşağıdaki metni kopyalayıp raporunuzdaki ilgili yerlere yapıştırabilirsiniz.
+
+---
+
+## 5. Evaluation of Tools and Processes
+
+Our team used a set of tools to balance communication, version control, and development. GitHub and WhatsApp were the core of our workflow.
+
+### GitHub
+Our use of GitHub has matured significantly this semester. Team members became proficient in issue tracking (creating, assigning, and closing issues), which streamlined our task management and made our contributions visible. The use of GitHub Projects was key for tracking progress. While our implementation phase did not require complex branching or CI/CD pipelines, the team's overall comfort with Git practices has improved.
+
+### Communication (WhatsApp & Google Meet)
+**WhatsApp** was our main channel for daily, instant communication. Its strength was its immediacy, with all members being active. As noted, responsiveness to messages is an area we can still improve. **Google Meet** was used effectively for our formal Customer Meeting. We have identified a need to use it more frequently for internal team meetings, especially for focused, "private" sessions between sub-teams (e.g., frontend and backend) to solve bugs and speed up problem resolution.
+
+### Design & Development (Figma, React, Render)
+For design and development, **Figma** was essential for visualizing our UI/UX, setting a consistent design language (color codes, page structure), and sharing designs across the team. **React** allowed for rapid frontend development; its component-based structure and fast manipulation of CSS/JS files helped us organize our codebase logically and see changes instantly. **Render** was an excellent choice for deployment, providing a free tier that allowed us to deploy both our backend and frontend, making the application accessible via a public link for this demo.
+
+### Overall Process
+Our processes were more structured this semester. The combination of GitHub for tasks and WhatsApp for communication was effective. The main process improvement we will implement moving forward is to integrate more frequent, smaller team meetings (via Google Meet) to solve specific implementation challenges more quickly.
+
+## 6. Requirements Addressed in This Milestone
+
+For Customer Milestone 1, we successfully implemented and demonstrated the core features that establish the application's foundation. We also addressed key customer feedback regarding accessibility and interactivity.
+
+The specific requirements covered in this milestone's pre-release are:
+
+* **User and Account Management:**
+    * Full user registration (Sign up) functionality.
+    * User authentication (Log in) functionality.
+    * Implementation of "Terms & Conditions" consent during registration, as discussed in Lab 4 and implemented by the team.
+
+* **Waste Tracking and Scoring System:**
+    * Users can log their waste activities.
+    * The system tracks these activities to calculate scores.
+
+* **Goal Management:**
+    * Users can set personal goals.
+    * Users can monitor their progress toward these goals (as mentioned in Section 1 and fixed in implementation).
+
+* **Leaderboard System:**
+    * A functional leaderboard is deployed, allowing users to compare their performance.
+
+* **Content and Engagement Features:**
+    * **Tips and Recommendations:** The homepage features blogs and recommendations to inform users.
+    * **Events Page (Prototype):** Based on customer feedback for more interactivity, a frontend prototype for the "Events" page was developed and deployed with synthetic data.
+
+* **Accessibility and Compliance:**
+    * **Accessibility (Color Mode):** A color mode toggle has been implemented to enhance accessibility.
+    * **Internationalization (i18n):** Turkish language support has been added to the application.
 
 ## 7. Individual Contributions
 
