@@ -368,6 +368,29 @@ above.
 
 ---
 ### Mustafa Taha Söylemez
+
+* **Responsibilities:**
+  I was responsible for reconsidering the requirements with my teammates and updating them. Also I was responsible for updating and fixing the authentication mechanism of the application. While doing this, it was my responsibility to track our issues on the [roadmap](https://github.com/orgs/bounswe/projects/124)
+
+* **Main Contributions:**
+  I [archived](https://github.com/bounswe/bounswe2025group3/pull/157) the old application.
+  I created the issues for the revision of the requirements. I [partitioned them](https://github.com/bounswe/bounswe2025group3/issues/160) to be distributively worked on among teammates.
+  I also revised the part [where](https://github.com/bounswe/bounswe2025group3/issues/164) I was responsible for.
+  I fixed the initial authentication issue which was related to a minor problem from the last semester.
+  I took part in the discussions in the labs for internationalizing our application.
+
+* **Code-related contributions:**
+
+  * Archived the project → [PR #157 here](https://github.com/bounswe/bounswe2025group3/pull/157)
+  * Fixed initial authentication issue. → [PR #224](https://github.com/bounswe/bounswe2025group3/pull/224)
+
+* **Non-code-related contributions:**
+
+  * Engaged in W3C and i18n forums to promote inclusive, accessible, and multilingual design standards.
+  * Discussed for how the milestone presentation should be in the lab sessions.
+
+* **Additional information:**
+  I coordinated the project’s development roadmap on GitHub, creating and tracking revision issues to maintain progress visibility and ensure smooth milestone delivery. I also contributed to system stability improvements by addressing minor implementation issues. Through this process, [I identified several inefficiencies](https://github.com/bounswe/bounswe2025group3/issues/187) in GitHub’s roadmap workflow, which informed our team’s future planning approach.
 ------
 ### Nilsu Tüysüz
 
