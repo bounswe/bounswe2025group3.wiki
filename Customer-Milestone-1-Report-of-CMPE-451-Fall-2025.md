@@ -192,6 +192,39 @@ above.
 - **Pull requests that you have created, merged, and reviewed:** Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#226](https://github.com/bounswe/bounswe2025group3/pull/226), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220). Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229), [#224](https://github.com/bounswe/bounswe2025group3/pull/224), [#218](https://github.com/bounswe/bounswe2025group3/pull/218), [#199](https://github.com/bounswe/bounswe2025group3/pull/199)
 
 ---
+### Ömer Faruk Bayram
+
+* **Responsibilities:**
+  I was responsible for managing the **DevOps pipeline**, **backend configuration**, and **deployment** of our project. I also contributed to **frontend-backend integration**, **Dockerization**, **environment setup**, and participated in **internationalization (i18n)** discussions aligned with W3C standards.
+
+* **Main Contributions:**
+  I led the full deployment process on **Render**, setting up and configuring the **Supabase PostgreSQL** database and all required environment variables. I implemented **production settings** for Django to automatically detect the Render environment and switch configurations accordingly.
+  I fixed **CORS** and **OAuth (Google Login)** issues that were blocking authentication in production.
+  I also improved our **Docker setup** for both backend and frontend by adding `.dockerignore`, `.gitignore`, and `.env.sample` files to optimize builds and ensure environment consistency.
+  Furthermore, I prepared a detailed **README** to guide the team in local and production setup.
+  I joined the **i18n discussion** to align our app with **W3C accessibility and multilinguality principles**.
+
+* **Code-related contributions:**
+
+  * Added production settings for Django and fixed Render environment detection → [Commit 95a5bcd](https://github.com/bounswe/bounswe2025group3/commit/95a5bcd)
+  * Fixed database incompatibility and improved environment detection → [Commit e3dd741](https://github.com/bounswe/bounswe2025group3/commit/e3dd741)
+  * Removed `docker-compose.yml` and updated production DB configuration → [Commit ab1c703](https://github.com/bounswe/bounswe2025group3/commit/ab1c703)
+  * Fixed CORS for Google OAuth → [Commit 980ed72](https://github.com/bounswe/bounswe2025group3/commit/980ed72)
+  * Updated production URLs for consistency → [Commit 80f5871](https://github.com/bounswe/bounswe2025group3/commit/80f5871)
+  * Improved Docker setup for environment variables → [Commit 3f9f7de](https://github.com/bounswe/bounswe2025group3/commit/3f9f7de)
+  * Added `.dockerignore` and optimized Docker builds → [Commit 2824e66](https://github.com/bounswe/bounswe2025group3/commit/2824e66)
+  * Updated backend and frontend documentation and Docker structure → [Commit 488f591](https://github.com/bounswe/bounswe2025group3/commit/488f591)
+
+* **Non-code-related contributions:**
+
+  * Participated in **W3C and i18n** discussions to ensure accessibility and multilingual support.
+  * Helped organize and test the **Milestone 1 demo**, ensuring the deployed app was stable and accessible.
+  * Supported teammates in configuring environments and debugging deployment issues.
+
+* **Additional information:**
+  I managed the **end-to-end DevOps process**, from containerization to deployment, enabling our team to present a fully functional and live system. I also contributed to **internationalization planning** and the **inclusive UX direction** of the project.
+
+---
 ### Çağlar Kurt
 
 - **Responsibilities:**  
@@ -260,37 +293,7 @@ above.
 ---
 
 
-### Ömer Faruk Bayram
 
-* **Responsibilities:**
-  I was responsible for managing the **DevOps pipeline**, **backend configuration**, and **deployment** of our project. I also contributed to **frontend-backend integration**, **Dockerization**, **environment setup**, and participated in **internationalization (i18n)** discussions aligned with W3C standards.
-
-* **Main Contributions:**
-  I led the full deployment process on **Render**, setting up and configuring the **Supabase PostgreSQL** database and all required environment variables. I implemented **production settings** for Django to automatically detect the Render environment and switch configurations accordingly.
-  I fixed **CORS** and **OAuth (Google Login)** issues that were blocking authentication in production.
-  I also improved our **Docker setup** for both backend and frontend by adding `.dockerignore`, `.gitignore`, and `.env.sample` files to optimize builds and ensure environment consistency.
-  Furthermore, I prepared a detailed **README** to guide the team in local and production setup.
-  I joined the **i18n discussion** to align our app with **W3C accessibility and multilinguality principles**.
-
-* **Code-related contributions:**
-
-  * Added production settings for Django and fixed Render environment detection → [Commit 95a5bcd](https://github.com/bounswe/bounswe2025group3/commit/95a5bcd)
-  * Fixed database incompatibility and improved environment detection → [Commit e3dd741](https://github.com/bounswe/bounswe2025group3/commit/e3dd741)
-  * Removed `docker-compose.yml` and updated production DB configuration → [Commit ab1c703](https://github.com/bounswe/bounswe2025group3/commit/ab1c703)
-  * Fixed CORS for Google OAuth → [Commit 980ed72](https://github.com/bounswe/bounswe2025group3/commit/980ed72)
-  * Updated production URLs for consistency → [Commit 80f5871](https://github.com/bounswe/bounswe2025group3/commit/80f5871)
-  * Improved Docker setup for environment variables → [Commit 3f9f7de](https://github.com/bounswe/bounswe2025group3/commit/3f9f7de)
-  * Added `.dockerignore` and optimized Docker builds → [Commit 2824e66](https://github.com/bounswe/bounswe2025group3/commit/2824e66)
-  * Updated backend and frontend documentation and Docker structure → [Commit 488f591](https://github.com/bounswe/bounswe2025group3/commit/488f591)
-
-* **Non-code-related contributions:**
-
-  * Participated in **W3C and i18n** discussions to ensure accessibility and multilingual support.
-  * Helped organize and test the **Milestone 1 demo**, ensuring the deployed app was stable and accessible.
-  * Supported teammates in configuring environments and debugging deployment issues.
-
-* **Additional information:**
-  I managed the **end-to-end DevOps process**, from containerization to deployment, enabling our team to present a fully functional and live system. I also contributed to **internationalization planning** and the **inclusive UX direction** of the project.
 
 
 
