@@ -186,7 +186,7 @@ above.
 ---
 ### Mehmet Emin Atak
 - **Responsibilities:** I was responsible for updating requirements according to the introduced standards or new features and decumenting the customer meeting notes, demo scenarios and lab report templates. Additionally I was assigned to backend team, although I also took responsibility on the frontend part.
-- **Main contributions:** I have revised the requirements and updated/added some. I prepared a few pages on the Wiki (demo scenarios, weekly reports, W3C standards etc.). I published the Meeting Notes of customer meeting. I have fixed the authentication problem with Taha and corrected goal progress in the web-app by updating the backend code. I wrote the Events page frontend, prepared the Terms & Conditions contract and implemented it, both including the necessary js and css files. I reviewed many pull requests in order to keep our codebase stable.
+- **Main contributions:** I actively participated to discussions and attended all the meetings. I set the customer meeting. I have revised the requirements and updated/added some. I prepared a few pages on the Wiki (demo scenarios, weekly reports, W3C standards etc.). I published the Meeting Notes of customer meeting. I have fixed the authentication problem with Taha and corrected goal progress in the web-app by updating the backend code. I wrote the Events page frontend, prepared the Terms & Conditions contract and implemented it, both including the necessary js and css files. I reviewed many pull requests in order to keep our codebase stable.
 - **Code-related significant issues:** 
   - **[#222](https://github.com/bounswe/bounswe2025group3/issues/222)** Implementing Events Tab 
   - **[#195](https://github.com/bounswe/bounswe2025group3/issues/195)** Updating Auth System
@@ -199,14 +199,14 @@ above.
   - **[#171](https://github.com/bounswe/bounswe2025group3/issues/171)** Weekly Reports Page Templates/Sidebar 
   - **[#170](https://github.com/bounswe/bounswe2025group3/issues/170)** Lab Report Format Template
 - **Pull requests that you have created, merged, and reviewed:** 
-  - ** Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234).** It updates the goal progress upon a new waste log correctly.
-  - ** Created [#226](https://github.com/bounswe/bounswe2025group3/pull/226).** It adds the frontend files of Terms & Condition contract. It also implements the checkbox feature in the Sign Up page. 
-  - ** Created [#223](https://github.com/bounswe/bounswe2025group3/pull/223).** It adds the frontend files for Events page. It uses 4 sample events to display and implements a simple like mechanism for showcase purposes. 
-  - ** Created [#220](https://github.com/bounswe/bounswe2025group3/pull/220).** Extracts the backend from main, in order to create a development branch for backend team.
-  - ** Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229).** Merged leaderboard features implementation. 
-  - ** Reviewed [#224](https://github.com/bounswe/bounswe2025group3/pull/224).** Worked with Taha on this fix together. Merged the commit.
-  - ** Reviewed [#218](https://github.com/bounswe/bounswe2025group3/pull/218).** Gave feedbacks on some mistranslations. 
-  - ** Reviewed [#199](https://github.com/bounswe/bounswe2025group3/pull/199).** Merged the extraction of frontend from main branch.
+  - **Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234).** It updates the goal progress upon a new waste log correctly by updating the backend.
+  - **Created [#226](https://github.com/bounswe/bounswe2025group3/pull/226).** It adds the frontend files of Terms & Condition contract. It also implements the checkbox feature in the Sign Up page. 
+  - **Created [#223](https://github.com/bounswe/bounswe2025group3/pull/223).** It adds the frontend files for Events page. It uses 4 sample events to display and implements a simple like mechanism for showcase purposes. 
+  - **Created [#220](https://github.com/bounswe/bounswe2025group3/pull/220).** Extracts the backend from main, in order to create a development branch for backend team.
+  - **Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229).** Merged leaderboard features implementation. 
+  - **Reviewed [#224](https://github.com/bounswe/bounswe2025group3/pull/224).** Worked with Taha on this fix together. Merged the commit.
+  - **Reviewed [#218](https://github.com/bounswe/bounswe2025group3/pull/218).** Gave feedbacks on some mistranslations. 
+  - **Reviewed [#199](https://github.com/bounswe/bounswe2025group3/pull/199).** Merged the extraction of frontend from main branch.
 
 ---
 ### Ömer Faruk Bayram
