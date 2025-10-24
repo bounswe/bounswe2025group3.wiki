@@ -225,7 +225,11 @@ above.
   I managed the **end-to-end DevOps process**, from containerization to deployment, enabling our team to present a fully functional and live system. I also contributed to **internationalization planning** and the **inclusive UX direction** of the project.
 
 ---
-### Çağlar Kurt
+### Berke Kartal
+---
+### Muhammet Berkay Keskin
+---
+### Mehmet Çağlar Kurt
 
 - **Responsibilities:**  
   Contributed to the **revision and refinement of requirements**, particularly focusing on the **recognition and feedback mechanisms**. Participated in **brainstorming sessions** for the revised requirements and reviewed related sub-issues. Engaged in group discussions regarding **W3C standards** and their application in the project’s implementation.  
@@ -262,6 +266,10 @@ above.
   - Ensured that updates were consistent with **W3C accessibility standards** and the project’s inclusivity goals.  
   - Contributed to both **technical design (use case & sequence diagrams)** and **practical implementation (UI and data integration)**.  
 ---
+### Ahmet Okta
+---
+### Mustafa Taha Söylemez
+------
 ### Nilsu Tüysüz
 
 - **Responsibilities:**  
@@ -290,7 +298,7 @@ above.
 
 - **Additional information:**  
   - Had a medical report and couldn’t attend class on the first lab day but provided feedback later (Suzan hoca was informed).  
----
+
 
 
 
