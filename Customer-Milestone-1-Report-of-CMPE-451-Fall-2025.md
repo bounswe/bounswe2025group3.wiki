@@ -217,3 +217,42 @@ above.
 - **Additional information:**  
   - Had a medical report and couldn’t attend class on the first lab day but provided feedback later (Suzan hoca was informed).  
 ---
+
+
+
+### Çağlar Kurt
+
+- **Responsibilities:**  
+  Contributed to the **revision and refinement of requirements**, particularly focusing on the **recognition and feedback mechanisms**. Participated in **brainstorming sessions** for the revised requirements and reviewed related sub-issues. Engaged in group discussions regarding **W3C standards** and their application in the project’s implementation.  
+  Took part in reviewing and updating documentation to ensure consistency across the system design artifacts. Also participated in the **customer meeting**, where the team revised its **frontend approach** and introduced a new trait to the application.  
+
+- **Main contributions:**  
+  - Wrote and reviewed requirements about **recognition and feedback mechanisms**.  
+  - Contributed to **requirement #1.2** and participated in the related **Issue [#161](https://github.com/bounswe/bounswe2025group3/issues/161)**.  
+  - Reviewed and updated several **newly proposed requirements** created by teammates and helped ensure alignment with the system’s goals.  
+  - Created the **updated use case diagram** for the new version of the app → [new use case diagram](https://github.com/bounswe/bounswe2025group3/wiki/new_usecase).  
+  - Revised and improved **sequence diagrams** for **Milestone 1** → [#216](https://github.com/bounswe/bounswe2025group3/issues/216), [#212](https://github.com/bounswe/bounswe2025group3/issues/212), [#213](https://github.com/bounswe/bounswe2025group3/issues/213), [#214](https://github.com/bounswe/bounswe2025group3/issues/214).  
+  - Participated in **frontend testing**, reviewed pull requests, and merged verified ones such as [PR #226](https://github.com/bounswe/bounswe2025group3/pull/226).  
+  - Created and documented issues to improve development coordination → [#225](https://github.com/bounswe/bounswe2025group3/issues/225), [#230](https://github.com/bounswe/bounswe2025group3/issues/230).  
+  - Designed **toggle buttons** for **theme and language selection** → [#240](https://github.com/bounswe/bounswe2025group3/pull/240).  
+  - Updated the **frontend structure** to correctly fetch and display **leaderboard data** from the backend → [PR #243](https://github.com/bounswe/bounswe2025group3/pull/243).  
+
+- **Code-related significant issues:**  
+  - [#240](https://github.com/bounswe/bounswe2025group3/pull/240): Implemented toggle buttons for theme and language options.  
+  - [#243](https://github.com/bounswe/bounswe2025group3/pull/243): Integrated leaderboard backend data with the frontend interface.  
+  - [#226](https://github.com/bounswe/bounswe2025group3/pull/226): Reviewed and tested frontend pull request, ensuring proper functionality before merging.  
+
+- **Non-code-related significant issues:**  
+  - [#161](https://github.com/bounswe/bounswe2025group3/issues/161): Participated in the development of requirement 1.2 including recognition and feedback features.  
+  - [#225](https://github.com/bounswe/bounswe2025group3/issues/225), [#230](https://github.com/bounswe/bounswe2025group3/issues/230): Created and tracked documentation and requirement updates.  
+  - Reviewed updated requirements on the [requirements wiki page](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements) and contributed to improving clarity and alignment.  
+
+- **Pull requests created, merged, and reviewed:**  
+  - **Created:** [#240](https://github.com/bounswe/bounswe2025group3/pull/240), [#243](https://github.com/bounswe/bounswe2025group3/pull/243)  
+  - **Reviewed:** [#226](https://github.com/bounswe/bounswe2025group3/pull/226)  
+  - All verified PRs were successfully merged without major merge conflicts.  
+
+- **Additional information:**  
+  - Actively participated in both **documentation** and **frontend implementation** phases of the milestone.  
+  - Ensured that updates were consistent with **W3C accessibility standards** and the project’s inclusivity goals.  
+  - Contributed to both **technical design (use case & sequence diagrams)** and **practical implementation (UI and data integration)**.  
