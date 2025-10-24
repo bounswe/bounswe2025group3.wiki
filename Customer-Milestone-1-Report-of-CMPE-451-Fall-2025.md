@@ -245,6 +245,24 @@ above.
 ### Berke Kartal
 ---
 ### Muhammet Berkay Keskin
+
+- **Responsibilities:**  
+  My responsibilities were centered on ensuring the project's foundational integrity, including requirements engineering, evaluation against W3C standards, and practical implementation within the backend/frontend integration layer. I focused particularly on the functional and non-functional requirements governing ethics, data protection, and user experience.
+
+- **Main contributions:** My primary work for this milestone focused on two key areas: Requirements Finalization and Standards Compliance, Implementation of a core feature/fix late in the milestone. I actively engaged in defining clear, compliant user flows and contributed directly to resolving key application logic bugs prior to the demo.
+
+- **Code-related significant issues:**  
+  - [#228](https://github.com/bounswe/bounswe2025group3/issues/228): Implemented leaderboard backend.
+- **Non-code-related significant issues:**  
+  - [#179](https://github.com/bounswe/bounswe2025group3/issues/179): All requirements analysis for design criteria.
+  - [#165](https://github.com/bounswe/bounswe2025group3/issues/165): Edited requirements 1.6.
+
+- **Pull requests created, merged, and reviewed:**  
+  - **Created:** [#241](https://github.com/bounswe/bounswe2025group3/pull/241), [#228](https://github.com/bounswe/bounswe2025group3/issues/228)
+
+- **Additional information:**  
+  - Beyond direct issue resolution, I specialized in bridging the requirements for ethical and secure design into the backend implementation. I proactively debugged critical API query issues (e.g., resolving the core get_user_model error) during the Leaderboard setup, ensuring the efficiency and stability of data queries for the frontend. I also helped ensure that the backend API was ready for seamless consumption by the frontend, validating the JSON structures required
+
 ---
 ### Mehmet Çağlar Kurt
 
