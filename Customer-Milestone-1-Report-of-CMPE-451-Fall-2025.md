@@ -43,7 +43,7 @@ During our client meeting, we learned that one of the main expectations was to h
     - *Status: Completed*
     - `[Link to Weekly Reports Wiki Page]`
     - *Status: Completed*
-    - `[Link to GitHub Release]`
+    - [GitHub Release](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app), [Deployed app link](https://ecochallenge.onrender.com)
 
 ## 4. Evaluation of the Status of Deliverables
 Our project has reached a stable and demonstrable state as of the latest release. The deliverables presented align closely with our initial requirements, and the progress achieved has had a positive impact on both the project’s trajectory and the clarity of future development goals.
