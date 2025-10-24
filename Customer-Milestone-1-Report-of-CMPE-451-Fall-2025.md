@@ -4,7 +4,7 @@
 ...
 
 ## 2. Customer Feedback and Reflections
-...
+During our client meeting, we learned that one of the main expectations was to have a more interactive application. Accordingly, we decided to develop an “Events” page. Although it is not yet functional in the current release, users can already visit the page. In addition, since the importance of accessibility and inclusivity criteria was emphasized, we have implemented several improvements in this regard and will continue to do so. Features such as color mode and language selection are currently available, and we plan to introduce further measures to prevent malicious content in the future. During our demo presentation, we also received valuable feedback regarding personal statistics and notifications, which we have taken into consideration and will begin working on.
 
 ## 3. List and Status of Project Deliverables
 - **Revised Software Requirements Specification (SRS)**
@@ -38,7 +38,7 @@
     - `[Link to GitHub Release]`
 
 ## 4. Evaluation of the Status of Deliverables
-...
+
 
 ## 5. Evaluation of Tools and Processes
 ...
