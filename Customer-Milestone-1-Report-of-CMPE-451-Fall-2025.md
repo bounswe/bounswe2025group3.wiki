@@ -38,8 +38,9 @@ During our client meeting, we learned that one of the main expectations was to h
 - **Team development policies:**
     - *Status: Completed*
     - `[Link to Communication Plan & Git Policies Wiki Page]`
-    - *Status: Completed*
-    - `[Link to Project Plan Wiki Page]`
+    - *Status: Ongoing*
+    - [Greener App Project Plan](https://github.com/orgs/bounswe/projects/114/views/1)
+    - [Greener App Second Term Roadmap](https://github.com/orgs/bounswe/projects/124/views/1)
     - *Status: Completed*
     - `[Link to Weekly Reports Wiki Page]`
     - *Status: Completed*
