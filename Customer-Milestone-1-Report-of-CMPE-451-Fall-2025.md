@@ -73,30 +73,38 @@ Looking ahead, the main impact on our project plan is a shift toward integration
 ...
 
 ## 7. Individual Contributions
----
-### [Name Surname]
-- **Responsibilities:** A general description of the responsibilities assigned to you.
-- **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.
-- **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.
-    - *You must provide the relevant PRs and commits.*
-    - Ex: `Resolved issue #15: User login endpoint implementation (PR #20, Commit: 7a8b3c)`
-- **Non-code-related significant issues:** The issues that you have personally resolved or reviewed; with brief explanations.
-    - Ex: `Designed Use Case Diagram for user authentication (Issue #12)`
-- **Pull requests that you have created, merged, and reviewed:**
-    - *Created:* `[PR #Link]`, `[PR #Link]`
-    - *Merged:* `[PR #Link]`
-    - *Reviewed:* `[PR #Link]`, `[PR #Link]`
-    - *Conflicts:* (If you experienced any) ...briefly summarize the conflicts along with how they were resolved.
-- **Additional information:** Mention any additional task you have performed that is not listed above.
 
 ---
-### [Name Surname]
-- **Responsibilities:** ...
-- **Main contributions:** ...
-- **Code-related significant issues:** ...
-- **Non-code-related significant issues:** ...
-- **Pull requests that you have created, merged, and reviewed:** ...
-- **Additional information:** ...
+
+### [Selman Akman]
+
+- **Responsibilities:** My responsibilities for this milestone were mostly about project documentation, requirements engineering, checking accessibility standards, and managing the design artifacts. This meant I had to maintain the project wiki, join in all parts of the requirements process (revision, analysis, finalization), and also create and manage all the issues for updating the UML diagrams (use case diagram, class diagram, all sequence diagrams) so they match the final requirements.
+
+- **Main contributions:** My main work for Customer Milestone 1 was focused on preparing the documentation, finalizing the project requirements, and managing the update process for all design diagrams.
+    - **Documentation & Planning:** I updated the project wiki and sidebar from CMPE 352 for our CMPE 451 course ([Issue #168](https://github.com/bounswe/bounswe2025group3/issues/168)). I also recorded the detailed meeting notes ([Lab 2 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-2-Meeting-Notes)) and helped with the Lab 1 report. I also joined the first team planning meetings and helped create the communication plan and organize the repository branches. I prepared the wiki page template for our [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025). I based it on the guidelines, updated the headings, added the design diagram links, and created the 'Individual Contributions' structure. [issue #244](https://github.com/bounswe/bounswe2025group3/issues/244) [issue #186](https://github.com/bounswe/bounswe2025group3/issues/186) 
+    - **Requirements Engineering:** I was active in all stages of the requirements. This included the first revisions ([Issue #161](https://github.com/bounswe/bounswe2025group3/issues/161)), analyzing W3C/WCAG standards ([Issue #177](https://github.com/bounswe/bounswe2025group3/issues/177)), and the finalization (reviewing [Issue #179](https://github.com/bounswe/bounswe2025group3/issues/179), [Issue #185](https://github.com/bounswe/bounswe2025group3/issues/185)). I also created the new functional requirements for Events Management ([Issue #204](https://github.com/bounswe/bounswe2025group3/issues/204)).
+    - **Design Artifact Management:** To match the revised requirements, I created and completed all 13 issues to revise the team's design artifacts, like the Use Case, Class, and Sequence Diagrams ([Issues #205 - #216 and #221). [issue #205](https://github.com/bounswe/bounswe2025group3/issues/205) [issue #206](https://github.com/bounswe/bounswe2025group3/issues/206) [issue #207](https://github.com/bounswe/bounswe2025group3/issues/207) [issue #208](https://github.com/bounswe/bounswe2025group3/issues/208) [issue #209](https://github.com/bounswe/bounswe2025group3/issues/209) [issue #210](https://github.com/bounswe/bounswe2025group3/issues/210) [issue #211](https://github.com/bounswe/bounswe2025group3/issues/211) [issue #212](https://github.com/bounswe/bounswe2025group3/issues/212) [issue #213](https://github.com/bounswe/bounswe2025group3/issues/213) [issue #214](https://github.com/bounswe/bounswe2025group3/issues/214) [issue #215](https://github.com/bounswe/bounswe2025group3/issues/215) [issue #216](https://github.com/bounswe/bounswe2025group3/issues/216) [issue #221](https://github.com/bounswe/bounswe2025group3/issues/221)
+
+- **Code-related significant issues:** 
+    - My work for this milestone was focused on non-code artifacts (requirements, design, and documentation). I did not resolve or review any code-related issues.
+
+- **Non-code-related significant issues:**
+    - **[Issue #168](https://github.com/bounswe/bounswe2025group3/issues/168):** Updated the wiki page and sidebar from CMPE352 and adapted it for CMPE451.
+    - **[Issue #161](https://github.com/bounswe/bounswe2025group3/issues/161):** Reviewed and made revisions for requirement 1.2.
+    - **[Issue #177](https://github.com/bounswe/bounswe2025group3/issues/177):** Evaluated current requirements and the application for Inclusive Design principles and found areas for improvement.
+    - **[Issue #179](https://github.com/bounswe/bounswe2025group3/issues/179) & [Issue #185](https://github.com/bounswe/bounswe2025group3/issues/185):** Reviewed and closed issues for the requirements finalization.
+    - **[Issue #204](https://github.com/bounswe/bounswe2025group3/issues/204):** Created, finished, and submitted the new functional requirements for Events Management for review.
+    - **[issue #205](https://github.com/bounswe/bounswe2025group3/issues/205) [issue #206](https://github.com/bounswe/bounswe2025group3/issues/206) [issue #207](https://github.com/bounswe/bounswe2025group3/issues/207) [issue #208](https://github.com/bounswe/bounswe2025group3/issues/208) [issue #209](https://github.com/bounswe/bounswe2025group3/issues/209) [issue #210](https://github.com/bounswe/bounswe2025group3/issues/210) [issue #211](https://github.com/bounswe/bounswe2025group3/issues/211) [issue #212](https://github.com/bounswe/bounswe2025group3/issues/212) [issue #213](https://github.com/bounswe/bounswe2025group3/issues/213) [issue #214](https://github.com/bounswe/bounswe2025group3/issues/214) [issue #215](https://github.com/bounswe/bounswe2025group3/issues/215) [issue #216](https://github.com/bounswe/bounswe2025group3/issues/216) [issue #221](https://github.com/bounswe/bounswe2025group3/issues/221):** Created and finished all 13 issues to revise all diagrams (Use Case, Class, Sequence) based on final requirements.
+
+- **Pull requests that you have created, merged, and reviewed**
+    - I did not create, merge, or review any pull requests during this milestone. Because of this, no conflicts happened.
+
+- **Additional information:** Mention any additional task you have performed that is not listed
+above.
+    - I was active in all team and lab discussions about requirements, W3C standards (WCAG, i18n), demo planning, and feature details (like color modes, sign-up screen compliance).
+    - I also attended the customer meeting (Week 3) to get feedback.
+    - I helped with the documentation for the Lab 1 report.
+    - I prepared the wiki page template for our [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025). I based it on the guidelines, updated the headings, added the design diagram links, and created the 'Individual Contributions' structure. [issue #244](https://github.com/bounswe/bounswe2025group3/issues/244) [issue #186](https://github.com/bounswe/bounswe2025group3/issues/186) 
 
 ---
 
