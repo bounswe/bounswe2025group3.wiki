@@ -164,7 +164,7 @@ above.
     - I was active in all team and lab discussions about requirements, W3C standards (WCAG, i18n), demo planning, and feature details (like color modes, sign-up screen compliance).
     - I also attended the customer meeting (Week 3) to get feedback.
     - I helped with the documentation for the Lab 1 report.
-    - I prepared the wiki page template for our [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025). I based it on the guidelines, updated the headings, added the design diagram links, and created the 'Individual Contributions' structure. [issue #244](https://github.com/bounswe/bounswe2025group3/issues/244) [issue #186](https://github.com/bounswe/bounswe2025group3/issues/186) 
+    - I prepared the wiki page template for our [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025). I based it on the guidelines, updated the headings, added the design diagram links, and created the 'Individual Contributions' structure. Completed the '3. List and Status of Project Deliverables' and '6. Requirements Addressed in This Milestone' parts. [issue #244](https://github.com/bounswe/bounswe2025group3/issues/244) [issue #186](https://github.com/bounswe/bounswe2025group3/issues/186) 
 
 ---
 ### Barathan Aslan
