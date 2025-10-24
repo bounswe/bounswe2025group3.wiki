@@ -1,0 +1,2 @@
+- I participated in the discussion about internationalization (i18n) and how our product should support multiple languages in line with W3C standards.
+- I shared my opinions and helped the team decide how to handle i18n in our design and documentation.
