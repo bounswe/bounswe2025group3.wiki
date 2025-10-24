@@ -142,10 +142,10 @@ The specific requirements covered in this milestone's pre-release are:
  
 - **Non-code-related significant issues:** 
  Completed and closed the following issues:  
-  - [#180](https://github.com/bounswe2025group3/issues/180)  , [#182](https://github.com/bounswe2025group3/issues/182) , [#245](https://github.com/bounswe2025group3/issues/245),  [#246](https://github.com/bounswe2025group3/issues/246)
+  - [#180](https://github.com/bounswe/bounswe2025group3/issues/180)  , [#182](https://github.com/bounswe/bounswe2025group3/issues/182) , [#245](https://github.com/bounswe/bounswe2025group3/issues/245),  [#246](https://github.com/bounswe/bounswe2025group3/issues/246)
  
   Revised/co-created or closed the following documentation-related issues:  
-  - [#160](https://github.com/bounswe2025group3/issues/160) ,  [#164](https://github.com/bounswe2025group3issues/164) ,  [#167](https://github.com/bounswe2025group3/issues/167) ,  [#174](https://github.com/bounswe2025group3/issues/174) ,  [#175](https://github.com/bounswe2025group3/issues/175)  ,  [#177](https://github.com/bounswe2025group3/issues/177) ,  [#180](https://github.com/bounswe2025group3/issues/180) , [#184](https://github.com/bounswe2025group3/issues/184)
+  - [#160](https://github.com/bounswe/bounswe2025group3/issues/160) ,  [#164](https://github.com/bounswe/bounswe2025group3issues/164) ,  [#167](https://github.com/bounswe/bounswe2025group3/issues/167) ,  [#174](https://github.com/bounswe/bounswe2025group3/issues/174) ,  [#175](https://github.com/bounswe/bounswe2025group3/issues/175)  ,  [#177](https://github.com/bounswe2025group3/issues/177) ,  [#180](https://github.com/bounswe/bounswe2025group3/issues/180) , [#184](https://github.com/bounswe/bounswe2025group3/issues/184)
  
 
   Engaged in inclusivity-related revisions — accessibility adjustments (color contrast, font size, gender options, age-related restrictions) — and requirement updates for moderation and admin features. Helped align requirements with ethical and user safety considerations.
