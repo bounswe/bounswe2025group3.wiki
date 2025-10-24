@@ -1,11 +1,18 @@
-## Project Status
+# Customer Milestone 1 Report of CMPE 451 Fall 2025
 
-## Customer Feedback and Reflections
+## 1. Project Status
+...
 
-## Deliverables
+## 2. Customer Feedback and Reflections
+...
 
-- [Revised Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
-- Revised software design (UML diagrams):
+## 3. List and Status of Project Deliverables
+- **Revised Software Requirements Specification (SRS)**
+    - *Status: Completed*
+    - [Link: CMPE451-Requirements](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements)
+
+- **Revised software design (UML diagrams):**
+    - *Status: Completed*
     - [Use Case Diagram](Use-Case-Diagram)
     - [Class Diagram](Class-Diagram)
     - [Sequence Diagrams - Admin Management and Moderator Functions](https://github.com/bounswe/bounswe2025group3/wiki/Admin-Management-and-Moderator-Functions-Sequence-Diagrams)
@@ -19,18 +26,50 @@
     - [Sequence Diagrams - Authentication](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Authentication)
     - [Sequence Diagrams - Session Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Session-Management)
     - [Sequence Diagrams - Events Management](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Events-Management)
-- Team development policies: communication plan, Git development policies (e.g., branching, committing)
-- Project plan
-- Weekly reports and any additional meeting notes
-- Milestone review 
-- Individual contributions 
-- A pre-release version of the software
-- A demo of the project
 
-## Evaluation of the status of deliverables
+- **Team development policies:**
+    - *Status: Completed*
+    - `[Link to Communication Plan & Git Policies Wiki Page]`
+    - *Status: Completed*
+    - `[Link to Project Plan Wiki Page]`
+    - *Status: Completed*
+    - `[Link to Weekly Reports Wiki Page]`
+    - *Status: Completed*
+    - `[Link to GitHub Release]`
 
-## Evaluation of tools and processes
+## 4. Evaluation of the Status of Deliverables
+...
 
-## Requirements addressed in this milestone
+## 5. Evaluation of Tools and Processes
+...
 
-## Individual Contributions
+## 6. Requirements Addressed in This Milestone
+...
+
+## 7. Individual Contributions
+---
+### [Name Surname]
+- **Responsibilities:** A general description of the responsibilities assigned to you.
+- **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.
+- **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo.
+    - *You must provide the relevant PRs and commits.*
+    - Ex: `Resolved issue #15: User login endpoint implementation (PR #20, Commit: 7a8b3c)`
+- **Non-code-related significant issues:** The issues that you have personally resolved or reviewed; with brief explanations.
+    - Ex: `Designed Use Case Diagram for user authentication (Issue #12)`
+- **Pull requests that you have created, merged, and reviewed:**
+    - *Created:* `[PR #Link]`, `[PR #Link]`
+    - *Merged:* `[PR #Link]`
+    - *Reviewed:* `[PR #Link]`, `[PR #Link]`
+    - *Conflicts:* (If you experienced any) ...briefly summarize the conflicts along with how they were resolved.
+- **Additional information:** Mention any additional task you have performed that is not listed above.
+
+---
+### [Name Surname]
+- **Responsibilities:** ...
+- **Main contributions:** ...
+- **Code-related significant issues:** ...
+- **Non-code-related significant issues:** ...
+- **Pull requests that you have created, merged, and reviewed:** ...
+- **Additional information:** ...
+
+---
