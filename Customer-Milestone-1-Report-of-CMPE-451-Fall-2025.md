@@ -1,7 +1,15 @@
 # Customer Milestone 1 Report of CMPE 451 Fall 2025
 
 ## 1. Project Status
-...
+You may visit our web page through this [link](https://ecochallenge.onrender.com/leaderboard). Our mobile application is accessable via the apk file in the latest release.
+
+In our current application, once you create an account, you can log and track your waste activities, set personal goals, and monitor your progress. Additionally, the leaderboard allows you to compare your performance with other users, encouraging a sense of friendly competition.
+
+To inform and encourage users about environmental awareness and sustainability, you can find our blogs and recommendations featured on the homepage.
+
+To enhance accessibility, we have introduced a color mode and added Turkish language support. As we value user consent, registration now requires accepting the Terms & Conditions. We will continue to improve our application in this manner, by implementing an anti-malicious content system.
+
+You can also view our prototype pages for Events and Challenges, which currently operate with synthetic data. We are committed to making these features fully functional in the near future. Additionally, we are starting to work on personal stats features in order users to keep track of their performance. 
 
 ## 2. Customer Feedback and Reflections
 During our client meeting, we learned that one of the main expectations was to have a more interactive application. Accordingly, we decided to develop an “Events” page. Although it is not yet functional in the current release, users can already visit the page. In addition, since the importance of accessibility and inclusivity criteria was emphasized, we have implemented several improvements in this regard and will continue to do so. Features such as color mode and language selection are currently available, and we plan to introduce further measures to prevent malicious content in the future. During our demo presentation, we also received valuable feedback regarding personal statistics and notifications, which we have taken into consideration and will begin working on.
