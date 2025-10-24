@@ -243,6 +243,40 @@ above.
 
 ---
 ### Berke Kartal
+
+-   **Responsibilities:** I am mainly responsible for the development of the frontend web application. I am also responsible for involving to the discussions of the project, joining to the weekly meetings and preparing the related documentation.
+
+-   **Main contributions:** I implemented internationalization standards (i18n) on frontend by providing Turkish-English languages for all static texts including UI elements, notifications and errors. I used standard language tags (BCP-47). I implemented a color-contrast heavy dark theme to the frontend which includes both UI elements and images. This theme is also color blind friendly (blue-orange theme). Since the most popular version of color blindness version is green-red, this new theme does not include tones of green. I made sure both the language switch and the theme toggles are consistent and synchronized over the app. I also added the backend API integration for the leaderboard page, since it is newly provided by our backend team.
+
+-   **Code-related significant issues:**
+    * [#238](https://github.com/bounswe/bounswe2025group3/issues/238): Created the issue and resolved it.
+    * [#235](https://github.com/bounswe/bounswe2025group3/issues/235): Created the issue, created the related [PR](https://github.com/bounswe/bounswe2025group3/pull/236)
+    * [#230](https://github.com/bounswe/bounswe2025group3/issues/230): Created [PR](https://github.com/bounswe/bounswe2025group3/pull/239)
+    * [#225](https://github.com/bounswe/bounswe2025group3/issues/225): Created [PR](https://github.com/bounswe/bounswe2025group3/pull/233)
+    * [#222](https://github.com/bounswe/bounswe2025group3/issues/222): Reviewed and merge related [PR](https://github.com/bounswe/bounswe2025group3/pull/223)
+    * [#217](https://github.com/bounswe/bounswe2025group3/issues/217): Created the issue, created the [PR](https://github.com/bounswe/bounswe2025group3/pull/218)
+
+-   **Non-code-related significant issues:**
+    * **Created:**
+        * [#203](https://github.com/bounswe/bounswe2025group3/issues/203)
+        * [#202](https://github.com/bounswe/bounswe2025group3/issues/202)
+        * [#200](https://github.com/bounswe/bounswe2025group3/issues/200)
+        * [#190](https://github.com/bounswe/bounswe2025group3/issues/190)
+        * [#189](https://github.com/bounswe/bounswe2025group3/issues/189)
+        * [#186](https://github.com/bounswe/bounswe2025group3/issues/186)
+        * [#181](https://github.com/bounswe/bounswe2025group3/issues/181)
+    * **Reviewed:**
+        * [#203](https://github.com/bounswe/bounswe2025group3/issues/203)
+        * [#174](https://github.com/bounswe/bounswe2025group3/issues/174)
+
+-   **Pull requests created, merged, and reviewed:**
+    * **Created:** [#239](https://github.com/bounswe/bounswe2025group3/pull/239), [#236](https://github.com/bounswe/bounswe2025group3/pull/236), [#233](https://github.com/bounswe/bounswe2025group3/pull/233), [#227](https://github.com/bounswe/bounswe2025group3/pull/227), [#218](https://github.com/bounswe/bounswe2025group3/pull/218), [#199](https://github.com/bounswe/bounswe2025group3/pull/199)
+    * **Merged:** [#240](https://github.com/bounswe/bounswe2025group3/pull/240), [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220)
+    * **Reviewed:** [#240](https://github.com/bounswe/bounswe2025group3/pull/240), [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220)
+    * **Conflicts:** No merge conflicts occurred
+
+-   **Additional information:** None
+
 ---
 ### Muhammet Berkay Keskin
 
