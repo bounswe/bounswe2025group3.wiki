@@ -1,7 +1,7 @@
 # Customer Milestone 1 Report of CMPE 451 Fall 2025
 
 ## 1. Project Status
-You may visit our web page through this [link](https://ecochallenge.onrender.com/leaderboard). Our mobile application is accessable via the apk file in the latest release.
+You may visit our web page through this [link](https://ecochallenge.onrender.com). Our mobile application is accessable via the apk file in the latest release.
 
 In our current application, once you create an account, you can log and track your waste activities, set personal goals, and monitor your progress. Additionally, the leaderboard allows you to compare your performance with other users, encouraging a sense of friendly competition.
 
