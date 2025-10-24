@@ -37,7 +37,8 @@ During our client meeting, we learned that one of the main expectations was to h
 
 - **Team development policies:**
     - *Status: Completed*
-    - `[Link to Communication Plan & Git Policies Wiki Page]`
+    - Communication Plan was determined on Lab1 Meeting. [see Lab1 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-1-Meeting-Notes)
+    - [Wiki Page](https://github.com/bounswe/bounswe2025group3/wiki). For Git Policies please see the [Home](https://github.com/bounswe/bounswe2025group3/wiki/Home) sidebar
 
 - **Project plan:**
     - *Status: Updated*
