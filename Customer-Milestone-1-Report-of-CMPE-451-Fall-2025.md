@@ -67,7 +67,35 @@ Looking ahead, the main impact on our project plan is a shift toward integration
 * These steps ensure that the upcoming releases will align even more closely with client expectations and the long-term sustainability goals of the project.
 
 ## 5. Evaluation of Tools and Processes
-...
+We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. 
+
+As tech stack on implementation, we chose Django, React, Figma and Render. Below you will find evaluations of those, as well. 
+
+### GitHub
+We had managed Git much more efficiently this semester. Everyone knew how to create issues and edit the related pages. Also, since there wasn't much implementation done we didn't use the branching and pipeline much but everyone is more used to using Git now than ever before.
+### WhatsApp
+
+* We used Whatsapp as the main source of communication even though everyone was active in the group we could always improve on responsiveness to texts.
+
+### Google Meet
+
+* This year since the meetings were during the lab sessions we didn't use Google Meet that much but we only used it for a Client Meeting.
+* We could set more team meetings, especially in the implementation part.
+* We could set private meetings, in order to speed up the process. For example, to solve a bug, someone from backend and someone from frontend should have met on Google Meet.
+
+
+### Figma
+* We arrange some UI design here for different pages and share the links of them to show our team.
+* We set in Figma our color codes, our structure of pages and harmony of different pages.
+
+### React
+* We can fastly manipulate css and js files and saw the difference we made instantaneously.
+* We clustered different groups, pages in pur folder so all the team and other teams like backend, can easily understand how our project works.
+ 
+### Render
+We deployed our project on Render, which provides a free tier both for backend and frontend. 
+
+
 
 ## 6. Requirements Addressed in This Milestone
 ...
