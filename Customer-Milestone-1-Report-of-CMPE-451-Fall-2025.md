@@ -41,8 +41,8 @@ During our client meeting, we learned that one of the main expectations was to h
     - *Status: Ongoing*
     - [Greener App Project Plan](https://github.com/orgs/bounswe/projects/114/views/1)
     - [Greener App Second Term Roadmap](https://github.com/orgs/bounswe/projects/124/views/1)
-    - *Status: Completed*
-    - `[Link to Weekly Reports Wiki Page]`
+    - *Status: Ongoing*
+    - [Wiki Page](https://github.com/bounswe/bounswe2025group3/wiki). to go to Weekly Reports please see the [Home](https://github.com/bounswe/bounswe2025group3/wiki/Home) sidebar 
     - *Status: Completed*
     - [GitHub Release](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app), [Deployed app link](https://ecochallenge.onrender.com)
 
