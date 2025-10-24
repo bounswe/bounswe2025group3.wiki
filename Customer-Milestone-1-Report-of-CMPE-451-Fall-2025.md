@@ -54,6 +54,8 @@ During our client meeting, we learned that one of the main expectations was to h
 ## 4. Evaluation of the Status of Deliverables
 Our project has reached a stable and demonstrable state as of the latest release. The deliverables presented align closely with our initial requirements, and the progress achieved has had a positive impact on both the project’s trajectory and the clarity of future development goals.
 
+We updated our requirements according to the W3C standards which we are introduced at the beginning of the semester and also to the new features we decided to implement in the future. Moreover, we revised our diagrams and updated them. We now have a project plan and roadmap, as well. We could have used them much better and we are considering to assign a specific member of our group to maintain them, to ensure they are fully functional. We are aware of their importance in order to keep things in order.
+
 We have successfully implemented accessibility improvements, including a color mode and Turkish language support, which address the inclusivity objectives highlighted in our functional requirements. The introduction of Terms & Conditions consent during registration further strengthens user security and compliance considerations. These additions reflect the team’s responsiveness to both ethical design principles and client expectations.
 
 
