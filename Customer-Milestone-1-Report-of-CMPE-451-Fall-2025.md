@@ -56,6 +56,9 @@ Our customer feedback emphasized the importance of engagement, interactivity, an
 All planned deliverables for this milestone have been completed.
 
 
+Compared to the previous semester, our team collaboration improved significantly. Each member contributed actively to discussions, offering constructive ideas and feedback during meetings and on GitHub. We worked as a much more coordinated team this time, especially in creating and reviewing issues, assigning tasks, choosing speakers, deciding on client meeting dates, preparing elicitation questions, reviewing scenarios, and planning the demo. The workflow became faster and more efficient through the proper use of GitHub Projects, issue tracking, and WhatsApp communication. This structured and consistent communication process greatly enhanced our productivity and reduced misunderstandings.
+
+
 Overall, the completion of these deliverables has strengthened the coherence between documentation and implementation. The refined SRS and design artifacts have guided development more effectively, reducing ambiguity and enabling a smoother demonstration phase.
 Looking ahead, the main impact on our project plan is a shift toward integration and enhancement, focusing on:
 * Making the Events and Challenges pages fully functional,
