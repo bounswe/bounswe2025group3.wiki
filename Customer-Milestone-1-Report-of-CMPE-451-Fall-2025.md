@@ -99,3 +99,12 @@ Looking ahead, the main impact on our project plan is a shift toward integration
 - **Additional information:** ...
 
 ---
+
+### Mehmet Emin Atak
+- **Responsibilities:** Updating requirements, documenting customer meeting/demo scenarios, developing backend part of the application.
+- **Main contributions:** Updated the requirements, prepared some pages on the Wiki, fixed authentication and goal progress in the web-app, wrote the Events page frontend, prepared the Terms & Conditions contract and implemented it. 
+- **Code-related significant issues:** [#222](https://github.com/bounswe/bounswe2025group3/issues/222), [#195](https://github.com/bounswe/bounswe2025group3/issues/195), [#193](https://github.com/bounswe/bounswe2025group3/issues/193)
+- **Non-code-related significant issues:** [#244](https://github.com/bounswe/bounswe2025group3/issues/244), [#201](https://github.com/bounswe/bounswe2025group3/issues/201), [#191](https://github.com/bounswe/bounswe2025group3/issues/191), [#172](https://github.com/bounswe/bounswe2025group3/issues/172),[#171](https://github.com/bounswe/bounswe2025group3/issues/171), [#170](https://github.com/bounswe/bounswe2025group3/issues/170)
+- **Pull requests that you have created, merged, and reviewed:** Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#226](https://github.com/bounswe/bounswe2025group3/pull/226), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220). Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229), [#224](https://github.com/bounswe/bounswe2025group3/pull/224), [#218](https://github.com/bounswe/bounswe2025group3/pull/218), [#199](https://github.com/bounswe/bounswe2025group3/pull/199)
+
+---
