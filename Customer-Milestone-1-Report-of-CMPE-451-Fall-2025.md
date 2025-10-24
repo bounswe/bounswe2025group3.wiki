@@ -38,11 +38,15 @@ During our client meeting, we learned that one of the main expectations was to h
 - **Team development policies:**
     - *Status: Completed*
     - `[Link to Communication Plan & Git Policies Wiki Page]`
-    - *Status: Ongoing*
+
+- **Project plan:**
+    - *Status: Updated*
     - [Greener App Project Plan](https://github.com/orgs/bounswe/projects/114/views/1)
     - [Greener App Second Term Roadmap](https://github.com/orgs/bounswe/projects/124/views/1)
+- **Weekly reports and any additional meeting notes:**
     - *Status: Ongoing*
-    - [Wiki Page](https://github.com/bounswe/bounswe2025group3/wiki). to go to Weekly Reports please see the [Home](https://github.com/bounswe/bounswe2025group3/wiki/Home) sidebar 
+    - [Wiki Page](https://github.com/bounswe/bounswe2025group3/wiki). For Weekly Reports please see the [Home](https://github.com/bounswe/bounswe2025group3/wiki/Home) sidebar
+- **Pre-release version of the software:**
     - *Status: Completed*
     - [GitHub Release](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app), [Deployed app link](https://ecochallenge.onrender.com)
 
