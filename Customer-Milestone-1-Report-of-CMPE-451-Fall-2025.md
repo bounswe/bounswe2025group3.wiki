@@ -336,6 +336,36 @@ above.
   - Contributed to both **technical design (use case & sequence diagrams)** and **practical implementation (UI and data integration)**.  
 ---
 ### Ahmet Okta
+
+* **Responsibilities:**
+  I was responsible for reviewing and updating requirements and documents, but my main responsibility was developing mobile application while making it consistent with frontend-web, and adding new features that backend team provides.
+
+* **Main Contributions:**
+ Updated some parts of requirements, participated in project related discussions, updated codes of mobile application.
+
+* **Code-related contributions:**
+  * Added new version of mobile app into main branch(not copy a of archive), that version was using the same backbone from the previous semester, but it had changed beyond recognition, Completely new UI of screens, fixed styles, color palettes, theme context and user context for whole app, updated alerts, updated functionality on screens such as animation on menu drawer, better logging, and results in better user Experience, different folders for functions that uses API, clearer code, consistent headers and logos on screens
+.[Commit](https://github.com/bounswe/bounswe2025group3/commit/86eb6948d7c52be32784000f76f462817110673a) has everything. related issue: [Issue](https://github.com/bounswe/bounswe2025group3/issues/219), also [General Issue](https://github.com/bounswe/bounswe2025group3/issues/196)
+
+  * Second big code update: visual updates, token manager race condition fix, new home page, new alert context, screen changes.. improved ui, color change, improved functionality, fixed challange screens api call adresses, added dummy posts on main screen, leaderboard screen, added terms and conditions. [Commit](https://github.com/bounswe/bounswe2025group3/commit/83307650bbeebcaef89bca12e58f43d46903a397)
+
+  * Small fix: Navigation and status bar colors, better terms and conditions, some screens optimized using Focus Effect. [Commit](https://github.com/bounswe/bounswe2025group3/commit/b88edbdc94b2d62c7f8692dca05cef8340c44b6d)
+
+  * Final version before milestone: last fixes on screens, navigation bar and status changes when switching to dark mode is now stable, this version is the APK's version in release for Milestone1. [Commit](https://github.com/bounswe/bounswe2025group3/commit/9fa64e970bc5db096f82c73f2c917c7478e6bf43)
+
+  * Distributed job, such that Barathan can work in independent area while I was updating other screens: [Issue](https://github.com/bounswe/bounswe2025group3/issues/192)
+  * Noticed bug in backend so created Issue [Issue](https://github.com/bounswe/bounswe2025group3/issues/237)
+
+* **Non-code-related contributions:**
+  * Revised some requirements [Issue](https://github.com/bounswe/bounswe2025group3/issues/163)
+  * Reviewed Selman's sequence diagrams [Issue](https://github.com/bounswe/bounswe2025group3/issues/212)
+  * Participated in **W3C and i18n** discussions, communicated with frontend-web team for common features features.
+  * Participated in customer meeting.
+  * Created mobile demo for presentation, and presented in the class.
+
+- **Pull requests that you have created, merged, and reviewed:** 
+    - Reviewed pull request by Barathan [#231](https://github.com/bounswe/bounswe2025group3/pull/231) for the Challenges screen implementation.
+
 ---
 ### Mustafa Taha Söylemez
 ------
