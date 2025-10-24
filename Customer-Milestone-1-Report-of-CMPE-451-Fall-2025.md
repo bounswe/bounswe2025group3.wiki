@@ -129,34 +129,6 @@ The specific requirements covered in this milestone's pre-release are:
 ## 7. Individual Contributions
 
 ---
-### Nilsu Tüysüz
-
-- **Responsibilities:**  
-  Acted as the communicator for the group, responsible for organizing and leading the client meeting. Used WhatsApp for coordination and ongoing communication among team members. Reviewed and revised requirements and sub-requirements; participated in group discussions about **W3C standards**, **inclusivity**, and **project enhancements**. Also reviewed the **status of deployed features** and the **features to be showcased in the demo**.
-
-- **Main contributions:**  
-  Revised all previous documents and requirements/ made the necessary changes and assigned tasks, focusing on inclusivity features such as **larger text (punto)**, **color-blind friendly options**, and **gender spectrum choices**. Contributed to defining requirements for **reporting harmful behavior** and **moderation roles** (moderator and admin). Participated in roadmap and elicitation discussions and helped structure the **demo scenarios**, assign **speakers**, and plan the overall **demo flow**.
-
-- **Code-related significant issues:**  
-     - no code related significant issues.
- 
-- **Non-code-related significant issues:** 
- Completed and closed the following issues:  
-  - [#180](https://github.com/bounswe/bounswe2025group3/issues/180)  , [#182](https://github.com/bounswe/bounswe2025group3/issues/182) , [#245](https://github.com/bounswe/bounswe2025group3/issues/245),  [#246](https://github.com/bounswe/bounswe2025group3/issues/246)
- 
-  Revised/co-created or closed the following documentation-related issues:  
-  - [#160](https://github.com/bounswe/bounswe2025group3/issues/160) ,  [#164](https://github.com/bounswe/bounswe2025group3/issues/164) ,  [#167](https://github.com/bounswe/bounswe2025group3/issues/167) ,  [#174](https://github.com/bounswe/bounswe2025group3/issues/174) ,  [#175](https://github.com/bounswe/bounswe2025group3/issues/175)  ,  [#177](https://github.com/bounswe2025group3/issues/177) ,  [#180](https://github.com/bounswe/bounswe2025group3/issues/180) , [#184](https://github.com/bounswe/bounswe2025group3/issues/184)
- 
-
-  Engaged in inclusivity-related revisions — accessibility adjustments (color contrast, font size, gender options, age-related restrictions) — and requirement updates for moderation and admin features. Helped align requirements with ethical and user safety considerations.
-
-- **Pull requests created, merged, and reviewed:**
-  - My work for this milestone was focused on non-code artifacts (requirements, design, and documentation). I did not resolve or review any code-related issues. 
-  
-  - **Conflicts:** No major merge conflicts occurred
-
-- **Additional information:**  
-  - Had a medical report and couldn’t attend class on the first lab day but provided feedback later (Suzan hoca was informed).  
 
 ### Selman Akman
 
@@ -189,16 +161,6 @@ above.
     - I prepared the wiki page template for our [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025). I based it on the guidelines, updated the headings, added the design diagram links, and created the 'Individual Contributions' structure. [issue #244](https://github.com/bounswe/bounswe2025group3/issues/244) [issue #186](https://github.com/bounswe/bounswe2025group3/issues/186) 
 
 ---
-
-### Mehmet Emin Atak
-- **Responsibilities:** Updating requirements, documenting customer meeting/demo scenarios, developing backend part of the application.
-- **Main contributions:** Updated the requirements, prepared some pages on the Wiki, fixed authentication and goal progress in the web-app, wrote the Events page frontend, prepared the Terms & Conditions contract and implemented it. 
-- **Code-related significant issues:** [#222](https://github.com/bounswe/bounswe2025group3/issues/222), [#195](https://github.com/bounswe/bounswe2025group3/issues/195), [#193](https://github.com/bounswe/bounswe2025group3/issues/193)
-- **Non-code-related significant issues:** [#244](https://github.com/bounswe/bounswe2025group3/issues/244), [#201](https://github.com/bounswe/bounswe2025group3/issues/201), [#191](https://github.com/bounswe/bounswe2025group3/issues/191), [#172](https://github.com/bounswe/bounswe2025group3/issues/172),[#171](https://github.com/bounswe/bounswe2025group3/issues/171), [#170](https://github.com/bounswe/bounswe2025group3/issues/170)
-- **Pull requests that you have created, merged, and reviewed:** Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#226](https://github.com/bounswe/bounswe2025group3/pull/226), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220). Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229), [#224](https://github.com/bounswe/bounswe2025group3/pull/224), [#218](https://github.com/bounswe/bounswe2025group3/pull/218), [#199](https://github.com/bounswe/bounswe2025group3/pull/199)
-
----
-
 ### Barathan Aslan
 
 - **Responsibilities:** Contributing to requirements analysis and documentation based on W3C standards evaluation, developing the mobile application features, coordinating with frontend and backend teams to ensure consistent implementation across platforms.
@@ -215,4 +177,43 @@ above.
 - **Pull requests that you have created, merged, and reviewed:** 
     - Created [#231](https://github.com/bounswe/bounswe2025group3/pull/231) for the Challenges screen implementation, which was reviewed and approved by Ahmet.
 
+---
+### Mehmet Emin Atak
+- **Responsibilities:** Updating requirements, documenting customer meeting/demo scenarios, developing backend part of the application.
+- **Main contributions:** Updated the requirements, prepared some pages on the Wiki, fixed authentication and goal progress in the web-app, wrote the Events page frontend, prepared the Terms & Conditions contract and implemented it. 
+- **Code-related significant issues:** [#222](https://github.com/bounswe/bounswe2025group3/issues/222), [#195](https://github.com/bounswe/bounswe2025group3/issues/195), [#193](https://github.com/bounswe/bounswe2025group3/issues/193)
+- **Non-code-related significant issues:** [#244](https://github.com/bounswe/bounswe2025group3/issues/244), [#201](https://github.com/bounswe/bounswe2025group3/issues/201), [#191](https://github.com/bounswe/bounswe2025group3/issues/191), [#172](https://github.com/bounswe/bounswe2025group3/issues/172),[#171](https://github.com/bounswe/bounswe2025group3/issues/171), [#170](https://github.com/bounswe/bounswe2025group3/issues/170)
+- **Pull requests that you have created, merged, and reviewed:** Created [#234](https://github.com/bounswe/bounswe2025group3/pull/234), [#226](https://github.com/bounswe/bounswe2025group3/pull/226), [#223](https://github.com/bounswe/bounswe2025group3/pull/223), [#220](https://github.com/bounswe/bounswe2025group3/pull/220). Reviewed [#229](https://github.com/bounswe/bounswe2025group3/pull/229), [#224](https://github.com/bounswe/bounswe2025group3/pull/224), [#218](https://github.com/bounswe/bounswe2025group3/pull/218), [#199](https://github.com/bounswe/bounswe2025group3/pull/199)
+
+---
+
+
+### Nilsu Tüysüz
+
+- **Responsibilities:**  
+  Acted as the communicator for the group, responsible for organizing and leading the client meeting. Used WhatsApp for coordination and ongoing communication among team members. Reviewed and revised requirements and sub-requirements; participated in group discussions about **W3C standards**, **inclusivity**, and **project enhancements**. Also reviewed the **status of deployed features** and the **features to be showcased in the demo**.
+
+- **Main contributions:**  
+  Revised all previous documents and requirements/ made the necessary changes and assigned tasks, focusing on inclusivity features such as **larger text (punto)**, **color-blind friendly options**, and **gender spectrum choices**. Contributed to defining requirements for **reporting harmful behavior** and **moderation roles** (moderator and admin). Participated in roadmap and elicitation discussions and helped structure the **demo scenarios**, assign **speakers**, and plan the overall **demo flow**.
+
+- **Code-related significant issues:**  
+     - no code related significant issues.
+ 
+- **Non-code-related significant issues:** 
+ Completed and closed the following issues:  
+  - [#180](https://github.com/bounswe/bounswe2025group3/issues/180)  , [#182](https://github.com/bounswe/bounswe2025group3/issues/182) , [#245](https://github.com/bounswe/bounswe2025group3/issues/245),  [#246](https://github.com/bounswe/bounswe2025group3/issues/246)
+ 
+  Revised/co-created or closed the following documentation-related issues:  
+  - [#160](https://github.com/bounswe/bounswe2025group3/issues/160) ,  [#164](https://github.com/bounswe/bounswe2025group3/issues/164) ,  [#167](https://github.com/bounswe/bounswe2025group3/issues/167) ,  [#174](https://github.com/bounswe/bounswe2025group3/issues/174) ,  [#175](https://github.com/bounswe/bounswe2025group3/issues/175)  ,  [#177](https://github.com/bounswe2025group3/issues/177) ,  [#180](https://github.com/bounswe/bounswe2025group3/issues/180) , [#184](https://github.com/bounswe/bounswe2025group3/issues/184)
+ 
+
+  Engaged in inclusivity-related revisions — accessibility adjustments (color contrast, font size, gender options, age-related restrictions) — and requirement updates for moderation and admin features. Helped align requirements with ethical and user safety considerations.
+
+- **Pull requests created, merged, and reviewed:**
+  - My work for this milestone was focused on non-code artifacts (requirements, design, and documentation). I did not resolve or review any code-related issues. 
+  
+  - **Conflicts:** No major merge conflicts occurred
+
+- **Additional information:**  
+  - Had a medical report and couldn’t attend class on the first lab day but provided feedback later (Suzan hoca was informed).  
 ---
