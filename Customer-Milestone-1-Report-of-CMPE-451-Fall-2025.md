@@ -76,7 +76,7 @@ Looking ahead, the main impact on our project plan is a shift toward integration
 
 ---
 
-### [Selman Akman]
+### Selman Akman
 
 - **Responsibilities:** My responsibilities for this milestone were mostly about project documentation, requirements engineering, checking accessibility standards, and managing the design artifacts. This meant I had to maintain the project wiki, join in all parts of the requirements process (revision, analysis, finalization), and also create and manage all the issues for updating the UML diagrams (use case diagram, class diagram, all sequence diagrams) so they match the final requirements.
 
