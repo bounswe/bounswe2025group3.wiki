@@ -256,3 +256,7 @@ above.
   - Actively participated in both **documentation** and **frontend implementation** phases of the milestone.  
   - Ensured that updates were consistent with **W3C accessibility standards** and the project’s inclusivity goals.  
   - Contributed to both **technical design (use case & sequence diagrams)** and **practical implementation (UI and data integration)**.  
+
+
+
+
