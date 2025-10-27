@@ -1,0 +1,3 @@
+- Presented the web scenario at Milestone 1 Presentations, with Mehmet Emin.
+- Contributed to the Milestone 1 Report.
+- Tested and created some of the mock up data for the web scenario.
