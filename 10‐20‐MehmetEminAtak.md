@@ -1,3 +1,5 @@
 - Presented the first scenario of our demo session on Tuesday, with Berke. 
-- Created an issue for filling the missing parts of milestone 1 report. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/244)
-- Wrote the first and second part of our milestone report. Also added my individual contributions. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+- Merged the pull request [#242](https://github.com/bounswe/bounswe2025group3/pull/242).
+- Created data on our live application for demo purposes. 
+- Created an issue for filling the missing parts of milestone 1 report. See the [related issue](https://github.com/bounswe/bounswe2025group3/issues/244).
+- Wrote the first and second part of our milestone report. Also added my individual contributions. See the [related page](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
