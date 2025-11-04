@@ -35,11 +35,12 @@ Community-Centered Development: We now gather and prioritize user and community 
 
 Motivation-Driven Design: Every feature is evaluated for its potential to engage and motivate users, leading us to incorporate gamified elements and meaningful environmental metrics.
 
-Prototyping for Validation: We now build early prototypes (e.g., Events, Challenges, Notifications) with synthetic or mock data to collect stakeholder and user impressions before full implementation.
+Prototyping for Validation: Early prototypes of key features such as Events, Challenges, and Notifications have been completed and validated through stakeholder and user feedback. Full implementation is now in progress.
 
-Integration of Location Services: Geolocation functionality has been added to our technical roadmap, with corresponding backend and privacy adjustments.
+Integration of Location Services: Geolocation capabilities are part of our upcoming development plan, with backend integration scheduled for future implementation by the technical teams.
 
-Continuous Client Collaboration: Regular feedback sessions ensure that new designs align with the client’s emphasis on sustainability education, community participation, and user empowerment.
+Evolving Focus: Moving forward, our approach will increasingly emphasize user experience and engagement, complementing the strong technical foundation already established.
+
 
 ## 4. Testing Strategy
 
