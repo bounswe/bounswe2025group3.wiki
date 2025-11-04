@@ -164,8 +164,33 @@ We were unable to complete a successful unit test run for the frontend. Although
 
 # 5. Acceptance Test Plan
 
-Provide a sketch/outline of your acceptance test plan. This should focus on business/user acceptance criteria - validating that you are building "the right thing". What criteria will you use to determine if your MVP is acceptable from a stakeholder/user perspective? 
+#### **Discussion**
+- **Business/User Acceptance Criteria**:
+  - **Community Engagement**: Platform successfully fosters an "eco-community" where users feel connected and motivated to participate in sustainability activities
+  - **Real-World Impact Visualization**: Users can see direct environmental impact of their activities (e.g., "You saved 3 turtles today!" based on plastic logged) through personal statistics page
+  - **Event-Driven Participation**: Location-based notifications successfully bring users together for real-world events, expanding the community beyond digital interaction
+  - **Core Functionality**: Account management, waste logging, and goal setting work seamlessly as the foundation
+  - **Interactivity Features**: Events, Leaderboards, and Challenges drive user engagement and recurring participation
+  - **Accessibility Standards**: W3C compliance, language support (Turkish/English), and color options ensure inclusivity
+  - **Motivation System**: Stats page and notifications provide positive reinforcement (e.g., "You saved 3 turtles today!") that encourages continued use
 
-How will you validate that the MVP meets the intended business goals and user needs? 
+- **Test Scenarios**:
+  - **New User Journey**: Registration → first waste log with geolocation → view personal stats → see environmental impact (turtles/trees saved) → receive motivational notification
+  - **Event Participation**: User receives location-based event notification → joins event → logs waste during event → sees community leaderboard → shares experience
+  - **Community Interaction**: User reports recycling challenge → community discusses solutions → user implements feedback → logs improved results → receives achievement
+  - **Accessibility Testing**: User switches language (Turkish/English) → changes color mode → verifies W3C compliance → completes core tasks with accessibility features enabled
+  - **Geolocation Features**: App detects user location automatically → suggests nearby events → filters local leaderboard → shows city-specific challenges
+  - **Cross-Platform Sync**: User logs waste on mobile with geolocation → views stats on web → participates in challenge on mobile → sees updated leaderboard on both platforms
 
-What scenarios or use cases must the MVP successfully handle to be considered acceptable?
+- **Validation Methods**:
+  - **Manual Testing**: QA team and beta users (N≥20) execute critical user journeys in staging environment, focusing on community engagement and motivation features
+  - **User Feedback Sessions**: One-on-one interviews with beta users to validate that stats visualization and notifications provide meaningful motivation
+  - **Accessibility Audit**: W3C compliance verification using automated tools (WAVE, axe) and manual testing with screen readers
+  - **Geolocation Testing**: Test location-based notifications and event discovery in multiple geographic locations
+  - **Community Validation**: Beta users share recycling problems/suggestions through community features, validate usefulness of feedback integration
+  - **Performance Monitoring**: Track response times for stats calculation, notification delivery, and geolocation services
+  - **Stakeholder Review**: Product owner and client validate that features align with vision of fostering meaningful community engagement and environmental impact
+
+
+
+
