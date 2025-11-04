@@ -9,6 +9,9 @@
 - [Lab 3 Meeting Notes](Lab-3-Meeting-Notes)
 - [Lab4](Lab4)
 - [Lab4 Meeting Notes](Lab-4-Meeting-Notes)
+- [Lab5](Lab5)
+- [Lab5 Meeting Notes](Lab-5-Meeting-Notes)
+- [Lab5 MVP](Lab-5-MVP)
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
