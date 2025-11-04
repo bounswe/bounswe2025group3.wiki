@@ -11,7 +11,7 @@
 - [Lab4 Meeting Notes](Lab-4-Meeting-Notes)
 - [Lab5](Lab5)
 - [Lab5 Meeting Notes](Lab-5-Meeting-Notes)
-- [Lab5 MVP](Lab-5-MVP)
+- [Lab5 MVP](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
