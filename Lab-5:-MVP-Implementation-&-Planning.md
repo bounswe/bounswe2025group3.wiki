@@ -5,14 +5,62 @@ Our primary aim considering the MVP is to encourage people to participate all ki
 Taking into account the feedbacks from our clients during the last demo session and our initial desire to increase engagement in the platform, we have been looking for solutions. We believe that displaying the effects of the activities to the users directly and visually is going to play a key role in incentivise people use this application. Moreover, we think that designing location-based alerts to bring people together in real life through events would be a significant step toward expanding this community.
 
 # 2. Implementation Plan
-Describe your plan for implementing critical functionality:
+## 1. Goals/Objectives for MVP
 
-Critical Points: Identify the most critical aspects of your MVP and explain how you identified them
-Issue Tracking: Show your well-defined, assigned issues. How are you tracking them? What tools/practices are you using?
+Our primary aim considering the MVP is to encourage people to participate all kinds of sustainability activities and gather them in this “eco-community” in a more interactive manner. In order to achieve these goals, we are planning to create a personal statistics page showing individual contribution to nature based on the logs, in addition to implementing Events with location-based notifications. 
 
-Execution Practice: How are you executing your plan? Describe your workflow, development practices, and how team members are coordinating.
+Taking into account the feedbacks from our clients during the last demo session and our initial desire to increase engagement in the platform, we have been looking for solutions. We believe that displaying the effects of the activities to the users directly and visually is going to play a key role in incentivise people use this application. Moreover, we think that designing location-based alerts to bring people together in real life through events would be a significant step toward expanding this community.
 
-Progress Tracking: What mechanisms do you have in place to track progress? How do you ensure you're meeting milestones?
+## 2. Implementation Plan
+
+#### Critical Points
+The core of our MVP comes from the initial project: account management, waste logging and goal setting. In addition to this basis, we also believe these points below are crucial for our MVP: 
+- Interactivity: Events, Leaderboards and Challenges
+- Accessibility & Inclusivity: W3C Standards, Language Support and Colour Options
+- Engagement: Stats & Notifications
+
+If we successfully implement these functionalities at a certain level, it means we are on the right track to complete the project.
+
+#### Issue Tracking
+
+<img width="949" height="608" alt="Screenshot 2025-11-04 at 16 00 27" src="https://github.com/user-attachments/assets/00cf9a0e-3962-43cc-a940-8a6ddd13d1da" />
+
+An ongoing issue about a documentation.
+
+
+<img width="949" height="703" alt="Screenshot 2025-11-04 at 16 01 23" src="https://github.com/user-attachments/assets/cd1f93b3-ed10-4948-b306-82f232fedb57" />
+
+A closed issue on a new feature. 
+
+
+Above are two well-defined issues, following the templates we created before. As one can see, each issue includes a reviewer responsible for analyzing and commenting before closing the issue, which enhances the accuracy of the tasks. Acceptance criteria indicate the bullet points that need to be checked, while the description explains the basis of the issue. Also note that there might be some strict deadlines on some issues. 
+In addition to reviewers who keep track of the issues they were assigned as reviewer, we also use project plan to see deadlines. In order to that, we use GitHub and its Project attributes. 
+
+#### Execution Practice
+
+You may see our routine workflow below: 
+
+1. Design: We use Figma to create UI designs, define color codes, and establish the structure of pages.
+2. Development: Work is divided among web, mobile, and backend teams. Our tech stack consists of React for the frontend and Django for the backend.
+3. Version Control: We use Git for version control.
+4. Deployment: We use Render to deploy your application, which provides free tiers for both frontend and backend.
+
+Our coordination plan is shown below:
+
+Main Communication: WhatsApp is our main source of communication. 
+Formal Meetings: Google Meet is used for client meetings and other sessions.
+Policies: We have established a "Communication Plan" and "Git Policies" to govern team coordination.
+
+#### Progress Tracking
+
+Here are the things we do to track our progress:
+
+
+- Planning Artifacts: We use a "Greener App Project Plan".
+- Regular Reporting: We maintain "Weekly reports" and "additional meeting notes" on our project Wiki to document progress and decisions.
+- Formal Documentation: We track progress against our "Revised Software Requirements Specification (SRS)" and "Revised software design (UML diagrams)" to ensure our implementation matches your design.
+- Milestone-Based Releases: We create a "Pre-release version of the software" to demonstrate and complete the deliverables for a given milestone.
+- Adaptive Planning: We actively re-prioritize tasks in your project plan based on customer feedback (e.g., adding personal stats and notifications).
 
 # 3. Lessons Learned & Mitigation
 
