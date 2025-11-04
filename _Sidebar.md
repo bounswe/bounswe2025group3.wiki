@@ -121,6 +121,8 @@
 <summary>Ömer Faruk Bayram</summary>
 
   - [09-22-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90%C3%96merFarukBayram)
+  - [09-29-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90%C3%96merFarukBayram)
+
 </details>
 
 ## Meetings 
