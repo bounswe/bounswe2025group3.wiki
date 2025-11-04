@@ -15,13 +15,31 @@ Progress Tracking: What mechanisms do you have in place to track progress? How d
 
 ## 3. Lessons Learned & Mitigation
 
-Reflect on your previous milestone:
+### Most Important Lesson Learned from Previous Milestone
+The most important lesson we learned from our previous milestone was the significance of community engagement and user motivation. Our client emphasized that the application should not only track waste activities but also foster a sense of shared purpose among users. The client highlighted the need to make recycling feel more meaningful and interactive by showing real-world impact (for example, how many turtles or trees a user helps protect after logging recycled plastic bottles). Additionally, the client advised integrating community-driven features that allow users to share their recycling experiences, report challenges, and contribute feedback on common issues related to waste management. We also learned the importance of replacing manual location input with geolocation to make the experience more seamless and accurate.
+### How We Are Addressing or Mitigating Issues from Previous Work
+To address these lessons, we have begun developing features that strengthen both engagement and usability:
 
-What was the most important lesson learned from your previous milestone?
+Motivational Notifications: We are designing a notification system that provides positive reinforcement and contextual achievements (e.g., “You saved 3 turtles today!”). This approach encourages continued participation and creates a more rewarding user experience.
 
-How are you addressing or mitigating issues from previous work?
+Community Feedback Integration: We are planning to implement a section where users can share recycling-related problems and suggestions, helping us adapt the app to real-world needs.
 
-What changes have you made to your process based on these lessons?
+Geo-Location Feature: We are transitioning from manual location input to automatic geo-location detection, ensuring convenience and improving accuracy in tracking users’ waste activities.
+
+Ongoing Accessibility Enhancements: We continue to refine the color mode, language support, and consent features introduced previously, maintaining inclusivity and trust.
+
+### Changes Made to the Process Based on These Lessons
+Based on these insights, we have made several strategic process changes:
+
+Community-Centered Development: We now gather and prioritize user and community feedback as a key input to our feature roadmap.
+
+Motivation-Driven Design: Every feature is evaluated for its potential to engage and motivate users, leading us to incorporate gamified elements and meaningful environmental metrics.
+
+Prototyping for Validation: We now build early prototypes (e.g., Events, Challenges, Notifications) with synthetic or mock data to collect stakeholder and user impressions before full implementation.
+
+Integration of Location Services: Geolocation functionality has been added to our technical roadmap, with corresponding backend and privacy adjustments.
+
+Continuous Client Collaboration: Regular feedback sessions ensure that new designs align with the client’s emphasis on sustainability education, community participation, and user empowerment.
 
 ## 4. Testing Strategy
 
