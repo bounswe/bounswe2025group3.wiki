@@ -13,6 +13,10 @@
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
+- Created issue [#248](https://github.com/bounswe/bounswe2025group3/issues/248)
+- Assigned to Part 1&2 of MVP report, actively participated to discussion on these topics.
+- Documented the Goals & Objectives part for the MVP report. [Related link](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
+- Documented the Implementation Plan part for the MVP report. [Related link](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
 
 ### Mustafa Taha Söylemez
 
