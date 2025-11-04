@@ -6,6 +6,10 @@
 
 ### Berke Kartal
 
+- Contributed to the discussions.
+- Worked on the Testing Strategy Documentation with Selman.
+- Reviewed and closed relevant issue [#251](https://github.com/bounswe/bounswe2025group3/issues/251)
+
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
