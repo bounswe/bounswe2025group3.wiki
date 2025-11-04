@@ -5,13 +5,6 @@ Our primary aim considering the MVP is to encourage people to participate all ki
 Taking into account the feedbacks from our clients during the last demo session and our initial desire to increase engagement in the platform, we have been looking for solutions. We believe that displaying the effects of the activities to the users directly and visually is going to play a key role in incentivise people use this application. Moreover, we think that designing location-based alerts to bring people together in real life through events would be a significant step toward expanding this community.
 
 # 2. Implementation Plan
-## 1. Goals/Objectives for MVP
-
-Our primary aim considering the MVP is to encourage people to participate all kinds of sustainability activities and gather them in this “eco-community” in a more interactive manner. In order to achieve these goals, we are planning to create a personal statistics page showing individual contribution to nature based on the logs, in addition to implementing Events with location-based notifications. 
-
-Taking into account the feedbacks from our clients during the last demo session and our initial desire to increase engagement in the platform, we have been looking for solutions. We believe that displaying the effects of the activities to the users directly and visually is going to play a key role in incentivise people use this application. Moreover, we think that designing location-based alerts to bring people together in real life through events would be a significant step toward expanding this community.
-
-## 2. Implementation Plan
 
 #### Critical Points
 The core of our MVP comes from the initial project: account management, waste logging and goal setting. In addition to this basis, we also believe these points below are crucial for our MVP: 
