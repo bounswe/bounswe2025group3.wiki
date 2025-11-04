@@ -41,7 +41,9 @@ You may see our routine workflow below:
 Our coordination plan is shown below:
 
 Main Communication: WhatsApp is our main source of communication. 
+
 Formal Meetings: Google Meet is used for client meetings and other sessions.
+
 Policies: We have established a "Communication Plan" and "Git Policies" to govern team coordination.
 
 #### Progress Tracking
