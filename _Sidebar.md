@@ -104,6 +104,7 @@
   - [09-29-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90NilsuTüysüz)
   - [10-06-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90NilsuTüysüz)
   - [10-13-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90NilsuTüysüz)
+  - [11-03-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90NilsuTüysüz)
 
 </details>
 
