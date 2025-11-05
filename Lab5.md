@@ -1,6 +1,7 @@
 # Lab 5 Report:
 
 ### Ahmet Okta
+- Minimal contribution
 
 ### Barathan Aslan
 
