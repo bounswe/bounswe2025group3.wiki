@@ -1,0 +1,4 @@
+- Created issue [#253](https://github.com/bounswe/bounswe2025group3/issues/253) for backend task of Events page.
+- Wrote the backend code for Events page, which handles creation, deletion, like and participate features of events. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/252)
+- Created issue [#248](https://github.com/bounswe/bounswe2025group3/issues/248) in the lab, for MVP documenting.
+- Documented the Goals & Objectives and Implementation parts for the MVP report. [Related link](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
