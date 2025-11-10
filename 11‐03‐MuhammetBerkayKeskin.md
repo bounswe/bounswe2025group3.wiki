@@ -1,0 +1,2 @@
+- Contributed to the MVP documenting's 2 problems. [#248](https://github.com/bounswe/bounswe2025group3/issues/248)
+- Participated in the process of creating [Goals/Objectives for MVP and Implementation Plan](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
