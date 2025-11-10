@@ -1,0 +1,3 @@
+- Actively contributed to discussions on MVP Implementation & Planning issues on lab.
+- The group was divided into 5 teams for the creation of the Lab 5: MVP Implementation & Planning report. Each team took on one section title. The Testing Strategy section was assigned to Berke and me together. The current status of our project was analyzed, the state of the tests was evaluated, data on the condition of the tests was extracted, and the report was prepared accordingly.[See here](https://github.com/bounswe/bounswe2025group3/wiki/Lab-5%3A-MVP-Implementation-%26-Planning)
+- Regarding the topic, the following issue was created: [Issue #251](https://github.com/bounswe/bounswe2025group3/issues/251)
