@@ -67,6 +67,7 @@
   - [09-30-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9030%E2%80%90CaglarKurt)
   - [10-06-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90CaglarKurt)
   - [10-13-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90CaglarKurt)
+  - [11-03-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90CaglarKurt)
 
 </details>
 
