@@ -1,0 +1,4 @@
+- Created [#254](https://github.com/bounswe/bounswe2025group3/issues/254) and started working on it.
+- Reviewed [PR #252](https://github.com/bounswe/bounswe2025group3/pull/252) about events API in backend.
+- Worked on the Testing Strategy Documentation with Selman.
+- Reviewed and closed relevant issue [#251](https://github.com/bounswe/bounswe2025group3/issues/251)
