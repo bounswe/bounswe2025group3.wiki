@@ -1,0 +1,2 @@
+- Waste API tests failed due to missing URL namespace prefix in reverse() calls (NoReverseMatch errors), fixed here at [pr#263](https://github.com/bounswe/bounswe2025group3/pull/263)
+- Discussed the required tests to cover our backend correctly.
