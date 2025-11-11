@@ -6,5 +6,5 @@
 
   - [1a1b246](https://github.com/bounswe/bounswe2025group3/commit/1a1b246) – Main fix commit for broken authentication tests.
   - Additional commit for coverage improvements and cleanup.
-  - [..](https://github.com/bounswe/bounswe2025group3/commit/e554e42645912fd18a1bfa4be3560ebf6b0b92a3) - OAuth-related tests
+  - [e554e42](https://github.com/bounswe/bounswe2025group3/commit/e554e42645912fd18a1bfa4be3560ebf6b0b92a3) - OAuth-related tests
 
