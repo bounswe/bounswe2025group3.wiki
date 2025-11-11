@@ -1,4 +1,4 @@
-# **Lab 5: MVP Implementation & Planning**
+# **Lab 6: Testing**
 
 **Date:** November 11, 2025
 
@@ -31,3 +31,7 @@
 ---
 
 #### **Action Items**
+
+- New unit tests for leaderboard backend will be added.
+- New frontend tests will be added.
+- Existing unit tests that are failing will be resolved. 
