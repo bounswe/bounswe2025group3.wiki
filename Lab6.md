@@ -12,6 +12,8 @@
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
+- Fixed some unit tests in waste app. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/264)
+- Resolved the conflicts with Berkay.
 
 ### Mustafa Taha Söylemez
 
