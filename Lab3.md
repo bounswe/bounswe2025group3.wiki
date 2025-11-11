@@ -45,6 +45,11 @@
 
 
 ### Ömer Faruk Bayram
+- I contributed to the MVP planning, documentation, and implementation strategy for the project.
+- Authored the Lab 5 Meeting Notes and structured the MVP Implementation Plan.
+- Organized and refined GitHub issues, ensuring clear acceptance criteria and reviewer assignments.
+- Improved the testing documentation, summarizing backend and frontend test coverage.
+- Helped shape acceptance test scenarios and business validation criteria for the MVP.
 
 ### Selman Akman
 - Actively contributed to discussions on requirements finalization.
