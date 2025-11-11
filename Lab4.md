@@ -6,6 +6,10 @@
 
 ### Barathan Aslan
 
+- Took part in discussions in between different software teams within our group, mainly on the coordination, and the plan for the upcoming Milestone.
+- Got in sync with frontend team to have harmony between mobile app and frontend webpage.
+- Discussed our tasks with Ahmet on mobile part. [See My Task](https://github.com/bounswe/bounswe2025group3/issues/192)
+
 ### Berke Kartal
 
 - Participated to the discussion about user scenarios and UX design choices.
