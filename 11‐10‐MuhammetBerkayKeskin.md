@@ -1,0 +1,2 @@
+- Wrote the unit tests for [leaderboard](https://github.com/bounswe/bounswe2025group3/commit/6df8f1ecc18dc38d08d8f8e4f3167f8d8c4e7f0e)
+- Created the [issue](https://github.com/bounswe/bounswe2025group3/issues/257#issue-3612186875)
