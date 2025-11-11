@@ -109,8 +109,6 @@
   - [10-13-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90MustafaTahaS%C3%B6ylemez)
   - [11-10-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MustafaTahaS%C3%B6ylemez)
 
-https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MustafaTahaS%C3%B6ylemez
-
 </details>
 
 <details>
