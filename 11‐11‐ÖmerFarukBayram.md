@@ -8,3 +8,4 @@
   - Additional commit for coverage improvements and cleanup.
   - [e554e42](https://github.com/bounswe/bounswe2025group3/commit/e554e42645912fd18a1bfa4be3560ebf6b0b92a3) - OAuth-related tests
 
+- Reviewed and accepted waste tests [pull request](https://github.com/bounswe/bounswe2025group3/pull/263)
