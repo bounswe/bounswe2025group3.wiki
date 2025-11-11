@@ -1,0 +1,2 @@
+- Helped Ahmet present the Mobile App for the Milestone 1.
+- Made contributions to the Milestone 1 Report. [see relevant issue](https://github.com/bounswe/bounswe2025group3/issues/244)
