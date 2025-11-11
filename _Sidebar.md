@@ -43,6 +43,7 @@
  - [09-29-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90BarathanAslan)
  - [10-06-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90BarathanAslan)
  - [10-13-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90BarathanAslan)
+ - [10-20-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90BarathanAslan)
  - [11-03-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90BarathanAslan)
  - [11-10-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90BarathanAslan)
 
