@@ -26,6 +26,7 @@
 
 #### **Discussion**
 
+We have already a high unit test coverage for backend part. We needed to fix some failed ones. We also needed to add frontend tests.
 
 
 ---
