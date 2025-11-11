@@ -1,0 +1,10 @@
+- Reviewed the existing authentication test suite and identified broken or incomplete tests.
+- Fixed multiple test cases that were failing due to outdated API responses and mock data inconsistencies.
+- Improved test isolation by restructuring setup and teardown functions to ensure cleaner test runs.
+- Added missing assertions for edge cases such as invalid credentials, token expiration, and unauthorized access.
+- Committed the finalized fixes in two verified commits:
+
+  - [1a1b246](https://github.com/bounswe/bounswe2025group3/commit/1a1b246) – Main fix commit for broken authentication tests.
+  - Additional commit for coverage improvements and cleanup.
+  - [..](https://github.com/bounswe/bounswe2025group3/commit/e554e42645912fd18a1bfa4be3560ebf6b0b92a3) - OAuth-related tests
+
