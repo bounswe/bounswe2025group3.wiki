@@ -4,7 +4,5 @@ Pushed the test code under tests folder.
 PR:
 [pr](https://github.com/bounswe/bounswe2025group3/pull/268)
 
-
 Created issues:
-[text](url)
-[text](url)
+[#265](https://github.com/bounswe/bounswe2025group3/issues/265)
