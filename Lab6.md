@@ -1,6 +1,7 @@
 # Lab 6 Report:
 
 ### Ahmet Okta
+Discussed how to do mobile unit testing with Barathan, and helped him documenting.
 
 ### Barathan Aslan
 
