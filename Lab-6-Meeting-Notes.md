@@ -35,3 +35,4 @@
 - New unit tests for leaderboard backend will be added.
 - New frontend tests will be added.
 - Existing unit tests that are failing will be resolved. 
+- PRs #263 and #264
