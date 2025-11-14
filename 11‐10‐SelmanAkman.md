@@ -1,3 +1,4 @@
 - Made search to fix the react-dom dependency error on test packages. Helped Berke to fix the issue.
 - Created unit test for Home Page for frontend. [Pull Request](https://github.com/bounswe/bounswe2025group3/pull/269)
 - Created unit test for AboutUs Page for frontend. [Pull Request](https://github.com/bounswe/bounswe2025group3/pull/269)
+- Updated Team members part of AboutUs Page. [Issue #270](https://github.com/bounswe/bounswe2025group3/issues/270)
