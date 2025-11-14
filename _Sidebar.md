@@ -131,6 +131,7 @@
   - [10-13-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90SelmanAkman)
   - [10-20-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90SelmanAkman)
   - [11-03-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90SelmanAkman)
+  - [11-10-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90SelmanAkman)
 </details>
 
 <details>
