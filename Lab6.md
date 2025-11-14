@@ -5,6 +5,11 @@ Discussed how to do mobile unit testing with Barathan, and helped him documentin
 
 ### Barathan Aslan
 
+[Reviewed unit test coverage](https://github.com/bounswe/bounswe2025group3/issues/255) for mobile app with Ahmet. Created the [unit test coverage document](https://github.com/bounswe/bounswe2025group3/wiki/Mobile-Unit-Tests-Coverage) which also has the roadmap to for us to complete the necessary unit tests.
+Created these issues [issue#1](https://github.com/bounswe/bounswe2025group3/issues/259) [issue#2](https://github.com/bounswe/bounswe2025group3/issues/258) to be completed in the upcoming week for the above focus.
+
+Discussed the docker build need for the Mobile APK. 
+
 ### Berke Kartal
 - Fixed dependency issues on test packages. [a43fec2](https://github.com/bounswe/bounswe2025group3/commit/a43fec263a5d81cb6f77bd8a0bf711ed9987a8da)
 - Created unit test for Login Page for frontend. [a43fec2](https://github.com/bounswe/bounswe2025group3/commit/a43fec263a5d81cb6f77bd8a0bf711ed9987a8da)
