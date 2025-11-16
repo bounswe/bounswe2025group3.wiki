@@ -1,0 +1,5 @@
+- Created the issue for writing backend code of personal stats. [Issue #272](https://github.com/bounswe/bounswe2025group3/issues/272)
+- Wrote the backend code of personal stats. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/271)
+- Prepared the meeting notes for Lab 6. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-6-Meeting-Notes)
+- Fixed some unit tests in waste app. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/264)
+- Resolved some conflicts with Berkay. Related PR's are: #262, #264 and #266. 
