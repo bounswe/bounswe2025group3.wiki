@@ -1,0 +1,4 @@
+- Reviewed and merged [PR #252](https://github.com/bounswe/bounswe2025group3/pull/252), [PR #271](https://github.com/bounswe/bounswe2025group3/pull/271)
+- Reviewed [PR #269](https://github.com/bounswe/bounswe2025group3/pull/269)
+- Created unit tests for frontend [a43fec2](https://github.com/bounswe/bounswe2025group3/commit/a43fec263a5d81cb6f77bd8a0bf711ed9987a8da), [e728318](https://github.com/bounswe/bounswe2025group3/commit/e728318f6d0879cb69b5ada0dc9fe10439298414)
+- Started to integrate new features to frontend.
