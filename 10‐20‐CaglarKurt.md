@@ -1,0 +1,4 @@
+-Participated to Milestone 1 Customer Presentation.
+- I updated our UX design for smart enviornments.
+- I openned the issue for implementing color constraints. [here](https://github.com/bounswe/bounswe2025group3/issues/225)
+- I also designed language toggle buttons.
