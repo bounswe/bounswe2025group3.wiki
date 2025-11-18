@@ -13,6 +13,9 @@
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
+- Created the [issue #280](https://github.com/bounswe/bounswe2025group3/issues/280)
+- Prepared the demo strategy. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- Contributed to demo planning and preparation.
 
 ### Mustafa Taha Söylemez
 
