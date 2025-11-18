@@ -6,6 +6,7 @@ We intend to show our new functionalities, which include Events & Personal Stats
 - User with past logs
 - User with no log
 
+Our scenarios should align with those features and user types listed above.
 
 ### Demo cases
 
