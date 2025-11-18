@@ -19,7 +19,25 @@
 ### Muhammet Berkay Keskin
 - I implemented [leaderboard feature](https://github.com/bounswe/bounswe2025group3/issues/228#issue-3529931362) on backend, helped to resolve the mismatch between backend and frontend leaderboard features.
 - Automated some of the features on our app like signing up and logging to test leaderboard.
+### Caglar Kurt
+- I revised the sequence diagrams for Milestone 1: [Issue 216](https://github.com/bounswe/bounswe2025group3/issues/216)
+, [Issue 212](https://github.com/bounswe/bounswe2025group3/issues/212)
+, [Issue 213](https://github.com/bounswe/bounswe2025group3/issues/213)
+, and [Issue 214](https://github.com/bounswe/bounswe2025group3/issues/214)
+.
 
+- I tested the frontend pull requests and merged the verified ones, such as [PR 226](https://github.com/bounswe/bounswe2025group3/pull/226)
+.
+
+- I created issues [#230](https://github.com/bounswe/bounswe2025group3/issues/230)
+ and [#225](https://github.com/bounswe/bounswe2025group3/issues/225)
+.
+
+- I designed the toggle buttons for theme and language selection: [PR 240](https://github.com/bounswe/bounswe2025group3/pull/240)
+.
+
+- I updated the frontend to properly fetch and display data coming from the leaderboard backend: [PR 243](https://github.com/bounswe/bounswe2025group3/pull/243)
+.
 ### Mehmet Emin Atak
 - Participated to the discussion on demo scenarios. 
 - Created the issue for Demo Structure Document. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/201)
