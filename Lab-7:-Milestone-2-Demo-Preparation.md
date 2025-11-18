@@ -101,8 +101,8 @@ The presentation is structured to sequentially showcase the three user types def
 
 Presentors List
 
-Team members: 
-Mustafa Taha Söylemez -Introduction
-Muhammet Berkay Keskin - Backend
-Mehmet Çağlar Kurt- Frontend
-Barathan Aslan - Mobil
+Team members: <br/>
+Mustafa Taha Söylemez - Introduction<br/>
+Muhammet Berkay Keskin - Backend<br/>
+Mehmet Çağlar Kurt - Frontend<br/>
+Barathan Aslan - Mobil<br/>
