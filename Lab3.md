@@ -18,6 +18,16 @@
 - Created issue [#186](https://github.com/bounswe/bounswe2025group3/issues/186) for milestone 1 report template.
 - Implemented the initial template of the milestone 1 report, [here](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
+### Caglar Kurt
+
+
+- I updated several parts of the requirements document: [link](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements).
+
+
+- I created the use case diagram for the updated version of our application: [new use case diagram](https://github.com/bounswe/bounswe2025group3/wiki/new_usecase).
+
+
+- I also attended the customer meeting, where we revised our frontend approach and introduced a new feature direction for the app.
 ### Muhammet Berkay Keskin
 - Updated some of requirements. [issue](https://github.com/bounswe/bounswe2025group3/issues/179#issue-3469272307)
 - Attended the customer meeting and brainstormed about the features of our app.
