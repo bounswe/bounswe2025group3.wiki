@@ -22,6 +22,10 @@
 ### Nilsu Tüysüz
 
 ### Ömer Faruk Bayram
-
+- Collaborated with mobile and frontend teams to finalize the API contract and specific requirements for image asset handling.
+- Evaluated cloud storage alternatives and selected Supabase based on its scalability and seamless database integration.
+- Implemented a Proof of Concept (PoC) for Supabase Storage to validate upload/download flows against the frontend requirements.
+- Wrote integration tests for the storage service, covering successful uploads and error handling for invalid file types.
+- But didn't test due to failure in Cloudflare services in global
 
 ### Selman Akman
