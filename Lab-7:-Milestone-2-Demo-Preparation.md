@@ -79,7 +79,13 @@ The presentation is structured to sequentially showcase the three user types def
         * Highlight the specific address: *Bebek Sahili, Cevdet Paşa Cd...*
         * Show the **Before/After comparison images**. Explain that these visuals motivate users to join.
         * Point out the logistics: *"Gloves, Trash Bags"* and *"18+"* restriction.
+Presentors List
 
+Team members: <br/>
+Mustafa Taha Söylemez - Introduction<br/>
+Muhammet Berkay Keskin - Backend<br/>
+Mehmet Çağlar Kurt - Frontend<br/>
+Barathan Aslan - Mobil<br/>
 
 ### Status of software requirements compliance
 
@@ -99,10 +105,4 @@ The presentation is structured to sequentially showcase the three user types def
 -Event API Integration: Integrate the frontend application with the new backend event APIs to send and receive event-related data and notifications.<br/>
 -Display Personal Statistics: Develop a component or section to showcase personal user statistics (e.g., event completion rate, earned badges, etc.).
 
-Presentors List
 
-Team members: <br/>
-Mustafa Taha Söylemez - Introduction<br/>
-Muhammet Berkay Keskin - Backend<br/>
-Mehmet Çağlar Kurt - Frontend<br/>
-Barathan Aslan - Mobil<br/>
