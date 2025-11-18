@@ -50,7 +50,13 @@ Our scenarios should align with those features and user types listed above.
 **Total Duration: 10-15 Minutes**
 The presentation is structured to sequentially showcase the three user types defined in the strategy.
 
-#### Part 1: The "Zero-to-One" Experience (New User)
+#### Part 1: Introduction
+- Briefly introduce the "Zero Waste" concept.
+- We will demonstrate three core pillars of our platform:  
+        1.  A **New User** (to show onboarding and first rewards).  
+        2.  An **Active User** (to show historical data and graphs).  
+        3.  A **Location-Specific User** (to show city-based event notifications).  
+#### Part 2: The "Zero-to-One" Experience (New User)
 * **Persona:** User with no log.
 * **Scenario:** First interaction and immediate gratification.
 * **Flow:**
@@ -59,7 +65,7 @@ The presentation is structured to sequentially showcase the three user types def
     3.  Select **"Plastic"**, enter quantity **"5"**, and submit.
     4.  **Key Moment:** Pause to show the **"Green Starter" Badge Modal**. Read the text: *"Great job! You've logged your first waste..."* to highlight the gamification aspect.
 
-#### Part 2: The Analytical View (User with Past Logs)
+#### Part 3: The Analytical View (User with Past Logs)
 * **Persona:** User with past logs (Active since Nov 22).
 * **Scenario:** Reviewing personal impact over the week.
 * **Flow:**
@@ -68,7 +74,7 @@ The presentation is structured to sequentially showcase the three user types def
     3.  **Key Moment:** Point to the **Histogram (Bar Chart)**.
     4.  *Narrative:* "Unlike the new user, this user sees a rich history. Here is the data from Nov 22 to Nov 25. Notice the spike on Nov 25 where they logged 8 items."
 
-#### Part 3: The Local Community Experience (User in a Certain City)
+#### Part 4: The Local Community Experience (User in a Certain City)
 * **Persona:** User located in Istanbul.
 * **Scenario:** Discovering and exploring local events.
 * **Flow:**
