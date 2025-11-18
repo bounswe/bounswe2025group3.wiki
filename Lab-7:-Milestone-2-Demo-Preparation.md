@@ -86,17 +86,17 @@ The presentation is structured to sequentially showcase the three user types def
 
 - Backend (4 Days)
 
--Implement event processing and notification mechanism: Develop the backend logic for handling event processing, including the successful completion of an event (e.g., "OK" status) and sending out corresponding notifications.
+-Implement event processing and notification mechanism: Develop the backend logic for handling event processing, including the successful completion of an event (e.g., "OK" status) and sending out corresponding notifications.<br/>
 -Introduce Badge System: Plan and implement the necessary services and API endpoints to support a new "badge" or "achievement" system, allowing users to earn badges upon specific event completion.
 
 - Mobile (5 Days)
 
--Image Upload Functionality: Implement the feature allowing users to upload photos/images within the mobile application.
+-Image Upload Functionality: Implement the feature allowing users to upload photos/images within the mobile application.<br/>
 -Docker File Creation: Create and configure a Docker file for containerizing the mobile application's build/testing environment.
 
 - Frontend (4 Days)
 
--Event API Integration: Integrate the frontend application with the new backend event APIs to send and receive event-related data and notifications.
+-Event API Integration: Integrate the frontend application with the new backend event APIs to send and receive event-related data and notifications.<br/>
 -Display Personal Statistics: Develop a component or section to showcase personal user statistics (e.g., event completion rate, earned badges, etc.).
 
 Presentors List
