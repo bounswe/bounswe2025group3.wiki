@@ -1,4 +1,4 @@
-# **Lab 6: Finalizing Milestone 2 Demo Plan**
+# **Lab 7: Finalizing Milestone 2 Demo Plan**
 
 **Date:** November 18, 2025
 
