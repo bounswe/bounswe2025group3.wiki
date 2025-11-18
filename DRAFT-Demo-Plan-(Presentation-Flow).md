@@ -5,7 +5,7 @@
 3. Logs waste and sees the total Eco-Score.  
 4. View and edit their profile.  
 
-**Scenairo 2: Full Interaction Scenario **  
+** Scenairo 2: Full Interaction Scenario **  
 1. User logs in.  
 2. Create a new event.  
 3. Event appears in the feed.  
@@ -17,3 +17,4 @@
 **Scenario 3: Cross-Platform View**  
 - Show same interactions on web and mobile.  
 - Show the inclusivity design choices,refinements that weren't shown in the first milestone.
+
