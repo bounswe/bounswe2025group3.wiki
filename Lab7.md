@@ -29,3 +29,7 @@
 - But didn't test due to failure in Cloudflare services in global
 
 ### Selman Akman
+
+- Prepared the 'Lab 7: Milestone 2 Demo Preparation' Report's demo plan part, defining user personas, functional walkthrough scenarios, and the detailed presentation flow.
+- Discussed the implementation plan for Frontend features, specifically focusing on Personal Stats display/filtering, Events Page creation, and Notification polling mechanisms.
+- Discussed and planned the generation of demo data for personal statistics.
