@@ -99,3 +99,10 @@ The presentation is structured to sequentially showcase the three user types def
 -Event API Integration: Integrate the frontend application with the new backend event APIs to send and receive event-related data and notifications.
 -Display Personal Statistics: Develop a component or section to showcase personal user statistics (e.g., event completion rate, earned badges, etc.).
 
+Presentors List
+
+Team members: 
+Mustafa Taha Söylemez -Introduction
+Muhammet Berkay Keskin - Backend
+Mehmet Çağlar Kurt- Frontend
+Barathan Aslan - Mobil
