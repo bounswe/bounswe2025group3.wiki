@@ -19,6 +19,8 @@
 - Implemented the initial template of the milestone 1 report, [here](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 ### Muhammet Berkay Keskin
+- Updated some of requirements. [issue](https://github.com/bounswe/bounswe2025group3/issues/179#issue-3469272307)
+- Attended the customer meeting and brainstormed about the features of our app.
 
 ### Mehmet Emin Atak
 - Contributed to the discussions.
