@@ -14,6 +14,17 @@ Discussed the docker build need for the Mobile APK.
 - Fixed dependency issues on test packages. [a43fec2](https://github.com/bounswe/bounswe2025group3/commit/a43fec263a5d81cb6f77bd8a0bf711ed9987a8da)
 - Created unit test for Login Page for frontend. [a43fec2](https://github.com/bounswe/bounswe2025group3/commit/a43fec263a5d81cb6f77bd8a0bf711ed9987a8da)
 - Created unit test for Profile Page for frontend. [e728318](https://github.com/bounswe/bounswe2025group3/commit/e728318f6d0879cb69b5ada0dc9fe10439298414)
+### Caglar Kurt
+I prepared the unit tests for the waste log, as shown [here](https://github.com/bounswe/bounswe2025group3/commit/9687bac0098b55657ccf04b83916bfed8125e6c6)
+.
+
+I also organized the branch dedicated to the testing work, available [here](https://github.com/bounswe/bounswe2025group3/tree/frontend-test)
+.
+
+Additionally, I created the issue for testing examples [here](https://github.com/bounswe/bounswe2025group3/issues/256)
+.
+
+
 
 ### Muhammet Berkay Keskin
 
