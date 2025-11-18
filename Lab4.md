@@ -17,6 +17,8 @@
 - Created issues [#200](https://github.com/bounswe/bounswe2025group3/issues/200), [#202](https://github.com/bounswe/bounswe2025group3/issues/202), [#203](https://github.com/bounswe/bounswe2025group3/issues/203) regarding the user scenarios
 
 ### Muhammet Berkay Keskin
+- I implemented [leaderboard feature](https://github.com/bounswe/bounswe2025group3/issues/228#issue-3529931362) on backend, helped to resolve the mismatch between backend and frontend leaderboard features.
+- Automated some of the features on our app like signing up and logging to test leaderboard.
 
 ### Mehmet Emin Atak
 - Participated to the discussion on demo scenarios. 
