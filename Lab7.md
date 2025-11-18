@@ -18,6 +18,9 @@
 - Prepared the issues for frontend milestone [here](https://github.com/bounswe/bounswe2025group3/issues/287).
 
 ### Muhammet Berkay Keskin
+- Contributed to the [issue](https://github.com/bounswe/bounswe2025group3/issues/289)
+- Opened [issue](https://github.com/bounswe/bounswe2025group3/issues/290)
+- Participated in the scenario creation process
 
 ### Mehmet Emin Atak
 - Created the [issue #280](https://github.com/bounswe/bounswe2025group3/issues/280)
