@@ -3,6 +3,9 @@
 ### Ahmet Okta
 
 ### Barathan Aslan
+- Merged the [pull request](https://github.com/bounswe/bounswe2025group3/pull/288)
+- Created [issue](https://github.com/bounswe/bounswe2025group3/issues/282) for cleanup
+- Created few issues for the upcoming Milestone on the remaining tasks for the mobile
 
 ### Berke Kartal
 - Prepared the demo cases section web demo part in the [Lab-7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation)
