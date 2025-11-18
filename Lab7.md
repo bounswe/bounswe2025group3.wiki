@@ -1,6 +1,9 @@
 # Lab 7 Report:
 
 ### Ahmet Okta
+- Reviewed and Merged [PR](https://github.com/bounswe/bounswe2025group3/pull/285)
+- Created [PR](https://github.com/bounswe/bounswe2025group3/pull/288)
+- Discussed about Milestone 2 demo, workloads etc.. with group.
 
 ### Barathan Aslan
 - Merged the [pull request](https://github.com/bounswe/bounswe2025group3/pull/288)
