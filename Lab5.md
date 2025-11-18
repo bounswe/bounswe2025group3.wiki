@@ -24,6 +24,10 @@ Worked together with the team and discussed the tasks we had for the lab, and th
 
 ### Mustafa Taha Söylemez
 
+### Caglar Kurt
+- Assigned to Part 1&2 of MVP report, and discuss it with members of this partition.
+- Actively participated brainstorimg with both Frontend and Backend team to discuss what should be next.
+
 ### Nilsu Tüysüz
 * Created and completed the issue [#247](https://github.com/bounswe/bounswe2025group3/issues/247) regarding the Lessons Learned and Mitigation part on MVP report, and created/assigned everyone the issue [#250](https://github.com/bounswe/bounswe2025group3/issues/250), assigned the 5 tasks to team members, contributed to the discussions about unit tests, milestone feedback and future improvements. Also updated the sidebar.
 
