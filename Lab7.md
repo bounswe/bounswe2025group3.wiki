@@ -12,6 +12,10 @@
 - Contributed to web demo/ test cases and discussions on planning and preparation.
 
 ### Caglar Kurt
+- Particioated discussions for presentations and decided to attend for one scenario.
+- Contributed to web demo/ test cases and discussions on planning and preparation.
+- Wrote the Status of software requirements compliance of [Lab-7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation) and the [issue](https://github.com/bounswe/bounswe2025group3/issues/283).
+- Prepared the issues for frontend milestone [here](https://github.com/bounswe/bounswe2025group3/issues/287).
 
 ### Muhammet Berkay Keskin
 
