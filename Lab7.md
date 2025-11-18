@@ -33,6 +33,6 @@
 
 ### Selman Akman
 
-- Prepared the 'Lab 7: Milestone 2 Demo Preparation' Report's demo plan part, defining user personas, functional walkthrough scenarios, and the detailed presentation flow.
+- Prepared the 'Lab 7: Milestone 2 Demo Preparation' Report's demo plan part, defining user personas, functional walkthrough scenarios, and the detailed presentation flow.[Lab-7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-plan-presentation-flow-key-scenarios)
 - Discussed the implementation plan for Frontend features, specifically focusing on Personal Stats display/filtering, Events Page creation, and Notification polling mechanisms.
 - Discussed and planned the generation of demo data for personal statistics.
