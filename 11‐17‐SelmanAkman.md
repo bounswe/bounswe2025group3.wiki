@@ -1,5 +1,6 @@
 - Added Personal Stats page and related components and updated relevant files for frontend. [Issue #287](https://github.com/bounswe/bounswe2025group3/issues/287) [Pull Request](https://github.com/bounswe/bounswe2025group3/pull/293)
 - Unit tests for InfoBox, BlogPage and TermsPage for frontend added. [Issue #295](https://github.com/bounswe/bounswe2025group3/issues/295) [Pull Request](https://github.com/bounswe/bounswe2025group3/pull/294)
+- Updated Personal Stats page and enhanced i18n language and theme support [Issue # 297](https://github.com/bounswe/bounswe2025group3/issues/297) [commit](https://github.com/bounswe/bounswe2025group3/pull/293/commits/33aaa218354ef76a341e7cbce5dbb6369abe59b0)
 - Prepared the 'Lab 7: Milestone 2 Demo Preparation' Report's demo plan part, defining user personas, functional walkthrough scenarios, and the detailed presentation flow.[Lab-7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-plan-presentation-flow-key-scenarios)
 - Discussed the implementation plan for Frontend features, specifically focusing on Personal Stats display/filtering, Events Page creation, and Notification polling mechanisms.
 - Discussed and planned the generation of demo data for personal statistics.
