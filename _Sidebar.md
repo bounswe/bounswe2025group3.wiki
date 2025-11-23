@@ -95,6 +95,7 @@
   - [10-27-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9027%E2%80%90MehmetEminAtak)
   - [11-03-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90MehmetEminAtak)
   - [11-10-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MehmetEminAtak)
+  - [11-17-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90MehmetEminAtak)
 
 </details>
 
