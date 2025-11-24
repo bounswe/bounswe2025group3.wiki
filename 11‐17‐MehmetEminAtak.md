@@ -1,4 +1,5 @@
 - Implemented the blacklist for Events' title and description fields, by updating the necessary files in backend. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/321)
+- Wrote the unit tests for Events page. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/277) and [related pr](https://github.com/bounswe/bounswe2025group3/pull/278)
 - Reviewed the PR of Berkay, where he implemented notification system. [Related PR](https://github.com/bounswe/bounswe2025group3/pull/306)
 - Created the [issue #280](https://github.com/bounswe/bounswe2025group3/issues/280) for demo preparation.
 - Prepared the demo strategy. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation)
