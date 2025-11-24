@@ -1,0 +1,3 @@
+- Created [PR 326](https://github.com/bounswe/bounswe2025group3/pull/326) for notification system, [PR 325](https://github.com/bounswe/bounswe2025group3/pull/325) for dropdown location inputs, [PR 296](https://github.com/bounswe/bounswe2025group3/pull/296) for events system.
+- Reviewed and merged [PR 294](https://github.com/bounswe/bounswe2025group3/pull/294), [PR 293](https://github.com/bounswe/bounswe2025group3/pull/293), [PR 276](https://github.com/bounswe/bounswe2025group3/pull/276)
+- Prepared the demo cases section web demo part in the [Lab-7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation)
