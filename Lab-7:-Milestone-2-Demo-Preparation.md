@@ -41,9 +41,11 @@ Our scenarios should align with those features and user types listed above.
   * Age Restriction: "18+".
 
 4. Notification & Joining
-* Trigger: A simplified notification banner appears at the top of the screen.
-  * Example Text: "Nearby Event Found: 'Park Restoration' (500m away)."
-* Action: User clicks
+* Trigger: A new event is created in the user's city.
+  * Example Text: "Park Restoration" (500m away)"
+* Display: A floating card appears in the top-right.
+  * "A new event 'Park Restoration' was created in your city!"
+* Action: The user clicks on the notification banner.
 
 ### Demo plan (presentation flow, key scenarios)
 
