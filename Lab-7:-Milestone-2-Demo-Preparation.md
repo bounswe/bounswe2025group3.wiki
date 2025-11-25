@@ -87,6 +87,38 @@ The presentation is structured to sequentially showcase the three user types def
         * Point out the logistics: *"Gloves, Trash Bags"* and *"18+"* restriction.
 Presentors List
 
+#### Part 5: The Re-Engagement Story (Returning Skeptical User)
+
+* **Persona:** Ömer, a senior university student who previously abandoned the app.
+* **Scenario:** Rediscovering value through community events.
+* **Flow:**
+    1.  Log in as Ömer (returning user with minimal past activity).
+    2.  Navigate to the **"Events"** tab.
+    3.  *Narrative:* "Ömer didn't see the point before. Now he notices real local initiatives—beach cleanups, park restorations. The community aspect resonates with him."
+    4.  Click on an existing event and hit **"Participate"**.
+    5.  Click **"Create Event"** button.
+    6.  **Key Moment (Event Creation):**
+        * Fill in event details (title, location, description).
+        * Upload a **photo** showing the area.
+        * Submit the event.
+    7.  *Narrative:* "Ömer went from skeptic to organizer. Events gave him a reason to return."
+
+
+#### Part 6: The Memory-Making Experience (Regular User Discovers Photo Logs)
+
+* **Persona:** Taha, a regular user who loves the platform's mission.
+* **Scenario:** Discovering the new photo attachment feature.
+* **Flow:**
+    1.  Log in as Taha (active user with consistent logging history).
+    2.  Navigate to **"Log Waste"** page.
+    3.  Click **"Add New Log"**: Select waste type and enter quantity.
+    4.  **Key Moment (Photo Attachment):**
+        * Click **"Attach Photo"** button and upload an image.
+        * *Narrative:* "This isn't just data anymore—it's a memory. Each log tells a story."
+    5.  Submit the log successfully.
+    6.  Navigate to **"My Photos"** / **"Waste Log Gallery"**.
+    7.  *Narrative:* "Taha scrolls through his visual waste journey. Each photo is a moment of conscious action—a personal timeline of impact."
+
 Team members: <br/>
 Mustafa Taha Söylemez - Introduction<br/>
 Muhammet Berkay Keskin - Backend<br/>
