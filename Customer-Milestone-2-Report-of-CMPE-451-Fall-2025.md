@@ -70,3 +70,38 @@ Utilized Standards (see section below)
 UX Design (see section below)
 
 Testing (see section below)
+
+# Individual Contributions
+
+## Berke Kartal
+
+### Responsibilities
+I was mainly responsible for the development of the frontend web application. Also, I was responsible for attending/ contributing to the discussions about planning, and preparing the related documentation.
+
+### Main contributions
+I added the events system to the frontend. Previously in Milestone 1, the backend for events was not done so we were showing mock data. After the backend team implemented the proper API, I integrated it to the frontend, covering all functionalities as getting creating, participating, liking events. I also implemented the notification system which was used to notify a user when a nearby event is created. After we discussed with the backend team we concluded that we should include a polling mechanism at the client side by using the API that the backend implemented. I integrated the notification system by both using the proper API with adding a polling system at the frontend. Lastly, I implemented the dropdown City/Country input selection. In the Milestone 1, we got feedback that the City and Country should not be inputted as raw text field therefore we changed it to a dropdown menu.
+
+### Significant issues
+
+#### Code-related
+- [#279 Frontend Events API Integration](https://github.com/bounswe/bounswe2025group3/issues/279)
+- [#322 Frontend Notification System Integration](https://github.com/bounswe/bounswe2025group3/issues/322)
+- [#323 Frontend Enhance Location Inputing](https://github.com/bounswe/bounswe2025group3/issues/323)
+
+#### Non-code-related 
+- No significant non-code-related issues.
+
+Pull requests that you have created, merged, or reviewed
+- [#329](https://github.com/bounswe/bounswe2025group3/pull/329) Created
+- [#326](https://github.com/bounswe/bounswe2025group3/pull/326) Created
+- [#325](https://github.com/bounswe/bounswe2025group3/pull/325) Created
+- [#296](https://github.com/bounswe/bounswe2025group3/pull/296) Created
+- [#294](https://github.com/bounswe/bounswe2025group3/pull/294) Reviewed
+- [#293](https://github.com/bounswe/bounswe2025group3/pull/293) Reviewed
+- [#276](https://github.com/bounswe/bounswe2025group3/pull/276) Reviewed
+- [#271](https://github.com/bounswe/bounswe2025group3/pull/271) Reviewed
+- [#269](https://github.com/bounswe/bounswe2025group3/pull/269) Reviewed
+- [#252](https://github.com/bounswe/bounswe2025group3/pull/252) Reviewed
+
+
+Additional information: -
