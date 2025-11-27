@@ -62,7 +62,7 @@ The successful completion of Milestone 2 deliverables provides a solid foundatio
 - Finalization & Documentation: We will implement the 'Progress Documentation' feature, exemplified by the "transformation of CMPE building" scenario, and finalize all existing documentation. We will proive a clean Docker deployment.
 
 Go to project plan [here:](https://github.com/orgs/bounswe/projects/114/views/1)
-<img width="1848" height="934" alt="image" src="https://github.com/user-attachments/assets/085dbeb9-80d9-415e-940d-0bad79afe02b" />
+<img width="924" height="467" alt="image" src="https://github.com/user-attachments/assets/085dbeb9-80d9-415e-940d-0bad79afe02b" />
 
 
 Utilized Standards (see section below)
