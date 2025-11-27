@@ -51,7 +51,15 @@ The requirements addressed in this milestone
 
 Provide progress according to requirements: being either not started, in progress, or completed (completed means all of the following: the feature is implemented, tested, documented, and deployed).
 
-Planning and Team Process (see section below)
+## 7. Planning and Team Process
+
+### Summary of Project Progress (Milestone 1 to Milestone 2)
+Milestone 2 saw significant advancements in both core feature implementation and technical stability. The Events & Community feature set is now functional, including a robust Functional Notification System utilizing Django Signals and frontend polling to deliver immediate, localized alerts to users whenever a new event is created in their city. Furthermore, we enabled image/photo uploads for all new events. In the User Stats domain, we successfully implemented core graphical statistics, including charts tracking the number of items logged and total points gained. This ties directly into our Gamification efforts, where we implemented the automatic "Green Starter" badge for the first waste log, alongside two additional badges.
+
+### Planning and Team Process
+The successful completion of Milestone 2 deliverables provides a solid foundation for the final phases. Our reflection indicates that while core logic is sound, the upcoming focus must shift to visual polish, data clarity, and mobile service integration to meet the final user experience goals. Our final project plan is structured around two remaining phases:
+- Visualization, Mobile & Compliance: We will address feedback by splitting the user statistics graph into two distinct charts to clearly show item logging gains separate from point gains. The mobile application will gain active location tracking capabilities to present options relevant to the user's active region, such as nearby recycling bins and local events. We will introduce a new content element featuring 'Did You Know?' helpful and weird facts to enhance user education.
+- Finalization & Documentation: We will implement the 'Progress Documentation' feature, exemplified by the "transformation of CMPE building" scenario, and finalize all existing documentation. We will proive a clean Docker deployment.
 
 Utilized Standards (see section below)
 
