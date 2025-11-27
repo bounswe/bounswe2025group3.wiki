@@ -61,6 +61,10 @@ The successful completion of Milestone 2 deliverables provides a solid foundatio
 - Visualization, Mobile & Compliance: We will address feedback by splitting the user statistics graph into two distinct charts to clearly show item logging gains separate from point gains. The mobile application will gain active location tracking capabilities to present options relevant to the user's active region, such as nearby recycling bins and local events. We will introduce a new content element featuring 'Did You Know?' helpful and weird facts to enhance user education.
 - Finalization & Documentation: We will implement the 'Progress Documentation' feature, exemplified by the "transformation of CMPE building" scenario, and finalize all existing documentation. We will proive a clean Docker deployment.
 
+Go to project plan [here:](https://github.com/orgs/bounswe/projects/114/views/1)
+<img width="1848" height="934" alt="image" src="https://github.com/user-attachments/assets/085dbeb9-80d9-415e-940d-0bad79afe02b" />
+
+
 Utilized Standards (see section below)
 
 UX Design (see section below)
