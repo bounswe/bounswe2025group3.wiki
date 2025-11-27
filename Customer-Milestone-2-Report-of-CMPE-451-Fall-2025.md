@@ -75,7 +75,8 @@ Testing (see section below)
 
 ## Berke Kartal
 
-### Responsibilities
+### Responsibilities
+
 I was mainly responsible for the development of the frontend web application. Also, I was responsible for attending/ contributing to the discussions about planning, and preparing the related documentation.
 
 ### Main contributions
@@ -83,7 +84,8 @@ I added the events system to the frontend. Previously in Milestone 1, the backen
 
 ### Significant issues
 
-#### Code-related
+#### Code Related
+
 - [#279 Frontend Events API Integration](https://github.com/bounswe/bounswe2025group3/issues/279)
 - [#322 Frontend Notification System Integration](https://github.com/bounswe/bounswe2025group3/issues/322)
 - [#323 Frontend Enhance Location Inputing](https://github.com/bounswe/bounswe2025group3/issues/323)
@@ -91,7 +93,7 @@ I added the events system to the frontend. Previously in Milestone 1, the backen
 #### Non-code-related 
 - No significant non-code-related issues.
 
-Pull requests that you have created, merged, or reviewed
+### Pull requests that you have created, merged, or reviewed
 - [#329](https://github.com/bounswe/bounswe2025group3/pull/329) Created
 - [#326](https://github.com/bounswe/bounswe2025group3/pull/326) Created
 - [#325](https://github.com/bounswe/bounswe2025group3/pull/325) Created
@@ -104,4 +106,4 @@ Pull requests that you have created, merged, or reviewed
 - [#252](https://github.com/bounswe/bounswe2025group3/pull/252) Reviewed
 
 
-Additional information: -
+### Additional information: -
