@@ -199,7 +199,14 @@ Go to project plan [here:](https://github.com/orgs/bounswe/projects/114/views/1)
 <img width="924" height="467" alt="image" src="https://github.com/user-attachments/assets/085dbeb9-80d9-415e-940d-0bad79afe02b" />
 
 
-Utilized Standards (see section below)
+## 7. Utilized Standards 
+
+### Web Content Accessibility Guidelines (WCAG) 2.1 AA
+
+### Internationalization (i18n) Standards
+
+### Activity Streams 2.0
+
 
 ## 8. UX Design
 
