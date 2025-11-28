@@ -295,6 +295,7 @@ I was responsible for the **frontend implementation of the Personal Statistics m
 
 ### Additional information
 I actively participated in the **W3C standards discussion**, ensuring our graphs and color choices in the Personal Stats page were accessible (high contrast support). I also helped coordinate the **Demo Rehearsal**, ensuring the transition between the Web and Mobile parts of the presentation was smooth.
+
 ---
 ## Barathan Aslan
 
