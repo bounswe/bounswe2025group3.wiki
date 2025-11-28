@@ -67,9 +67,24 @@ Go to project plan [here:](https://github.com/orgs/bounswe/projects/114/views/1)
 
 Utilized Standards (see section below)
 
-UX Design (see section below)
+## 9. UX Design
 
-Testing (see section below)
+## 10. Testing
+
+In order to ensure that our users do not experience any unintended behaviour, we had our own policy as the developers. Inspired by the test driven development policy, although not directly implemented, backend team ensured that each Django application had a tests folder, filled with unit tests. For each **active app**, one can see the test files under backend/apps/<app-name>/tests folder in our repo. Additionally, our frontend team created a tests folder under frontentd/src/. 
+
+We actively checked the test coverage rate of our system. Currently, the coverage rate is %68. Out of 50+ tests, we have 2 failed tests, on which we are working to fix. 
+
+An example test file is shown below: <br/>
+<img width="915" height="759" alt="Screenshot 2025-11-28 at 11 12 50" src="https://github.com/user-attachments/assets/1a1f7086-2616-4b8b-8aa4-684d35b74576" />
+
+While writing our tests, we focused on the features that tend to have logical bugs or that can be repeatedly used so that the functionality is threatened. An instance for that is the participation feature of events, displayed above. We thought that the user can repeatedly press the participate button in a short span of time and we needed to make sure it is still functional in this situations. Our backend and frontend tests ensured that participation count remains valid in this situations, while also the user experience is not affected negatively, due to the rapid requests. 
+
+In addition to coherent flow of the usage, we took measures to handle security. For instance, user/tests/test_models ensures that there can not be two users with same usernames existing at the same time. We also check for strong password, as well. 
+
+Another factor we had our mind was to keep our community friendly and respectful to each other. For this purposes, we developed a blacklist mechanism (still on testing stage, not implemented for the whole application), where we validate the input from users according to the blacklist. 
+
+
 
 # Individual Contributions
 
