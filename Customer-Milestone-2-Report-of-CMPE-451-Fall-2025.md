@@ -588,41 +588,8 @@ Developed various test cases for API-related functions, contexts, and services i
 - [Created - PR localization](https://github.com/bounswe/bounswe2025group3/pull/274)
 - [Review/Merged - Barathan's request](https://github.com/bounswe/bounswe2025group3/pull/285)
 
-## Nilsu Tüysüz
-
-### Responsibilities
-
-I was mainly responsible for the backend badge system and the coordination of the group/assigning tasks/reviewing work.
-
-### Main contributions
-
-Codewise, I implemented the badge system on the backend where a user can many different badges for surpassing different milestones(first ever log,getting high EcoScores, logging certain amount of plastics etc.). I completed its testinig using Postman with various scenarios. I also tested some of the working parts of the code(token generation, login, waste log etc.)I helped on making the demo draft and structure as well as keeping track of the issues and reviewing and closing the forgotten ones.I tried my best to coordinate the group both from WhatsApp and from Github.
-
-### Significant issues
-
-#### Code Related
-
-- [Issue 302](https://github.com/bounswe/bounswe2025group3/issues/302)
-- [Issue 290](https://github.com/bounswe/bounswe2025group3/issues/290)
-- [Issue 304](https://github.com/bounswe/bounswe2025group3/issues/304)
-
-#### Non-code-related
-
-- [Issue 291](https://github.com/bounswe/bounswe2025group3/issues/291)
-- [Issue 289](https://github.com/bounswe/bounswe2025group3/issues/289)
-- [Issue 247](https://github.com/bounswe/bounswe2025group3/issues/247)
-
-### Pull requests that you have created, merged, or reviewed
-
-- [PR badges](https://github.com/bounswe/bounswe2025group3/pull/303)
-- [PR correct progress update](https://github.com/bounswe/bounswe2025group3/pull/268)
-: (this test wasn’t merged because of an error. On my computer the test worked with import rest.framework from pip intall but on others computers it needed to be import djangorest framework)  
-
-### Additional information
-
-Addition to the tasks listed above, I tried my best on participating in discussions, taking notes in meetings and during demo presentation.
-
 ---
+
 ## Mustafa Taha Söylemez
 
 ### Responsibilities
@@ -703,3 +670,38 @@ Addition to the tasks listed above, I tried my best on participating in discussi
 
 * Supabase-related work combined research, architecture decisions, and implementation, and is now the basis for our image storage strategy.
 * Several issues were intentionally opened by me (e.g. [#308](https://github.com/bounswe/bounswe2025group3/issues/308), [#309](https://github.com/bounswe/bounswe2025group3/issues/309), [#260](https://github.com/bounswe/bounswe2025group3/issues/260), [#249](https://github.com/bounswe/bounswe2025group3/issues/249) to formalise work, ensure visibility, and keep standards consistent across the team.
+
+---
+## Nilsu Tüysüz
+
+### Responsibilities
+
+I was mainly responsible for the backend badge system and the coordination of the group/assigning tasks/reviewing work.
+
+### Main contributions
+
+Codewise, I implemented the badge system on the backend where a user can many different badges for surpassing different milestones(first ever log,getting high EcoScores, logging certain amount of plastics etc.). I completed its testinig using Postman with various scenarios. I also tested some of the working parts of the code(token generation, login, waste log etc.)I helped on making the demo draft and structure as well as keeping track of the issues and reviewing and closing the forgotten ones.I tried my best to coordinate the group both from WhatsApp and from Github.
+
+### Significant issues
+
+#### Code Related
+
+- [Issue 302](https://github.com/bounswe/bounswe2025group3/issues/302)
+- [Issue 290](https://github.com/bounswe/bounswe2025group3/issues/290)
+- [Issue 304](https://github.com/bounswe/bounswe2025group3/issues/304)
+
+#### Non-code-related
+
+- [Issue 291](https://github.com/bounswe/bounswe2025group3/issues/291)
+- [Issue 289](https://github.com/bounswe/bounswe2025group3/issues/289)
+- [Issue 247](https://github.com/bounswe/bounswe2025group3/issues/247)
+
+### Pull requests that you have created, merged, or reviewed
+
+- [PR badges](https://github.com/bounswe/bounswe2025group3/pull/303)
+- [PR correct progress update](https://github.com/bounswe/bounswe2025group3/pull/268)
+: (this test wasn’t merged because of an error. On my computer the test worked with import rest.framework from pip intall but on others computers it needed to be import djangorest framework)  
+
+### Additional information
+
+Addition to the tasks listed above, I tried my best on participating in discussions, taking notes in meetings and during demo presentation.
