@@ -558,9 +558,7 @@ I was primarily responsible for UX/UI and feature design. I handled the event cr
 **Reviewed**
 * [Branch Management](https://github.com/bounswe/bounswe2025group3/pull/305)
 
-### Additional information
 
-Beyond the tasks mentioned above, I made a strong effort to engage in discussions, keep detailed notes during meetings, and support the demo presentation.
 
 ## Ahmet Okta
 
