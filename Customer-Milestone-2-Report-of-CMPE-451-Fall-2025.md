@@ -340,6 +340,52 @@ I implemented the photo upload functionality for waste logging, enabling users t
 
 Beyond the tasks listed above, I coordinated closely with Ahmet throughout the implementation of the mobile app as part of the mobile team. I also participated in discussions with the backend and frontend teams to ensure compatibility and harmony across the project.
 
+---
+## Mehmet Emin Atak
+
+### Responsibilities
+
+I was mainly responsible for the development of backend side of the project, to ensure services work correctly and as needed. Also I have the responsibility for lab 6 documentation.
+
+### Main contributions
+
+My primary contributions were implementing Events and Personal Stats, including all the necessary serializers, models, views and urls, so that users are able to create/delete/like/participate events and see their personal stats based on timeframes/waste types. In addition to that, I wrote unit tests for events. Moreover, I prepared a blacklist mechanism, which validates the input for event description. I also worked with frontend team closely to integrate my endpoints into the frontend. I helped to populate synthetic data and also fix the errors in our deployment, such as the non-working notification system. I documented the lab 6, prepared the MVP plan and also wrote the 3 parts of milestone 2 review. 
+
+### Significant issues
+
+#### Code Related
+
+- [#253 Backend for Events](https://github.com/bounswe/bounswe2025group3/issues/253)
+- [#272 Backend for Personal Stats](https://github.com/bounswe/bounswe2025group3/issues/272)
+- [#277 Unit Tests for Events](https://github.com/bounswe/bounswe2025group3/issues/277)
+
+#### Non-code-related
+
+- [#248 MVP Plan](https://github.com/bounswe/bounswe2025group3/issues/248)
+- [#335 Milestone 2 Review Parts 1, 8 and 9](https://github.com/bounswe/bounswe2025group3/issues/335)
+- [#267 Lab Meeting Notes](https://github.com/bounswe/bounswe2025group3/issues/267)
+
+### Pull requests that you have created, merged, or reviewed
+
+#### Created
+- [#252 Events](https://github.com/bounswe/bounswe2025group3/pull/252)
+- [#271 Personal Stats ](https://github.com/bounswe/bounswe2025group3/pull/271)
+- [#278 Events Test](https://github.com/bounswe/bounswe2025group3/pull/278)
+- [#276 Personal Stats - Category Filter](https://github.com/bounswe/bounswe2025group3/pull/276)
+- [#286 Merging Backend & Frontend](https://github.com/bounswe/bounswe2025group3/pull/286)
+- [#321 Blacklist](https://github.com/bounswe/bounswe2025group3/pull/286)
+
+#### Reviewed/Merged
+- [#296](https://github.com/bounswe/bounswe2025group3/pull/2[9](https://github.com/bounswe/bounswe2025group3/pull/286)6)
+- [#325](https://github.com/bounswe/bounswe2025group3/pull/325)
+- [#326](https://github.com/bounswe/bounswe2025group3/pull/326)
+
+### Additional information
+
+Blacklist PR is not merged, on purpose. We decided to make it available for all the fields in our project and will be showcasing it on action on Demo 3.
+
+---
+
 ## Berke Kartal
 
 ### Responsibilities
