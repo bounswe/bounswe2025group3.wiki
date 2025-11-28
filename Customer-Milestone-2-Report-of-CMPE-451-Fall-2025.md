@@ -441,7 +441,7 @@ I added the events system to the frontend. Previously in Milestone 1, the backen
 - [#323 Frontend Enhance Location Inputing](https://github.com/bounswe/bounswe2025group3/issues/323)
 
 #### Non-code-related 
-- No significant non-code-related issues.
+- [#333 Milestone 2 Documentation](https://github.com/bounswe/bounswe2025group3/issues/333)
 
 ### Pull requests that you have created, merged, or reviewed
 - [#329](https://github.com/bounswe/bounswe2025group3/pull/329) Created
