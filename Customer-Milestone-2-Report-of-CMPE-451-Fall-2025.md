@@ -43,8 +43,8 @@ Not Done → ❌
 |-----------------------------------------------|--------|
 | Weekly reports                                |    ✅  |
 | Meeting notes                                 |   ✅    |
-| Milestone review                              |   🔶     |
-| Individual contributions                      |    🔶    |
+| Milestone review                              |   ✅     |
+| Individual contributions                      |    ✅    |
 | Pre-release of software                       |   ✅    |
 | Customer feedback summary                     |     ✅   |
 | Evaluation of deliverables                    |     ✅   |
