@@ -82,25 +82,32 @@ Provide progress according to requirements: being either not started, in progres
 
 ## 6. Requirements Addressed in This Milestone
 
-This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclusivity**. Below is the detailed status of the requirements, covering features completed in Milestone 1, new features in Milestone 2, and those remaining for the final release.
+This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclusivity**. Below is the detailed status of the requirements, covering features completed in Milestone 1, new features in Milestone 2, and those remaining for the final release. The table below details the status of requirements. We have added a **"Needs Refinement"** note for features that are technically implemented but require UI/UX changes based on the presentation feedback.
 
 **Legend:**
 * ✅ **Completed:** Implemented, tested, and deployed.
+* ⚠️ **Completed (Needs Refinement):** Functional, but UI/UX needs update based on feedback.
 * 🔄 **In Progress:** Started but not yet fully deployed or requires refinement.
 * ❌ **Not Started:** Scheduled for the next milestone.
 
 ### 1. Personal Statistics & Data Visualization
 
 * **1.6.2 Data Visualization Requirements**
-    * ✅ **1.6.2.1 Impact View:** Implemented a "Personal Stats" page that aggregates user data.
-    * ✅ **1.6.2.2 Progress Reports (Charts):**
+    * ✅ **1.6.2.1 Impact View:** Implemented a "Personal Stats" page that aggregates user data. Personal Stats page is active.
+    * ⚠️ **1.6.2.2 Progress Reports (Charts):**
         * **Bar Chart:** Displays "Weekly Activity Trend" showing points earned vs. items logged over time (Daily/Weekly/Monthly/Yearly filtering implemented).
         * **Pie Chart:** Displays "Impact Breakdown" showing the distribution of waste types (e.g., Plastic vs. Paper).
+
+    * *Status:* Bar chart displays history, but combines Points/Items.
+    * *Action Plan:* Split into "Points History" and "Items Logged History" charts. Differentiate colors for item types.
 * **1.6.3 Achievements and Rewards Requirements**
     * ✅ **1.6.3.3 Eco-Forest:** Implemented a visual representation where users earn virtual trees based on their total score (1 Tree = 500 Points).
-    * ✅ **1.6.3.7 Score-Based Rewards:** Implemented logic to calculate user "Tiers" (e.g., Eco Explorer, Planet Guardian) based on total points.
-    * ✅ **1.6.3.9 Badge System:** Implemented the backend and frontend logic for badges such as "Green Starter" (First Log), "Plastic Buster" (10kg Plastic), and "Sustainability Streak".
-
+    * ⚠️ **1.6.3.7 Score-Based Rewards:** Implemented logic to calculate user "Tiers" (e.g., Eco Explorer, Planet Guardian) based on total points.
+    * *Status:* Tiers exist in code, but the UI only shows the current badge name.
+    * *Action Plan:* Add a "Level Progress Bar" (e.g., "265/500 Points to next level"). Add decimal/comma formatting for large numbers.
+    * ⚠️ **1.6.3.9 Badge System:** Implemented the backend and frontend logic for badges such as "Green Starter" (First Log), "Plastic Buster" (10kg Plastic), and "Sustainability Streak".
+    * *Status:* Badges are earned logic-wise.
+    * *Action Plan:* Implement **Immediate Feedback** (Pop-up/Toast) when a badge is earned during logging.
 ### 2. Events Management System
 * ✅ **1.8.1 Event Creation:**
     * Backend: Endpoints created for posting events with title, description, date, and location.
@@ -112,9 +119,10 @@ This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclu
 * ✅ **1.8.3 Event Interaction:**
     * "Participate" button implemented to track attendees.
     * "Like" functionality added for community engagement.
-* ✅ **1.8.4 Event Notification:**
+* ⚠️ **1.8.4 Event Notification:**
     * Implemented a system where users receive notifications for new events created in their specific city.
-
+    * *Status:* Notifications are received.
+    * *Action Plan:* Make notifications richer (include Event Date/Location in the alert body).
 ### 3. Accessibility & Internationalization (W3C Standards)
 * ✅ **2.5.4 Internationalization (i18n):**
     * Full support for **English (en)** and **Turkish (tr)** added to both Web and Mobile platforms.
@@ -124,6 +132,10 @@ This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclu
 
 ### 4. Core Feature Enhancements (Mobile & Web)
 * ✅ **1.2.1 Waste Logging (Photo Upload):** Users can now attach photos to their waste logs on the Mobile App, fulfilling the feedback to make logging a "memory-making" experience.
+* 🔄 **1.2.2 Sub-Categorization:**
+    * *Status:* Basic categories exist.
+    * *Action Plan:* Expand categories (e.g., split "Batteries" into 9V, Phone, etc.) to show granular impact.
+
 
 ### 5. Previous Milestone (M1) Status Update
 * ✅ **1.1 User & Account Management:** Registration, Login, Profile display, and Terms & Conditions consent are fully operational.
@@ -131,6 +143,12 @@ This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclu
 * ✅ **1.3 Goal Management:** Setting and tracking personal goals is functional.
 * ✅ **1.6.1 Leaderboard:** Global leaderboard is active and deployed.
 * ✅ **1.4 Tips and Recommendations:** Homepage blog/tips section is active.
+
+### 6. Pending / In Progress Requirements (For Milestone 3)
+* 🔄 **1.2.1.5 Location Tracking (Geolocation):** Currently, location is selected via dropdowns. Improvement is planned for the next phase to suggest nearby bins/events.
+* 🔄 **1.5.1.6 Team Challenges:** Basic challenges exist, but improvement is planned in competition logic.
+* ❌ **1.1.3 / 1.1.4 Advanced Admin & Moderator Tools:** While backend permissions exist, dedicated dashboards for advanced moderation (banning, detailed report review) are scheduled for the final release.
+* ❌ **2.5.5 Community Feedback/Reporting:** The "Blacklist" mechanism and full UI for users to report malicious content or suggest features is planned.
 
 ## 7. Planning and Team Process
 
