@@ -190,6 +190,26 @@ Utilized Standards (see section below)
 
 ## 8. UX Design
 
+
+### 8.1 Use Case
+Veli, 27 years old, living in Ankara, who do not know English and want to keep track of his recycled items, while also keen on attending sustainability events comes to home after a busy work day.
+
+* Veli opens the website and surfs through the home page. Switches language to TR.
+* He reads facts about sustainability. He likes what he saw and decides to go on.
+* He registers and logs in for the first time.
+* He thinks the light mode is eye-straining after all the hours on PC. He switches to the dark mode.
+* He navigates to see waste log part. He logs the batteries he logged this morning, and uploads the photo.
+* After logging, he wonders how this affected his performance. He checks his performance graph on daily-basis and also sees his newly earned badges.
+* He receives a notification saying that an event is created in Ankara. He navigates to events page. He is interested in this event and hits the participation button.
+
+### 8.2 Analysis
+
+#### Accessibility
+Large buttons, high-contrast color schemes, and simple layouts help users with low vision or color blindness record waste without confusion. In the use case above, Veli used dark-theme, although he is not color blind, due to eye fatigue. People can navigate through the website only using keyboard, which can be helpful for people with limited motor abilities. 
+
+#### Inclusivity
+Icons and simple labels make the interface usable even for people with limited literacy. 
+
 ## 9. Testing
 
 #### Unit Tests
