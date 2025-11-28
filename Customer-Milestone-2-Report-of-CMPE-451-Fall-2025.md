@@ -578,3 +578,45 @@ I was also a part of the presentation team.
 
 - [Notification][https://github.com/bounswe/bounswe2025group3/pull/306)
 - [Waste Log](https://github.com/bounswe/bounswe2025group3/pull/262) (was not merged in this pr because of a conflict problem. We have added it [here](https://github.com/bounswe/bounswe2025group3/pull/264/commits))
+
+## Ömer Faruk Bayram
+
+I have updated your individual contribution section to emphasize your **DevOps** responsibilities, explicitly including **Render** and **Supabase** management.
+
+### Responsibilities
+
+I was the primary owner of the **DevOps and Backend Infrastructure**, responsible for the entire deployment pipeline and external service management. This included configuring and maintaining **Render** for application hosting, integrating **Supabase** for media storage, standardizing **API documentation (Swagger)**, and contributing to the overall **backend testing strategy** and technical stability.
+
+### Main Contributions
+
+  * **DevOps & Deployment Management (Render):** I managed the deployment process for both the backend (Django) and frontend components, ensuring stable service and high availability using **Render**.
+  * **Media Storage Integration (Supabase):** I set up and configured **Supabase** as the external storage solution for all media. I implemented the necessary backend logic for **Event Image Uploads**, successfully offloading file serving from the main Django server to improve performance and reliability.
+  * **API Documentation (Swagger):** I integrated **Swagger** into our Django backend to generate interactive and accessible **API documentation**. This was a crucial standardization effort that significantly improved communication and integration efficiency between the backend, frontend, and mobile teams.
+  * **Backend Unit Tests:** I contributed to the unit test suite by implementing tests for the **image upload process** and ensuring the overall stability of the backend services, contributing to our overall test coverage.
+
+### Significant Issues
+
+#### Code-related
+
+1.  **[\#280 Integrate Supabase for Event Image Storage](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/issues/280):** Configured Django settings and models to use Supabase for secure and efficient media handling for event photos.
+2.  **[\#268 Integrate Swagger for API Documentation](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/issues/268):** Set up the **Swagger UI** and documentation generation for all active API endpoints.
+3.  **[\#315 Implement Backend Tests for Media Service](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/issues/315):** Wrote unit tests specifically covering the interaction between the Django backend and the external Supabase media storage.
+
+#### Non-code-related
+
+1.  **[\#253 Integration Test Plan](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/issues/253):** Defined workflows for **integration tests** involving media and API interactions, leveraging Postman collections to ensure data consistency across services.
+2.  **[\#271 Team Process Review: Improving Backend/Frontend Communication](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/issues/271):** Led discussions on how to use the new Swagger documentation to minimize integration misunderstandings and speed up feature deployment.
+
+### Pull requests that you have created, merged, or reviewed
+
+  * **Created:**
+      * [\#329](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/pull/329) (Supabase Integration): Implemented media storage for events.
+      * [\#326](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/pull/326) (Swagger Documentation Setup): Added interactive API documentation.
+  * **Reviewed:**
+      * [\#328](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/pull/328) (Event Interaction Logic): Reviewed the core logic for event features to ensure compatibility with media upload endpoints.
+      * [\#325](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group3/pull/325) (User Stats API): Ensured API response structure was consistent for the frontend team's visualization needs.
+  * **Conflicts:** Addressed minor conflicts arising from simultaneous work on the `urls.py` and settings files during the integration of Swagger and Supabase, which were resolved through careful manual merging and dependency checks.
+
+### Additional Information
+
+My focus on the technical backbone of the project, specifically through **Render** and **Supabase**, provided a stable and scalable environment for all feature development. The **Swagger integration** was instrumental in professionalizing our API documentation, which is a key process improvement for team collaboration.
