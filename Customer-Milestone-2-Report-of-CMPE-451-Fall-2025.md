@@ -330,11 +330,11 @@ I implemented the photo upload functionality for waste logging, enabling users t
 
 ### Pull requests that you have created, merged, or reviewed
 
-- [#332](https://github.com/bounswe/bounswe2025group3/pull/332)
-- [#331](https://github.com/bounswe/bounswe2025group3/pull/331)
-- [#330](https://github.com/bounswe/bounswe2025group3/pull/330)
-- [#327](https://github.com/bounswe/bounswe2025group3/pull/327)
-- [#288](https://github.com/bounswe/bounswe2025group3/pull/288)
+- [#332](https://github.com/bounswe/bounswe2025group3/pull/332) reviewed & merged
+- [#331](https://github.com/bounswe/bounswe2025group3/pull/331) created 
+- [#330](https://github.com/bounswe/bounswe2025group3/pull/330) created
+- [#327](https://github.com/bounswe/bounswe2025group3/pull/327) created
+- [#288](https://github.com/bounswe/bounswe2025group3/pull/288) created
 
 ### Additional information
 
