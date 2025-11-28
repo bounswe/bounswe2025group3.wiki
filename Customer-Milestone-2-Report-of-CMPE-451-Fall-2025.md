@@ -378,6 +378,7 @@ I was primarily responsible for ensuring the stability and functionality of core
 ### Main contributions
 
 My most significant contribution during this milestone was the full implementation and debugging of the Event Notification System. This involved creating the necessary models and writing the robust Django Signal Handler logic to trigger notifications specifically when an event is created in a user’s city, ensuring the system scaled efficiently and was resilient to data inconsistencies (e.g., city name capitalization). I successfully implemented this fix after debugging several deployment and database-specific errors encountered in the testing phase. Furthermore, I focused heavily on Quality Assurance by implementing comprehensive unit and integration tests for the new Leaderboard API and validating the core Waste Log submission feature to guarantee data integrity across critical user paths.
+I was also a part of the presentation team.
 
 ### Significant issues
 
