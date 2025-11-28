@@ -59,7 +59,20 @@ Not Done → ❌
 
 ## 3. Evaluation of the status of deliverables and its impact on your project plan (reflection)
 
+Milestone 2 focused on addressing the key issues raised during Demo 1, and the progress made has significantly strengthened both functionality and user engagement.
+
+To tackle the lack of incentives for logging waste, we introduced a badge and achievement system, increasing motivation through gamification. We also added a Personal Statistics page, providing users with clearer insight into their activity across time frames and waste categories—directly responding to the need for better performance visibility.
+
+Community interaction improved through the implementation of city-based event notifications, which, together with likes, participation features, and media support, make events more interactive and meaningful. To highlight the impact of sustainable actions, we added a symbolic Eco-Forest feature that grows with user eco-points.
+
+On the technical side, previously reported issues with mobile deployment were resolved, and the mobile team successfully dockerized their workflow. We also addressed documentation feedback by properly numbering all requirements and making more consistent use of our project roadmap, though we still aim to maintain it more regularly.
+
+Our demo presentation became more cohesive by linking scenarios—for example, continuing the demo from a received event notification into the mobile team’s event flow.
+
+Overall, the completed deliverables directly reflect Demo 1 feedback and have improved user engagement, clarity, and system reliability. For the upcoming milestone, our focus will shift to refining UI/UX (e.g., separating combined graphs), enhancing mobile features such as geolocation, improving moderation tools, and finalizing documentation and deployment processes.
+
 ## 4. Evaluation of Tools and Processes
+
 We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. 
 
 As tech stack on implementation, we chose Django, React, Figma and Render. Below you will find evaluations of those, as well. 
