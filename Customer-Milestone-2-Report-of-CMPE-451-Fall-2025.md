@@ -313,7 +313,7 @@ I was responsible for the **frontend implementation of the Personal Statistics m
 * **Personal Stats Feature:** I designed and implemented the "Personal Stats" page, integrating `Recharts` to visualize user activity (weekly trends, category breakdowns). I also implemented the frontend logic for the **Badge System** and the **Eco-Forest** visualization.
 * **Internationalization (i18n) Enhancement:** I refactored the existing i18n implementation to support dynamic data translation (e.g., backend categories, chart labels) and added missing translations for the PersonalStats, WasteLog, Events, and Auth pages.
 * **Unit Testing:** I wrote comprehensive unit tests for key frontend components (`Header`, `InfoBox`, `BlogPage`, `TermsPage`, `GithubCallback`, `Auth Pages` that are `ForgotPasswordPage` and `ResetPasswordPage`), significantly increasing our frontend test coverage.
-* **Documentation & Planning:** I prepared the "Milestone 2 Demo Plan," defining user personas and scenarios. I also co-authored the "Testing Strategy" report and the "Milestone 2 Report."
+* **Documentation & Planning:** I prepared the "Milestone 2 Demo Plan part of Milestone 2 Demo Preparation Report" defining user personas and scenarios. I also co-authored the "Testing Strategy part of MVP Implementation & Planning" report and the "Requirements Addressed in This Milestone part of Milestone 2 Report."
 
 ### Significant issues
 
