@@ -37,7 +37,7 @@ We tried to use our project roadmap more regularly.
 We tried to come up with more linked scenarios. For instance, once the event notification comes, the demo continues with mobile team showing the events feature.
 
 
-## 5. Evaluation of Tools and Processes
+## 4. Evaluation of Tools and Processes
 We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. 
 
 As tech stack on implementation, we chose Django, React, Figma and Render. Below you will find evaluations of those, as well. 
@@ -80,7 +80,7 @@ The requirements addressed in this milestone
 
 Provide progress according to requirements: being either not started, in progress, or completed (completed means all of the following: the feature is implemented, tested, documented, and deployed).
 
-## 6. Requirements Addressed in This Milestone
+## 5. Requirements Addressed in This Milestone
 
 This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclusivity**. Below is the detailed status of the requirements, covering features completed in Milestone 1, new features in Milestone 2, and those remaining for the final release. The table below details the status of requirements. We have added a **"Needs Refinement"** note for features that are technically implemented but require UI/UX changes based on the presentation feedback.
 
@@ -150,7 +150,7 @@ This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclu
 * ❌ **1.1.3 / 1.1.4 Advanced Admin & Moderator Tools:** While backend permissions exist, dedicated dashboards for advanced moderation (banning, detailed report review) are scheduled for the final release.
 * ❌ **2.5.5 Community Feedback/Reporting:** The "Blacklist" mechanism and full UI for users to report malicious content or suggest features is planned.
 
-## 7. Planning and Team Process
+## 6. Planning and Team Process
 
 ### Summary of Project Progress (Milestone 1 to Milestone 2)
 Milestone 2 saw significant advancements in both core feature implementation and technical stability. The Events & Community feature set is now functional, including a robust Functional Notification System utilizing Django Signals and frontend polling to deliver immediate, localized alerts to users whenever a new event is created in their city. Furthermore, we enabled image/photo uploads for all new events. In the User Stats domain, we successfully implemented core graphical statistics, including charts tracking the number of items logged and total points gained. This ties directly into our Gamification efforts, where we implemented the automatic "Green Starter" badge for the first waste log, alongside two additional badges.
@@ -166,9 +166,9 @@ Go to project plan [here:](https://github.com/orgs/bounswe/projects/114/views/1)
 
 Utilized Standards (see section below)
 
-## 9. UX Design
+## 8. UX Design
 
-## 10. Testing
+## 9. Testing
 
 #### Unit Tests
 In order to ensure that our users do not experience any unintended behaviour, we had our own policy as the developers. Inspired by the test driven development policy, although not directly implemented, backend team ensured that each Django application had a tests folder, filled with **unit tests**. For each _active app_, one can see the test files under backend/apps/<app-name>/tests folder in our repo. Additionally, our frontend team created a tests folder under frontentd/src/. 
