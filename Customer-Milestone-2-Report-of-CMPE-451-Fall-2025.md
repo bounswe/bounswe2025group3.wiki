@@ -376,6 +376,32 @@ I added the events system to the frontend. Previously in Milestone 1, the backen
 
 ### Additional information: -
 
+## Ahmet Okta
+
+### Responsibilities
+
+As part of the mobile team, my responsibilities for this milestone included contributing to the development of event-related features, implementing localization support, and creating tests. Also being in close contact with backend and frontend-web team.
+
+### Main Contributions 
+
+Created event screens, event related functions for fetching data, and photo upload functionality when creating events.  
+Added a Turkish language switch and integrated i18n standart.  
+Developed various test cases for API-related functions, contexts, and services in our app.
+
+### Significant Issues
+
+#### Code Related
+
+- [Issue 292](https://github.com/bounswe/bounswe2025group3/issues/292)
+- [Issue 258](https://github.com/bounswe/bounswe2025group3/issues/258)
+- [Issue 273](https://github.com/bounswe/bounswe2025group3/issues/273)
+
+### Pull requests that you have created, merged, or reviewed
+
+- [Created - PR events](https://github.com/bounswe/bounswe2025group3/pull/328)
+- [Created - PR tests](https://github.com/bounswe/bounswe2025group3/pull/288)
+- [Created - PR localization](https://github.com/bounswe/bounswe2025group3/pull/274)
+- [Review/Merged - Barathan's request](https://github.com/bounswe/bounswe2025group3/pull/285)
 
 ## Nilsu Tüysüz
 
