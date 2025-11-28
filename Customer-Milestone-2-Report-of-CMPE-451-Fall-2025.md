@@ -12,28 +12,28 @@ Evaluation of tools and processes you have used to manage your team project
 
 We showcased our project's previous release in the Demo 1 and got our feedbacks both verbally and written. Here is the summary of the feedback:
 
-#### The lack of incentives to log waste
+* #### The lack of incentives to log waste
 We introduced badges to reward log wasting. Now, users will be encouraged to attend sustainability actions, in order to gain different badges.
 
-#### Inability to display previous logs and current performance, beyond the leaderboard
+* #### Inability to display previous logs and current performance, beyond the leaderboard
 We developed a personal stats page. On this new page, users are able to inspect their personal performances with respect to different time-frames and also different waste categories. 
 
-#### Inadequate interaction between the users in the community
+* #### Inadequate interaction between the users in the community
 In addition to implementing events feature we showcased in the demo 1, we added a notification system to our application. Users will get notifications once an event in their city is created. We think this will be a chance to gather people in real-life, increasing the interaction inside the community. Also an event has features such as like and participate. 
 
-#### Not enough emphasize on sustainable actions
+* #### Not enough emphasize on sustainable actions
 We now have a symbolic feature, that raises a forest of trees, proportional to your eco points. We think it realizes the importance of sustainable actions.
 
-#### Mobile deployment is down
+* #### Mobile deployment is down
 Our mobile team ensured that apk file is running correctly and also dockerized their work.
 
-#### Requirements not numbered
+* #### Requirements not numbered
 In the latest milestone report, we fixed this by mentioning each requirement with the associated number.
 
-#### Planning
+* #### Planning
 We tried to use our project roadmap more regularly. 
 
-#### Demo showcase could be more cohesive
+* #### Demo showcase could be more cohesive
 We tried to come up with more linked scenarios. For instance, once the event notification comes, the demo continues with mobile team showing the events feature.
 
 
