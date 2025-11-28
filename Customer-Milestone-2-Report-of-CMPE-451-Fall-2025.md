@@ -538,9 +538,11 @@ I was primarily responsible for UX/UI and feature design. I handled the event cr
 **Created**
 * [Login Check Mechanism](https://github.com/bounswe/bounswe2025group3/pull/299)  
 * [Event Image Drag and Drop (committed later, not merged)](https://github.com/bounswe/bounswe2025group3/pull/301)
-
+* [Leaderboard fixed](https://github.com/bounswe/bounswe2025group3/pull/243)
 **Merged**
 * [Badges Backend](https://github.com/bounswe/bounswe2025group3/pull/303)
+* [Language](https://github.com/bounswe/bounswe2025group3/pull/227)
+* [View](https://github.com/bounswe/bounswe2025group3/pull/233)
 
 **Reviewed**
 * [Branch Management](https://github.com/bounswe/bounswe2025group3/pull/305)
