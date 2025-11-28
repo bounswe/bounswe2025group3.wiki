@@ -702,4 +702,4 @@ Addition to the tasks listed above, I tried my best on participating in discussi
 ### Additional information
 
 * Supabase-related work combined research, architecture decisions, and implementation, and is now the basis for our image storage strategy.
-* Several issues were intentionally opened by me (e.g. [[#308](https://github.com/bounswe/bounswe2025group3/issues/308), [#309](https://github.com/bounswe/bounswe2025group3/issues/309)](), [#260](https://github.com/bounswe/bounswe2025group3/issues/260)](), [#249](https://github.com/bounswe/bounswe2025group3/issues/249) to formalise work, ensure visibility, and keep standards consistent across the team.
+* Several issues were intentionally opened by me (e.g. [#308](https://github.com/bounswe/bounswe2025group3/issues/308), [#309](https://github.com/bounswe/bounswe2025group3/issues/309), [#260](https://github.com/bounswe/bounswe2025group3/issues/260), [#249](https://github.com/bounswe/bounswe2025group3/issues/249) to formalise work, ensure visibility, and keep standards consistent across the team.
