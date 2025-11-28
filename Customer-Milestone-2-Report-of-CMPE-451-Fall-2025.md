@@ -622,3 +622,84 @@ Codewise, I implemented the badge system on the backend where a user can many di
 
 Addition to the tasks listed above, I tried my best on participating in discussions, taking notes in meetings and during demo presentation.
 
+---
+## Mustafa Taha Söylemez
+
+### Responsibilities
+
+* Backend reliability and infrastructure, especially Supabase integration.
+* Fixing and extending backend test coverage (waste & authentication).
+* Environment configuration & deployment readiness (env templates, dev → main merge).
+* Creating and tracking documentation / roadmap / research issues.
+
+### Main contributions
+
+* Restored backend waste test suite and route config, unblocking a green backend pipeline (issue [#261](https://github.com/bounswe/bounswe2025group3/issues/261) via PR [#263](https://github.com/bounswe/bounswe2025group3/pull/263)).
+* Researched and implemented Supabase Storage integration, including bucket/folder structure and image URL handling (issues [#307](https://github.com/bounswe/bounswe2025group3/issues/307), [#310](https://github.com/bounswe/bounswe2025group3/issues/310) via PR [#312](https://github.com/bounswe/bounswe2025group3/pull/312)).
+* Added and documented environment templates for Supabase and production keys (issue [#314](https://github.com/bounswe/bounswe2025group3/issues/314) via PR [#316](https://github.com/bounswe/bounswe2025group3/pull/316)).
+* Coordinated `dev-branch` → `main` merge and prepared the backend for deployment (PR [#318](https://github.com/bounswe/bounswe2025group3/pull/318) related to deployment issue [#319](https://github.com/bounswe/bounswe2025group3/issues/319)).
+* Opened and drove several testing, documentation, and research tasks ([#187](https://github.com/bounswe/bounswe2025group3/issues/187), [#249](https://github.com/bounswe/bounswe2025group3/issues/249), [#260](https://github.com/bounswe/bounswe2025group3/issues/260), [#308](https://github.com/bounswe/bounswe2025group3/issues/308), [#309](https://github.com/bounswe/bounswe2025group3/issues/310)) to completion with assignees.
+
+### Significant issues
+
+### Code-related
+
+* [#261 – Test Fix Backend Waste Tests](https://github.com/bounswe/bounswe2025group3/issues/261)
+  Fixed `NoReverseMatch` issues by aligning waste API URL names with DRF routes and restored all tests in `apps/waste/tests/test_api.py`.
+
+* [#307 – Research Supabase Storage implementation research](https://github.com/bounswe/bounswe2025group3/issues/307)
+  Evaluated Supabase Storage concepts, SDKs, and access patterns; defined the architecture that was then implemented in the backend.
+
+* [#310 – Feature Create Supabase storage buckets and define image folder structure](https://github.com/bounswe/bounswe2025group3/issues/310)
+  Verified bucket/folder structure and confirmed public URLs using the new Supabase Storage implementation from PR [#312](https://github.com/bounswe/bounswe2025group3/pull/318).
+
+* [#314 – Feature Add and update environment template for Supabase integration](https://github.com/bounswe/bounswe2025group3/issues/314)
+  Specified required env variables and their usage for Django + Supabase configuration.
+
+* [#260 – Test Authentication tests.](https://github.com/bounswe/bounswe2025group3/issues/260)
+  Opened and scoped the authentication testing task, coordinated with the assignee, and ensured the suite was fixed and passing.
+
+### Non-code-related
+
+* [#187 – Docs Roadmap revision](https://github.com/bounswe/bounswe2025group3/issues/187)
+  Updated roadmap with milestone/client meeting dates and documented GitHub roadmap performance issues.
+
+* [#249 – Docs Lab 5 Report](https://github.com/bounswe/bounswe2025group3/issues/249)
+  Created and tracked the Lab 5 report task until it was written, added to the wiki, and submitted.
+
+* [#308 – Research Look for possible image storage services](https://github.com/bounswe/bounswe2025group3/issues/308)
+  Defined comparison criteria, reviewed the resulting table, and closed the issue after agreeing on Supabase as the best fit.
+
+* [#309 – Connect Backend to Supabase Using API Keys](https://github.com/bounswe/bounswe2025group3/issues/309)]()
+  Opened and detailed requirements for secure Supabase key usage on the backend, then reviewed the implementation/docs in PR [#317](https://github.com/bounswe/bounswe2025group3/pull/317).
+
+* [#319 – New Deployment](https://github.com/bounswe/bounswe2025group3/issues/319)
+  Coordinated merging the latest backend work and preparing for deployment together with PR [#318](https://github.com/bounswe/bounswe2025group3/pull/318).
+
+
+### Pull requests
+
+#### Created
+
+* [#263 – issue260:tests-fixed](https://github.com/bounswe/bounswe2025group3/pull/263)
+  Fixed waste API tests and URL reverses, resolving issue [#261](https://github.com/bounswe/bounswe2025group3/issues/263).
+
+* [#312 – add supabase api implementation for storage](https://github.com/bounswe/bounswe2025group3/pull/312)
+  Implemented Supabase connection with API keys and storage API usage as described in issue [#307](https://github.com/bounswe/bounswe2025group3/issues/307) and partially addressing [#310](https://github.com/bounswe/bounswe2025group3/issues/310).
+
+* [#316 – added production level keys' template](https://github.com/bounswe/bounswe2025group3/pull/316)
+  Added required env variables and descriptions for Supabase/Django configuration, completing issue [#314](https://github.com/bounswe/bounswe2025group3/issues/314).
+
+* [#318 – Dev branch](https://github.com/bounswe/bounswe2025group3/pull/318)
+  Merged `dev-branch` into `main` so the latest backend changes (including PRs [#312](https://github.com/bounswe/bounswe2025group3/pull/312) and [#316](https://github.com/bounswe/bounswe2025group3/pull/318)) are ready for deployment (issue [#319](https://github.com/bounswe/bounswe2025group3/issues/319)).
+
+#### Reviewed / coordinated
+
+* [#317 – Supabase API key docs](https://github.com/bounswe/bounswe2025group3/pull/318) – Reviewed documentation/implementation for issue [#309](https://github.com/bounswe/bounswe2025group3/issues/309).
+* PRs linked to issues [#249](https://github.com/bounswe/bounswe2025group3/issues/249), [#260](https://github.com/bounswe/bounswe2025group3/issues/260), and [#308](https://github.com/bounswe/bounswe2025group3/issues/308) – Followed up with comments and closure once acceptance criteria were met.
+
+
+### Additional information
+
+* Supabase-related work combined research, architecture decisions, and implementation, and is now the basis for our image storage strategy.
+* Several issues were intentionally opened by me (e.g. [[#308](https://github.com/bounswe/bounswe2025group3/issues/308), [#309](https://github.com/bounswe/bounswe2025group3/issues/309)](), [#260](https://github.com/bounswe/bounswe2025group3/issues/260)](), [#249](https://github.com/bounswe/bounswe2025group3/issues/249) to formalise work, ensure visibility, and keep standards consistent across the team.
