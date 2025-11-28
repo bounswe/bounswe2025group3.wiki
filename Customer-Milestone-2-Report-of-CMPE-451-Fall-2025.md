@@ -71,19 +71,32 @@ Utilized Standards (see section below)
 
 ## 10. Testing
 
-In order to ensure that our users do not experience any unintended behaviour, we had our own policy as the developers. Inspired by the test driven development policy, although not directly implemented, backend team ensured that each Django application had a tests folder, filled with unit tests. For each **active app**, one can see the test files under backend/apps/<app-name>/tests folder in our repo. Additionally, our frontend team created a tests folder under frontentd/src/. 
+In order to ensure that our users do not experience any unintended behaviour, we had our own policy as the developers. Inspired by the test driven development policy, although not directly implemented, backend team ensured that each Django application had a tests folder, filled with **unit tests**. For each _active app_, one can see the test files under backend/apps/<app-name>/tests folder in our repo. Additionally, our frontend team created a tests folder under frontentd/src/. 
 
 We actively checked the test coverage rate of our system. Currently, the coverage rate is %68. Out of 50+ tests, we have 2 failed tests, on which we are working to fix. 
 
 An example test file is shown below: <br/>
 <img width="915" height="759" alt="Screenshot 2025-11-28 at 11 12 50" src="https://github.com/user-attachments/assets/1a1f7086-2616-4b8b-8aa4-684d35b74576" />
 
-While writing our tests, we focused on the features that tend to have logical bugs or that can be repeatedly used so that the functionality is threatened. An instance for that is the participation feature of events, displayed above. We thought that the user can repeatedly press the participate button in a short span of time and we needed to make sure it is still functional in this situations. Our backend and frontend tests ensured that participation count remains valid in this situations, while also the user experience is not affected negatively, due to the rapid requests. 
+While writing and running our unit tests, we focused on the features that tend to have logical bugs or that can be repeatedly used so that the functionality is threatened. An instance for that is the participation feature of events, displayed above. We thought that the user can repeatedly press the participate button in a short span of time and we needed to make sure it is still functional in this situations. Our backend and frontend tests ensured that participation count remains valid in this situations, while also the user experience is not affected negatively, due to the rapid requests. 
+
+
+Unit tests were not the only type of tests we used during the development. Utilizing Postman and its collection features, we make sure that specific workflows work as intended, forming our **integration tests**. Especially features that trigger different components of the system, such as notification upon an event creation in the same city, were tested in this way. The example workflow for this case:
+* login&authorize -> create event 
+* register -> login&authorize -> get notifications -> read notifications <br/>
+
+
+Thus, we use integration tests to ensure that our components, including different API endpoints and database tables, work coherently. Since they may include many various Django applications, we thought that integration tests should be done without an automated code. We also decided on the workflows to be tried, so that we can re-run the tests and see the same results. 
+
+Although Postman allowed us to examine our service and database functionalities, the design and frontend should have been tested at work, as well. To do this, we make use of **E2E tests**, which cover all the features on the fly. We asked for help from our friends, to act as a test-user and try the website and mobile application. Other than that, we tried our own scenarios, to check they really work as planned. <br/>
+In this test type, we focused on the overall functionality together. For example, we tried to log in, create a goal, waste a related goal, respectively. We aimed to test, whether the website is accurate, as always. However, the most important part of E2E test was to see if our system runs fast enough in action. If logging a new waste takes more than 3 seconds, it would be a failure, due to its affect on possible users. 
+
+Our frontend team also worked really hard to be certain on design aspect of the project. They made sure that the **user interface** is usable with ease and is bug-free. They made sure that pages are readable, colours and texts are visible. They specifically looked for cases, where the pages might be disrupted. For example they created many events and checked whether it is a problem for the user interface. They sent notifications to see if the user experience is affected by multiple notifications showing up in the right corner. 
+
 
 In addition to coherent flow of the usage, we took measures to handle security. For instance, user/tests/test_models ensures that there can not be two users with same usernames existing at the same time. We also check for strong password, as well. 
 
 Another factor we had our mind was to keep our community friendly and respectful to each other. For this purposes, we developed a blacklist mechanism (still on testing stage, not implemented for the whole application), where we validate the input from users according to the blacklist. 
-
 
 
 # Individual Contributions
