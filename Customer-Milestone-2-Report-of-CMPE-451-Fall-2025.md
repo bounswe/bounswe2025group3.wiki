@@ -617,14 +617,9 @@ Developed various test cases for API-related functions, contexts, and services i
 * [#307 – Research Supabase Storage implementation research](https://github.com/bounswe/bounswe2025group3/issues/307)
   Evaluated Supabase Storage concepts, SDKs, and access patterns; defined the architecture that was then implemented in the backend.
 
-* [#310 – Feature Create Supabase storage buckets and define image folder structure](https://github.com/bounswe/bounswe2025group3/issues/310)
-  Verified bucket/folder structure and confirmed public URLs using the new Supabase Storage implementation from PR [#312](https://github.com/bounswe/bounswe2025group3/pull/318).
-
 * [#314 – Feature Add and update environment template for Supabase integration](https://github.com/bounswe/bounswe2025group3/issues/314)
   Specified required env variables and their usage for Django + Supabase configuration.
 
-* [#260 – Test Authentication tests.](https://github.com/bounswe/bounswe2025group3/issues/260)
-  Opened and scoped the authentication testing task, coordinated with the assignee, and ensured the suite was fixed and passing.
 
 ### Non-code-related
 
@@ -636,12 +631,6 @@ Developed various test cases for API-related functions, contexts, and services i
 
 * [#308 – Research Look for possible image storage services](https://github.com/bounswe/bounswe2025group3/issues/308)
   Defined comparison criteria, reviewed the resulting table, and closed the issue after agreeing on Supabase as the best fit.
-
-* [#309 – Connect Backend to Supabase Using API Keys](https://github.com/bounswe/bounswe2025group3/issues/309)]()
-  Opened and detailed requirements for secure Supabase key usage on the backend, then reviewed the implementation/docs in PR [#317](https://github.com/bounswe/bounswe2025group3/pull/317).
-
-* [#319 – New Deployment](https://github.com/bounswe/bounswe2025group3/issues/319)
-  Coordinated merging the latest backend work and preparing for deployment together with PR [#318](https://github.com/bounswe/bounswe2025group3/pull/318).
 
 
 ### Pull requests
