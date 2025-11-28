@@ -46,7 +46,6 @@ Not Done → ❌
 | Milestone review                              |   🔶     |
 | Individual contributions                      |    🔶    |
 | Pre-release of software                       |   ✅    |
-| Milestone report                              |     🔶  |
 | Customer feedback summary                     |     ✅   |
 | Evaluation of deliverables                    |     ✅   |
 | Evaluation of tools and processes             |     ✅   |
