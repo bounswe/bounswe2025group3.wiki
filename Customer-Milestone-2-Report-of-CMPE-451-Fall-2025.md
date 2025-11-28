@@ -1,13 +1,3 @@
-The report outline should be as follows:
-
-A summary of the customer [feedback](https://moodle.bogazici.edu.tr/mod/page/view.php?id=1022535) and reflections
-
-List and status of all the project deliverables
-
-Evaluation of the status of deliverables and its impact on your project plan (reflection)
-
-Evaluation of tools and processes you have used to manage your team project
-
 ## 1. Summary of Customer Feedback and Reflections
 
 We showcased our project's previous release in the Demo 1 and got our feedbacks both verbally and written. Here is the summary of the feedback:
@@ -36,6 +26,38 @@ We tried to use our project roadmap more regularly.
 * #### Demo showcase could be more cohesive
 We tried to come up with more linked scenarios. For instance, once the event notification comes, the demo continues with mobile team showing the events feature.
 
+
+## 2. List and status of all the project deliverables
+
+Done → ✅
+
+Almost Done → 🔶
+
+In Progress → 🔄
+
+Not Done → ❌
+
+### Project Deliverables – Status Table
+
+| Deliverable                                   | Status |
+|-----------------------------------------------|--------|
+| Weekly reports                                |    ✅  |
+| Meeting notes                                 |   ✅    |
+| Milestone review                              |   🔶     |
+| Individual contributions                      |    🔶    |
+| Pre-release of software                       |   ✅    |
+| Milestone report                              |     🔶  |
+| Customer feedback summary                     |     ✅   |
+| Evaluation of deliverables                    |     ✅   |
+| Evaluation of tools and processes             |     ✅   |
+| Requirements addressed in this milestone      |   ✅     |
+| Planning and team process                     |     ✅   |
+| Utilized standards                            |    ✅    |
+| UX design                                      |     ✅   |
+| Testing                                       |   ✅     |
+
+
+## 3. Evaluation of the status of deliverables and its impact on your project plan (reflection)
 
 ## 4. Evaluation of Tools and Processes
 We have used GitHub as the main platform for both communication and version control of code base. Additionally, we created a WhatsApp group at the beginning of the semester, to keep in touch with each other more easily. At the implementation stage, we created seperate WhatsApp groups for web, mobile and backend teams. We set meetings on Google Meet. 
