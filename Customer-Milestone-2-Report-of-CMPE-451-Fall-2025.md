@@ -304,7 +304,8 @@ Beyond the tasks listed above, I coordinated closely with Ahmet throughout the i
 
 I was mainly responsible for the development of the frontend web application. Also, I was responsible for attending/ contributing to the discussions about planning, and preparing the related documentation.
 
-### Main contributions
+### Main contributions
+
 I added the events system to the frontend. Previously in Milestone 1, the backend for events was not done so we were showing mock data. After the backend team implemented the proper API, I integrated it to the frontend, covering all functionalities as getting creating, participating, liking events. I also implemented the notification system which was used to notify a user when a nearby event is created. After we discussed with the backend team we concluded that we should include a polling mechanism at the client side by using the API that the backend implemented. I integrated the notification system by both using the proper API with adding a polling system at the frontend. Lastly, I implemented the dropdown City/Country input selection. In the Milestone 1, we got feedback that the City and Country should not be inputted as raw text field therefore we changed it to a dropdown menu.
 
 ### Significant issues
