@@ -1,0 +1,2 @@
+- Participated to Milestone 2 Customer Presentation.
+- Completed the '5. Requirements Addressed in This Milestone' parts of Milestone Report. [issue #333](https://github.com/bounswe/bounswe2025group3/issues/333) [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
