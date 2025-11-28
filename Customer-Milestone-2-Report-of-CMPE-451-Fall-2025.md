@@ -327,12 +327,11 @@ I was responsible for the **frontend implementation of the Personal Statistics m
     * [#294](https://github.com/bounswe/bounswe2025group3/pull/294) (Frontend Unit Tests): Added tests for multiple components.
 * **Reviewed:**
     * [#299](https://github.com/bounswe/bounswe2025group3/pull/299) (Login Checking): Reviewed authentication state logic.
-* **Conflicts:** No major conflicts were encountered as I worked on distinct feature branches (`feature/personal-stats`, `frontend_unit_tests`) and synced regularly with the `dev` branch. But * In **PR #293**, a configuration conflict arose regarding the `apiUrl` definition. Due to a missing local `.env` file in my environment, a hardcoded fallback URL (`http://127.0.0.1:8000`) was introduced which conflicted with the project's standard configuration. This was identified during the review process, and the reviewer pushed a fix commit (`8569822`) to ensure the API URL was correctly resolved from environment variables before merging.
+* **Conflicts:** No major conflicts were encountered as I worked on distinct feature branches (`feature/personal-stats`, `frontend_unit_tests`) and synced regularly with the `dev` branch. But, In **PR #293**, a configuration conflict arose regarding the `apiUrl` definition. Due to a missing local `.env` file in my environment, a hardcoded fallback URL (`http://127.0.0.1:8000`) was introduced which conflicted with the project's standard configuration. This was identified during the review process, and the reviewer pushed a fix commit (`8569822`) to ensure the API URL was correctly resolved from environment variables before merging.
 
 ### Additional information
-
-    - I was active in all team and lab discussions about requirements, W3C standards (WCAG, i18n), demo planning, and feature details (like color modes etc.).
-    - I was active in the **W3C standards design decisions**, ensuring our graphs and color choices in the Personal Stats page were accessible (high contrast support). I also fixed some language translation issues.
+- I was active in all team and lab discussions about requirements, W3C standards (WCAG, i18n), demo planning, and feature details (like color modes etc.).
+- I was active in the **W3C standards design decisions**, ensuring our graphs and color choices in the Personal Stats page were accessible (high contrast support). I also fixed some language translation issues.
 
 ---
 ## Barathan Aslan
