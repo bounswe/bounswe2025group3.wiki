@@ -261,7 +261,41 @@ Another factor we had our mind was to keep our community friendly and respectful
 
 
 # Individual Contributions
+---
+## Selman Akman
 
+### Responsibilities
+I was responsible for the **frontend implementation of the Personal Statistics module**, ensuring data visualization through charts and gamification elements like badges. My role also included enhancing the application's **internationalization (i18n)** infrastructure to support dynamic content translation. Additionally, I took charge of **frontend unit testing** to ensure component reliability and contributed significantly to **project documentation**, including the Milestone Report and Testing Strategy.
+
+### Main contributions
+* **Personal Stats Feature:** I designed and implemented the "Personal Stats" page, integrating `Recharts` to visualize user activity (weekly trends, category breakdowns). I also implemented the frontend logic for the **Badge System** and the **Eco-Forest** visualization.
+* **Internationalization (i18n) Enhancement:** I refactored the existing i18n implementation to support dynamic data translation (e.g., backend categories, chart labels) and added missing translations for the WasteLog, Events, and Auth pages.
+* **Unit Testing:** I wrote comprehensive unit tests for key frontend components (`Header`, `InfoBox`, `BlogPage`, `TermsPage`, `Auth Pages`), significantly increasing our frontend test coverage.
+* **Documentation & Planning:** I prepared the "Milestone 2 Demo Plan," defining user personas and scenarios. I also co-authored the "Testing Strategy" report and the "Milestone 2 Report."
+
+### Significant issues
+
+#### Code-related
+1.  **[#287 Adding Personal Stats to Frontend](https://github.com/bounswe/bounswe2025group3/issues/287):** Implemented the full Personal Stats dashboard, including API integration for fetching user scores, logs, and calculating badge eligibility on the client side.
+2.  **[#297 Update Personal Stats dashboard and enhance i18n](https://github.com/bounswe/bounswe2025group3/issues/297):** Refactored the Stats page to support date filtering (Daily/Weekly) and improved the i18n system to handle dynamic backend data translation for waste categories.
+3.  **[#298 Frontend-Web Unit Tests](https://github.com/bounswe/bounswe2025group3/issues/298):** Created test suites for `Header`, `ForgotPassword`, `ResetPassword`, and `GithubCallback` components, ensuring robust navigation and authentication flows.
+
+#### Non-code-related
+1.  **[#244 Milestone Report Preparation](https://github.com/bounswe/bounswe2025group3/issues/244):** Structured and drafted sections of the Customer Milestone 2 report, ensuring all deliverables and requirements were accurately documented.
+2.  **[#251 Testing Strategy Report](https://github.com/bounswe/bounswe2025group3/issues/251):** Collaborated to define the testing strategy, analyzing current coverage and setting goals for unit and integration testing.
+3.  **[Lab 7 Demo Plan](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation):** Defined the "User Personas" (New User vs. Active User) and detailed the "Functional Walkthrough" scenarios for the demo presentation.
+
+### Pull requests that you have created, merged, or reviewed
+* **Created:**
+    * [#293](https://github.com/bounswe/bounswe2025group3/pull/293) (Personal Stats & i18n): Implemented the stats page and language enhancements.
+    * [#294](https://github.com/bounswe/bounswe2025group3/pull/294) (Frontend Unit Tests): Added tests for multiple components.
+* **Reviewed:**
+    * [#299](https://github.com/bounswe/bounswe2025group3/pull/299) (Login Checking): Reviewed authentication state logic.
+* **Conflicts:** No major conflicts were encountered as I worked on distinct feature branches (`feature/personal-stats`, `frontend_unit_tests`) and synced regularly with the `dev` branch.
+
+### Additional information
+I actively participated in the **W3C standards discussion**, ensuring our graphs and color choices in the Personal Stats page were accessible (high contrast support). I also helped coordinate the **Demo Rehearsal**, ensuring the transition between the Web and Mobile parts of the presentation was smooth.
+---
 ## Barathan Aslan
 
 ### Responsibilities
