@@ -51,6 +51,58 @@ The requirements addressed in this milestone
 
 Provide progress according to requirements: being either not started, in progress, or completed (completed means all of the following: the feature is implemented, tested, documented, and deployed).
 
+## 6. Requirements Addressed in This Milestone
+
+This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclusivity**. Below is the detailed status of the requirements, covering features completed in Milestone 1, new features in Milestone 2, and those remaining for the final release.
+
+**Legend:**
+* ✅ **Completed:** Implemented, tested, and deployed.
+* 🔄 **In Progress:** Started but not yet fully deployed or requires refinement.
+* ❌ **Not Started:** Scheduled for the next milestone.
+
+### 1. Personal Statistics & Data Visualization
+
+* **1.6.2 Data Visualization Requirements**
+    * ✅ **1.6.2.1 Impact View:** Implemented a "Personal Stats" page that aggregates user data.
+    * ✅ **1.6.2.2 Progress Reports (Charts):**
+        * **Bar Chart:** Displays "Weekly Activity Trend" showing points earned vs. items logged over time (Daily/Weekly/Monthly/Yearly filtering implemented).
+        * **Pie Chart:** Displays "Impact Breakdown" showing the distribution of waste types (e.g., Plastic vs. Paper).
+* **1.6.3 Achievements and Rewards Requirements**
+    * ✅ **1.6.3.3 Eco-Forest:** Implemented a visual representation where users earn virtual trees based on their total score (1 Tree = 500 Points).
+    * ✅ **1.6.3.7 Score-Based Rewards:** Implemented logic to calculate user "Tiers" (e.g., Eco Explorer, Planet Guardian) based on total points.
+    * ✅ **1.6.3.9 Badge System:** Implemented the backend and frontend logic for badges such as "Green Starter" (First Log), "Plastic Buster" (10kg Plastic), and "Sustainability Streak".
+
+### 2. Events Management System
+* ✅ **1.8.1 Event Creation:**
+    * Backend: Endpoints created for posting events with title, description, date, and location.
+    * Frontend/Mobile: Forms implemented for users to create events.
+    * Media: **Image Upload** feature integrated using Supabase for event photos.
+* ✅ **1.8.2 Event Display:**
+    * List view created to show upcoming and active events.
+    * Details page implemented showing participants, location, and description.
+* ✅ **1.8.3 Event Interaction:**
+    * "Participate" button implemented to track attendees.
+    * "Like" functionality added for community engagement.
+* ✅ **1.8.4 Event Notification:**
+    * Implemented a system where users receive notifications for new events created in their specific city.
+
+### 3. Accessibility & Internationalization (W3C Standards)
+* ✅ **2.5.4 Internationalization (i18n):**
+    * Full support for **English (en)** and **Turkish (tr)** added to both Web and Mobile platforms.
+    * All hardcoded strings extracted to JSON resource files.
+* ✅ **2.5.3 Inclusive Design:**
+    * **Color Modes:** Implemented a "High Contrast / Blue" theme alongside the standard "Green" theme to support users with color vision deficiencies.
+
+### 4. Core Feature Enhancements (Mobile & Web)
+* ✅ **1.2.1 Waste Logging (Photo Upload):** Users can now attach photos to their waste logs on the Mobile App, fulfilling the feedback to make logging a "memory-making" experience.
+
+### 5. Previous Milestone (M1) Status Update
+* ✅ **1.1 User & Account Management:** Registration, Login, Profile display, and Terms & Conditions consent are fully operational.
+* ✅ **1.2 Waste Tracking:** Core logging and scoring logic established.
+* ✅ **1.3 Goal Management:** Setting and tracking personal goals is functional.
+* ✅ **1.6.1 Leaderboard:** Global leaderboard is active and deployed.
+* ✅ **1.4 Tips and Recommendations:** Homepage blog/tips section is active.
+
 ## 7. Planning and Team Process
 
 ### Summary of Project Progress (Milestone 1 to Milestone 2)
