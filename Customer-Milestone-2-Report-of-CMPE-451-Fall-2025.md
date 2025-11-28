@@ -542,7 +542,7 @@ I was primarily responsible for UX/UI and feature design. I handled the event cr
 #### Non-Code Related
 1. [Demo 2 Functionality Discussion](https://github.com/bounswe/bounswe2025group3/issues/291)  
 2. [Report on Deliverable Status](https://github.com/bounswe/bounswe2025group3/issues/283)  
-3. [Feature] (https://github.com/bounswe/bounswe2025group3/issues/225)
+3. [Feature](https://github.com/bounswe/bounswe2025group3/issues/225)
 
 ### Pull Requests Created, Merged, or Reviewed
 
