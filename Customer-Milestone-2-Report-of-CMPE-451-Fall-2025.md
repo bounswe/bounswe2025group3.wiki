@@ -73,6 +73,42 @@ Testing (see section below)
 
 # Individual Contributions
 
+## Barathan Aslan
+
+### Responsibilities
+
+I was mainly responsible for the development and enhancement of the mobile application. My work focused on implementing new features, setting up the Docker build pipeline for APK generation, writing unit tests for mobile components, and contributing to general documentation tasks on GitHub.
+
+### Main contributions
+
+I implemented the photo upload functionality for waste logging, enabling users to attach images when logging their waste items. This feature aimed to create a more interactive and personalized experience on the mobile app. I also created a Dockerfile for the mobile application that allows building the APK with the backend running locally, streamlining the development and testing workflow for the team. Additionally, I wrote comprehensive unit tests for various UI components of the mobile app to ensure code reliability and maintainability.
+
+### Significant issues
+
+#### Code Related
+
+- [#284 Adding Dockerfile for Mobile Enabling APK Build](https://github.com/bounswe/bounswe2025group3/issues/284)
+- [#324 Photo Upload for Waste Logging](https://github.com/bounswe/bounswe2025group3/issues/324)
+- [#259 Unit Tests for UI Components](https://github.com/bounswe/bounswe2025group3/issues/259)
+
+#### Non-code-related
+
+- [#255 UI Components - Mobile, Unit Test Coverage Document Creation](https://github.com/bounswe/bounswe2025group3/issues/255)
+- [#247 Lab 5 Lessons Learned Documentation](https://github.com/bounswe/bounswe2025group3/issues/247)
+- [#282 Branch Cleaning and Repo Organization](https://github.com/bounswe/bounswe2025group3/issues/282)
+
+### Pull requests that you have created, merged, or reviewed
+
+- [#332](https://github.com/bounswe/bounswe2025group3/pull/332)
+- [#331](https://github.com/bounswe/bounswe2025group3/pull/331)
+- [#330](https://github.com/bounswe/bounswe2025group3/pull/330)
+- [#327](https://github.com/bounswe/bounswe2025group3/pull/327)
+- [#288](https://github.com/bounswe/bounswe2025group3/pull/288)
+
+### Additional information
+
+Beyond the tasks listed above, I coordinated closely with Ahmet throughout the implementation of the mobile app as part of the mobile team. I also participated in discussions with the backend and frontend teams to ensure compatibility and harmony across the project.
+
 ## Berke Kartal
 
 ### Responsibilities
