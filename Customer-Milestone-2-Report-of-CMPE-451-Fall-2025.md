@@ -190,9 +190,8 @@ Utilized Standards (see section below)
 
 ## 8. UX Design
 
-
 ### 8.1 Use Case
-Veli, 27 years old, living in Ankara, who do not know English and want to keep track of his recycled items, while also keen on attending sustainability events comes to home after a busy work day.
+Veli, 27 years old, living in Ankara, who does not know English and wants to keep track of his recycled items, while also being keen on attending sustainability events; comes to home after a busy work day.
 
 * Veli opens the website and surfs through the home page. Switches language to TR.
 * He reads facts about sustainability. He likes what he saw and decides to go on.
@@ -200,15 +199,18 @@ Veli, 27 years old, living in Ankara, who do not know English and want to keep t
 * He thinks the light mode is eye-straining after all the hours on PC. He switches to the dark mode.
 * He navigates to see waste log part. He logs the batteries he logged this morning, and uploads the photo.
 * After logging, he wonders how this affected his performance. He checks his performance graph on daily-basis and also sees his newly earned badges.
-* He receives a notification saying that an event is created in Ankara. He navigates to events page. He is interested in this event and hits the participation button.
+* He receives a notification saying that an event is created in Ankara. He navigates to events page. He is interested in this event but he also wants to remain anonymous. He hits the participation button.
 
 ### 8.2 Analysis
 
 #### Accessibility
-Large buttons, high-contrast color schemes, and simple layouts help users with low vision or color blindness record waste without confusion. In the use case above, Veli used dark-theme, although he is not color blind, due to eye fatigue. People can navigate through the website only using keyboard, which can be helpful for people with limited motor abilities. 
+Large buttons, high-contrast color schemes, and simple layouts help users with low vision or color blindness record waste without confusion. In the use case above, Veli used dark-theme, although he is not color blind, due to eye fatigue. Additionally, people can navigate through the website only using keyboard, which can be helpful for people with limited motor abilities. 
 
 #### Inclusivity
-Icons and simple labels make the interface usable even for people with limited literacy. 
+Like Veli, people without English proficiency can choose between languages. Icons and simple labels make the interface usable even for people with limited literacy. We thought being able to upload a photo is also a plus in this aspect. Also, we have a mobile app so that people without a personal computer can easily access to Greener. 
+
+#### Ethical Considerations
+While Veli registers, he accepts a consent form to make sure that he is aware of the data usage of ours. Moreover, this app is not age limited and also we want our community to be respectful. Therefore, we introduced a blacklist mechanism to avoid abusive content (in test stage). Veli will not see any annoying content in our website. The events uses anonymization and optional participation, avoiding competitive stress for users who prefer a more private experience, like Veli. 
 
 ## 9. Testing
 
