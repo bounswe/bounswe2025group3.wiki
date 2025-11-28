@@ -483,6 +483,45 @@ Codewise, I implemented the badge system on the backend where a user can many di
 
 Addition to the tasks listed above, I tried my best on participating in discussions, taking notes in meetings and during demo presentation.
 
+## Mehmet Çağlar Kurt
+
+### Responsibilities
+I was primarily responsible for UX/UI and feature design. I handled the event creation mechanism with image drag-and-drop and developed the statistics page using a proper JavaScript–CSS environment. I also collaborated with the backend team to ensure that badges correctly corresponded to specific individuals. Additionally, I developed several unit tests for frontend components.
+
+### Main Contributions
+* Fixed the Supabase-related issues for the event creation mechanism with image drag-and-drop  
+* Added personal statistics to the frontend and resolved some `.env` file errors in collaboration with the frontend team  
+* Implemented a login check mechanism to ensure users are authenticated with correct keys to maintain system security  
+* Worked with the backend team on badge implementation to correctly calculate each user’s badges  
+* Presented Demo 2 together with Berkay and Nilsu  
+
+### Significant Issues
+
+#### Code-Related
+1. [Badges Backend Mechanism](https://github.com/bounswe/bounswe2025group3/issues/304), [Frontend Integration of Badges](https://github.com/bounswe/bounswe2025group3/issues/302)  
+2. [Resolving Backend–Frontend Incompatibilities](https://github.com/bounswe/bounswe2025group3/issues/300)  
+3. [Personal Stats in Frontend](https://github.com/bounswe/bounswe2025group3/issues/287)  
+4. [Frontend Unit Test Example](https://github.com/bounswe/bounswe2025group3/issues/256)  
+
+#### Non-Code Related
+1. [Demo 2 Functionality Discussion](https://github.com/bounswe/bounswe2025group3/issues/291)  
+2. [Report on Deliverable Status](https://github.com/bounswe/bounswe2025group3/issues/283)  
+
+### Pull Requests Created, Merged, or Reviewed
+
+**Created**
+* [Login Check Mechanism](https://github.com/bounswe/bounswe2025group3/pull/299)  
+* [Event Image Drag and Drop (committed later, not merged)](https://github.com/bounswe/bounswe2025group3/pull/301)
+
+**Merged**
+* [Badges Backend](https://github.com/bounswe/bounswe2025group3/pull/303)
+
+**Reviewed**
+* [Branch Management](https://github.com/bounswe/bounswe2025group3/pull/305)
+### Additional information
+
+Beyond the tasks mentioned above, I made a strong effort to engage in discussions, keep detailed notes during meetings, and support the demo presentation.
+
 ## Muhammet Berkay Keskin
 
 ### Responsibilities
