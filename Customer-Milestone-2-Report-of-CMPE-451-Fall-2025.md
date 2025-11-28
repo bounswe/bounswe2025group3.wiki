@@ -368,3 +368,24 @@ Codewise, I implemented the badge system on the backend where a user can many di
 ### Additional information
 
 Addition to the tasks listed above, I tried my best on participating in discussions, taking notes in meetings and during demo presentation.
+
+## Muhammet Berkay Keskin
+
+### Responsibilities
+
+I was primarily responsible for ensuring the stability and functionality of core backend features, particularly those involving asynchronous logic and cross-model interaction, such as the Notification System. I also maintained focus on Quality Assurance, including defining and implementing unittests for critical API endpoints, and contributing to requirements compliance checks.
+
+### Main contributions
+
+My most significant contribution during this milestone was the full implementation and debugging of the Event Notification System. This involved creating the necessary models and writing the robust Django Signal Handler logic to trigger notifications specifically when an event is created in a user’s city, ensuring the system scaled efficiently and was resilient to data inconsistencies (e.g., city name capitalization). I successfully implemented this fix after debugging several deployment and database-specific errors encountered in the testing phase. Furthermore, I focused heavily on Quality Assurance by implementing comprehensive unit and integration tests for the new Leaderboard API and validating the core Waste Log submission feature to guarantee data integrity across critical user paths.
+
+### Significant issues
+
+- [Leaderboard test](https://github.com/bounswe/bounswe2025group3/issues/257)
+- [Demo Plan](https://github.com/bounswe/bounswe2025group3/issues/289)
+- [Notification](https://github.com/bounswe/bounswe2025group3/issues/291)
+
+### Pull requests that you have created, merged, or reviewed
+
+- [Notification][https://github.com/bounswe/bounswe2025group3/pull/306)
+- [Waste Log](https://github.com/bounswe/bounswe2025group3/pull/262) (was not merged in this pr because of a conflict problem. We have added it [here](https://github.com/bounswe/bounswe2025group3/pull/264/commits))
