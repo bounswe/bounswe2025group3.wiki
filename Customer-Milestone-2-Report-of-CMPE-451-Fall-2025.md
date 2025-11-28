@@ -174,8 +174,9 @@ This milestone focused heavily on **Interactivity**, **Engagement**, and **Inclu
 ### 6. Pending / In Progress Requirements (For Milestone 3)
 * 🔄 **1.2.1.5 Location Tracking (Geolocation):** Currently, location is selected via dropdowns. Improvement is planned for the next phase to suggest nearby bins/events.
 * 🔄 **1.5.1.6 Team Challenges:** Basic challenges exist, but improvement is planned in competition logic.
+* 🔄 **2.5.5 Community Feedback/Reporting:** The "Blacklist" mechanism and full UI for users to report malicious content or suggest features is planned.
 * ❌ **1.1.3 / 1.1.4 Advanced Admin & Moderator Tools:** While backend permissions exist, dedicated dashboards for advanced moderation (banning, detailed report review) are scheduled for the final release.
-* ❌ **2.5.5 Community Feedback/Reporting:** The "Blacklist" mechanism and full UI for users to report malicious content or suggest features is planned.
+
 
 ## 6. Planning and Team Process
 
