@@ -201,11 +201,47 @@ Go to project plan [here:](https://github.com/orgs/bounswe/projects/124)
 
 ## 7. Utilized Standards 
 
-### Web Content Accessibility Guidelines (WCAG) 2.1 AA
+### 7.1. Completed Enhancements
+The following features have been successfully implemented or verified.
 
-### Internationalization (i18n) Standards
+#### **Web Content Accessibility Guidelines (WCAG) 2.1 AA**
+- **Keyboard Navigation:** Verified full support for keyboard-only navigation.
+- **Color Contrast:** Implemented a color-blind friendly theme to ensure sufficient contrast.
+- **Theme Switching:** Added a user interface option to switch between standard and accessible themes.
 
-### Activity Streams 2.0
+#### **Internationalization (i18n) Standards**
+- **Standard Tags:** Applied standard language tags (BCP 47) to the codebase.
+- **Translation:** Implemented a Turkish-English translation option for all static text elements.
+
+---
+
+### 7.2. Pending Actions (To Be Done)
+The following requirements are currently outstanding.
+
+#### **Web Content Accessibility Guidelines (WCAG) 2.1 AA**
+- [ ] **Text Alternatives:** Provide text alternatives (alt text, transcripts) for all non-text content.
+- [ ] **Scalable Text:** Ensure text can be resized (zoom) without loss of content or function.
+- [ ] **Consistent Navigation:** Review and ensure navigation patterns are predictable across the application.
+- [ ] **Assistive Technologies:** Verify full compatibility with screen readers and other assistive tools.
+
+#### **Activity Streams 2.0**
+- [ ] **Standardized Format:** Refactor data to represent user activities in the Activity Streams 2.0 JSON-LD format.
+- [ ] **Interoperability:** Enable data portability to allow import/export of activity data.
+- [ ] **Social Engagement:** Implement features for activity feeds, sharing, and reactions.
+
+#### **Internationalization (i18n) Standards**
+- [ ] **RTL Support:** Add support for Right-to-Left scripts (e.g., Arabic, Hebrew).
+- [ ] **Locale Formats:** Apply locale-appropriate formatting for dates, numbers, and currencies (dynamic based on selection).
+
+---
+
+### 7.3. Status Summary
+
+| Standard | Status | Notes |
+| :--- | :--- | :--- |
+| **WCAG 2.1 AA** | 🟡 **Partial** | Contrast and Navigation done. Text scaling and Alt text pending. |
+| **Activity Streams 2.0** | 🔴 **Pending** | Full implementation required. |
+| **i18n Standards** | 🟡 **Partial** | Static text translation done. Dynamic formatting pending. |
 
 
 ## 8. UX Design
