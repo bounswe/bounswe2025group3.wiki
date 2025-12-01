@@ -1,0 +1,3 @@
+- Created issues [#333](https://github.com/bounswe/bounswe2025group3/issues/333) and [#335](https://github.com/bounswe/bounswe2025group3/issues/335)
+- Wrote the parts 1 (Summary of Feedback & Reflection), 3 (Evaluation of the Status of Deliverables), 8 (UX Design) and 9 (Testing) of Milestone 2 Review. 
+- Hotfix the missing migrations for notifications. [Related commit](https://github.com/bounswe/bounswe2025group3/commit/2a5f0d0f4e81b3d840469a81497a58adc7892e38)
