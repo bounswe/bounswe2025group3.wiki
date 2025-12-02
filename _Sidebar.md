@@ -17,6 +17,8 @@
 - [Lab7](Lab7)
 - [Lab7 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7-Meeting-Notes)
 - [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- [Lab8](Lab8)
+- [Lab8 Meeting Notes]()
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 
 
