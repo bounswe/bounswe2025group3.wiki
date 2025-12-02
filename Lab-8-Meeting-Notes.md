@@ -24,7 +24,7 @@
 * Discuss and prepare report for currently covered requirements and planned requirements for the final milestone.
 * Discuss and prepare report for Acceptance Tests.
 * Discuss and prepare report for current compliance status, and our strategy for the final milestone.
-* Discuss and prepare report for Milestone 2 feedback.
+* Discuss and prepare report for user experience, what can be improved, feedback we got from Milestone 2 Presentation.
 
 ---
 
