@@ -1,4 +1,4 @@
-I created Created issues:
+I created issues:
 [here](https://github.com/bounswe/bounswe2025group3/issues/300),
 [here](https://github.com/bounswe/bounswe2025group3/issues/287)  and,
 [here](https://github.com/bounswe/bounswe2025group3/issues/283)  
