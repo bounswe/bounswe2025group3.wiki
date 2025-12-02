@@ -7,7 +7,8 @@
 
 
 ### Berke Kartal
-
+- Created and completed [#336](https://github.com/bounswe/bounswe2025group3/issues/336)
+- Filled section "1. Revisit Requirements & Implementation Plan" of [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 
 ### Caglar Kurt
 I created issues for lab 8 partition of parts [here](https://github.com/bounswe/bounswe2025group3/issues/337) and general page for lab 8 revision [here](https://github.com/bounswe/bounswe2025group3/issues/339) and completed the issue Nilsu created [here](https://github.com/bounswe/bounswe2025group3/issues/340)
