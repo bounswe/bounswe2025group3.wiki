@@ -1,13 +1,32 @@
-## Revisit Requirements: Assess your current status, which requirements will you cover for final delivery? What is your plan to address any requirements that are not yet fully implemented?
+# Lab 8: Requirements Review & Acceptance Planning
 
-## Acceptance Test Planning: How will you plan and structure your acceptance tests? What acceptance criteria will you use to validate that you are building "the right thing" from a stakeholder/user perspective?
+## 1. Revisit Requirements & Implementation Plan
 
-## Current Compliance Status: What is your current compliance status for each standard? What is your plan to address any compliance gaps? How will you ensure full compliance before final delivery?
 
-## User Experience Assessment: What [feedback](https://moodle.bogazici.edu.tr/mod/page/view.php?id=1022535) have you received from users or stakeholders about the user experience? What UX improvements are needed, and what are your UX goals for final delivery?
+## 2. Acceptance Test Planning
 
-### User Experience Assessment
-During our latest demo, we received focused UX feedback highlighting the small but meaningful improvements needed before the final milestone. The following summarizes the feedback and the corresponding UX improvements planned or implemented.
+For the final delivery, we are changing our focus. Instead of just checking "Does the code work?", we want to answer "Is this useful for the user?". We will use **User Acceptance Testing (UAT)** to verify that our project meets the needs of our users and the feedback from our instructor.
+
+### 2.1. Test Strategy
+
+We will divide our testing into two main parts:
+
+* **Phase 1: Technical Checks (Internal QA):**
+    * **What we will do:** We will run our Unit Tests and Integration Tests.
+    * **Goal:** We want to be sure that the system calculates points correctly and there are no application crashes.
+* **Phase 2: User Scenarios (Manual Testing):**
+    * **What we will do:** We will act like the user personas we defined (e.g., "Taha, the Visual Chronicler"). We will try to use the app from start to finish.
+    * **Goal:** We want to see if the user experience is smooth and if the new features (like pop-ups) work as intended.
+
+### 2.2. Acceptance Criteria
+
+
+## 3. Current Compliance Status
+
+
+## 4. User Experience Assessment
+
+
 Key UX Feedback & Planned Improvements
 -  Stats Page Improvements
 The stats graph feels crowded.
