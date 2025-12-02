@@ -16,6 +16,8 @@
 
 
 ### Mehmet Emin Atak
+* Created the issue [#338](https://github.com/bounswe/bounswe2025group3/issues/338)
+* Wrote the Acceptance Planning part with Selman Akman. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 
 
 ### Mustafa Taha Söylemez
