@@ -72,7 +72,7 @@ According to our feedbacks and W3C standarts:
 ### 3.2. Activity Streams 2.0 – RELEVANT:
 * We used event system to create a social engagement amongst users. We can add informations like specific district, specific time duration and photo that have information abut that event.
 
-### 3.3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
+### 3.3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
 * We do not use web of things
 
 ### 3.4. Internationalization (i18n) Standards – RELEVANT
