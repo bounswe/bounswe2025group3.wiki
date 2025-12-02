@@ -1,7 +1,7 @@
 # Lab 8 Report:
 
 ### Ahmet Okta
-Created relevant [Issue](https://github.com/bounswe/bounswe2025group3/issues/341), and wrote [Lab 8 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-8-Meeting-Notes)
+* Created relevant issue [#341](https://github.com/bounswe/bounswe2025group3/issues/341), and wrote [Lab 8 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-8-Meeting-Notes)
 
 ### Barathan Aslan
 
