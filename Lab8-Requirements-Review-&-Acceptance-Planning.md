@@ -107,13 +107,13 @@ The information presented is:
 According to our feedbacks and W3C standards:
 
 ### 3.1. Web Content Accessibility Guidelines (WCAG) 2.1 AA – RELEVANT: 
-* We received feedbacks about our stats page and decided to arrange stats page like user will be able to see stats per category and display graphs part' according to the categories. Also we need to add subcategories to the categories like different types of paper wastes and battery wastes.
+* We received feedbacks about our stats page and decided to arrange stats page like user will be able to see their stats per category and display graphs part' according to the categories. Also we need to add subcategories to the categories like different types of paper wastes and battery wastes.
 * We will add immediate notifications when a specific badge is earned and also we want to add a page like including all badges when it is earned it will be displayed brightly.
 * Tree idea will be integrated with the dashboard page so it can be seen by user directly when logged in maybe another units may be used.
-* Also we need to provide users with information that showing them what their logs correspond to. We used tree idea here but new ideas can be implemented. For example a page like showing facts ( 1 can correspond to x CO2 emission y carbon footprint z water footprint)
+* Also we need to provide users with information that showing them what their logs correspond to. We used tree idea here but new ideas can be implemented. For example a page like showing facts ( 1 metal can correspond to x CO2 emission y carbon footprint z water footprint)
 
 ### 3.2. Activity Streams 2.0 – RELEVANT:
-* We used event system to create a social engagement amongst users. We can add informations like specific district, specific time duration and photo that have information abut that event.
+* We used event system to create a social engagement amongst users. We can add informations like specific district, specific time duration and photo that have information about that event.
 
 ### 3.3. Web of Things (WoT) Thing Description – RELEVANT WHERE APPLICABLE
 * We do not use web of things
