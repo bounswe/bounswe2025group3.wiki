@@ -10,7 +10,9 @@
 
 
 ### Caglar Kurt
+I created issues for lab 8 partition of parts [here](https://github.com/bounswe/bounswe2025group3/issues/337) and general page for lab 8 revision [here](https://github.com/bounswe/bounswe2025group3/issues/339) and completed the issue Nilsu created [here](https://github.com/bounswe/bounswe2025group3/issues/340)
 
+I updated this page' current compliance status part [here page](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 
 ### Muhammet Berkay Keskin
 
@@ -18,7 +20,7 @@
 ### Mehmet Emin Atak
 * Created the issue [#338](https://github.com/bounswe/bounswe2025group3/issues/338)
 * Wrote the Acceptance Planning part with Selman Akman. [Related page](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
-* Participated to discussions around UX assessment and requirements
+
 
 ### Mustafa Taha Söylemez
 
