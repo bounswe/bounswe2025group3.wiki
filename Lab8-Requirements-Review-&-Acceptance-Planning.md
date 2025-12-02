@@ -24,31 +24,37 @@ Action: Add a tree count or small forest visualization directly on the dashboard
 -  Score Formatting
 Scores are hard to read.
 Action: Format large numbers using commas (e.g., 100,456).
-Event System Improvements
+
+
+### Event System Improvements
 Users want richer and more informative event details.
-Add when (timestamp)
-Add where with district (ilçe)
-Add duration (“for how long”)
-Add equipment needed field
+ Add when (timestamp)
+ Add where with district (ilçe)
+ Add duration (“for how long”)
+ Add equipment needed field
 These details make events more useful and realistic.
-Mobile UX Feedback
+
+
+### Mobile UX Feedback
 When traveling, users want to see options available in their current active area.
 Action: Use location-based filtering to show:
 Nearby recycle bins
 Local events
 Nearby sustainability opportunities
 This improves usefulness during mobility.
-Content & Engagement Improvements
+
+
+### Content & Engagement Improvements
 Did You Know?
 Users enjoyed “weird helpful facts.”
 Action: Add a Did You Know? section or rotating fun facts in the dashboard.
 Progress Documentation
 Users want to see examples of real transformation.
 Action: Add a progress documentation / story section showing before-after changes, e.g., “Transformation of CMPE Building.”
-UX Goals for Final Delivery
+### UX Goals for Final Delivery
 Provide clearer, more informative visualizations in stats.
-Increase immediate feedback through threshold notifications.
-Enhance dashboard engagement with trees, facts, and cleaner score formatting.
-Improve event usability with richer details.
-Strengthen mobile experience with location-aware features.
-Highlight real-world impact through transformation documentation.
+- Increase immediate feedback through threshold notifications.
+- Enhance dashboard engagement with trees, facts, and cleaner score formatting.
+- Improve event usability with richer details.
+- Strengthen mobile experience with location-aware features.
+- Highlight real-world impact through transformation documentation.
