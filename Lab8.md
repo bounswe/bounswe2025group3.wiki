@@ -5,6 +5,7 @@
 
 ### Barathan Aslan
 
+- Reviewed and discussed the Milestone 2 with the backend team, and decided on steps to be taken regarding the feedback we got from it. Making sure the compatibility and alignment moving forward.
 
 ### Berke Kartal
 - Created and completed [#336](https://github.com/bounswe/bounswe2025group3/issues/336)
