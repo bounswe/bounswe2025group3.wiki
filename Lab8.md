@@ -23,12 +23,10 @@
 
 ### Nilsu Tüysüz
 I created the issue for the compliance component, including its acceptance criteria and all relevant references:
-
-[Issue: ](https://github.com/bounswe/bounswe2025group3/issues/339)
-
+[Relevant issue](https://github.com/bounswe/bounswe2025group3/issues/340)
 I also completed the Feedback section in the Lab 8 document by incorporating my notes from the demo presentation. In addition, I discussed potential UX design decisions for the final milestone with my team.
-
-[Relevant page:](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
+[Relevant Issue ](https://github.com/bounswe/bounswe2025group3/issues/339)
+[Relevant page](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 
 ### Ömer Faruk Bayram
 
