@@ -1,0 +1,3 @@
+- Attended to the Milestone 2 presentation.
+- Created mock data for the presentation.
+- Documented Part 7 of the [Milestone 2 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
