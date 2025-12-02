@@ -9,19 +9,19 @@
 ### User Experience Assessment
 During our latest demo, we received focused UX feedback highlighting the small but meaningful improvements needed before the final milestone. The following summarizes the feedback and the corresponding UX improvements planned or implemented.
 Key UX Feedback & Planned Improvements
-- 1. Stats Page Improvements
+-  Stats Page Improvements
 The stats graph feels crowded.
 Action: Split the graph into two sections or display item names clearly so users can recognize which waste type contributed to large point gains (e.g., seeing high points from logging electronics).
-- 2. Different Battery Types
+-  Different Battery Types
 Users requested clearer differentiation of battery waste types.
 Action: Add visually and textually distinct battery categories in logging and statistics.
-- 3. Status Threshold Notifications
+-  Status Threshold Notifications
 Users want immediate feedback when crossing major thresholds.
 Action: Implement real-time pop-up notifications when users reach a new eco-level or badge threshold.
-- 4. Dashboard Forest / Tree Count
+-  Dashboard Forest / Tree Count
 The “forest” concept was liked but needs more visibility.
 Action: Add a tree count or small forest visualization directly on the dashboard.
-- 5. Score Formatting
+-  Score Formatting
 Scores are hard to read.
 Action: Format large numbers using commas (e.g., 100,456).
 Event System Improvements
