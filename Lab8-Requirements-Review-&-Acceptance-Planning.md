@@ -86,14 +86,14 @@ Users must feel safe using the app.
 
 The app should not be just a tracker, it should also influence behavior.
 
-Users understand what they waste the most.
-Users can see improvement over time.
-Users can see their impact based on real-life entitites.
-Users can earn rewards for their activities.
+* Users understand what they waste the most.
+* Users can see improvement over time.
+* Users can see their impact based on real-life entitites.
+* Users can earn rewards for their activities.
 
 ✅ Acceptance: At least 60% of users say the app made them more conscious of their waste habits or they feel incentivised about this.
 
-#### The Data is Clear, Useful, and Meaningful
+#### The Data is Clear, Useful, and Meaningful
 
 The information presented is:
 
