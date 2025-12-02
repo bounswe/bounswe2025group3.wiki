@@ -59,6 +59,49 @@ We will divide our testing into two main parts:
 ### 2.2. Acceptance Criteria
 
 
+Our acceptance criteria focus on whether the system truly supports sustainable behavior, is easy to use, and delivers meaningful feedback. These criteria are not about internal code quality, but about real user value and impact. Below you may find more detail:
+
+#### Core Functionality Works as Users Expect
+The system must allow users to successfully complete the main tasks it was designed for:
+
+* Users can register and log in without confusion.
+* Users can log waste entries in under one minute.
+* Users can create and track goals related to waste reduction.
+* Users can display their performance on stats.
+* Users can join and like sustainability events to feel part of a community.
+
+✅ Acceptance: At least 90% of test users can complete these actions without help.
+
+#### Ethical and Privacy Expectations Are Respected
+Users must feel safe using the app.
+
+* Personal data is not shared without consent.
+* Leaderboard uses nicknames or anonymized IDs, upon request.
+* Events uses nicknames or anonymized IDs, upon request.
+* Users can delete their own data.
+
+✅ Acceptance: No sensitive personal data is visible without permission. All data deletion requests succeed.
+
+#### The System Has Real Impact on Awareness & Behavior
+
+The app should not be just a tracker, it should also influence behavior.
+
+Users understand what they waste the most.
+Users can see improvement over time.
+Users can see their impact based on real-life entitites.
+Users can earn rewards for their activities.
+
+✅ Acceptance: At least 60% of users say the app made them more conscious of their waste habits or they feel incentivised about this.
+
+#### The Data is Clear, Useful, and Meaningful
+
+The information presented is:
+
+* Accurate (matches the data they input)
+* Simple (no unnecessary complexity)
+* Easy to interpret
+
+✅ Acceptance: At least %75 of the users correctly interpret their dashboard and stats without external explanation.
 
 ## 3. Current Compliance Status: What is your current compliance status for each standard? What is your plan to address any compliance gaps? How will you ensure full compliance before final delivery?
 According to our feedbacks and W3C standarts:
