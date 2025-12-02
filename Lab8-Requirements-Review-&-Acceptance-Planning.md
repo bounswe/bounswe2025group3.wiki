@@ -43,18 +43,21 @@ We plan to finish all new coding **3 days before the final deadline**. This "fea
 
 ## 2. Acceptance Test Planning
 
-For the final delivery, we are changing our focus. Instead of just checking "Does the code work?", we want to answer "Is this useful for the user?". We will use **User Acceptance Testing (UAT)** to verify that our project meets the needs of our users and the feedback from our instructor.
 
-### 2.1. Test Strategy
+For the final delivery, we are shifting our focus from **Verification** ("Does the code run without errors?") to **Validation** ("Did we build the product the user actually needs?"). We will use **User Acceptance Testing (UAT)** to verify that our project meets the needs of our users and the feedback from our instructor.
 
-We will divide our testing into two main parts:
+### 2.1. Test Strategy & Structure
+
+We will conduct our acceptance tests in two distinct phases to ensure both technical stability and user satisfaction. So, we will divide our testing into two main parts:
 
 * **Phase 1: Technical Checks (Internal QA):**
     * **What we will do:** We will run our Unit Tests and Integration Tests.
-    * **Goal:** We want to be sure that the system calculates points correctly and there are no application crashes.
+    * **Goal:** We want to be sure and so verify that the system logic (e.g., split graph data endpoints, badge trigger logic) functions correctly and there are no application crashes.
+    * **Environment:** Development/Test Database.
 * **Phase 2: User Scenarios (Manual Testing):**
-    * **What we will do:** We will act like the user personas we defined (e.g., "Taha, the Visual Chronicler"). We will try to use the app from start to finish.
-    * **Goal:** We want to see if the user experience is smooth and if the new features (like pop-ups) work as intended.
+    * **What we will do:** We will act like the user personas we defined (e.g., "Taha, the Visual Chronicler"). We will try to use the app from start to finish. Manual walkthroughs where team members (or external beta testers) adopt specific **User Personas** and attempt to achieve a goal without guidance.
+    * **Goal:** We want to see if the user experience is smooth and if the new features (like pop-ups) work as intended. We will validate **the User Experience (UX)** improvements requested by stakeholders. This phase specifically tests "clarity," "motivation," and "feedback loops."
+    * **Environment:** Production Deployment (Render) to ensure real-world latency and data are tested.
 
 ### 2.2. Acceptance Criteria
 
