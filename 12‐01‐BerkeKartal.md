@@ -1,0 +1,3 @@
+- Created issues [#346](https://github.com/bounswe/bounswe2025group3/issues/346), [#347](https://github.com/bounswe/bounswe2025group3/issues/347), [#348](https://github.com/bounswe/bounswe2025group3/issues/348) that are consistent with the roadmap and Lab 8 Report.
+- Worked on the implementation of the frontend.
+- Filled section Revisit Requirements & Implementation Plan of [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
