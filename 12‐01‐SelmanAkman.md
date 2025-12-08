@@ -1,0 +1,3 @@
+- Prepared the first part (How will you plan and structure your acceptance tests?) of "Acceptance Test Planning" part of 'Lab 8: Requirements Review & Acceptance Planning' Report. [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338)
+- Prepared the outline of ['Lab 8: Requirements Review & Acceptance Planning' Report.](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
+- Helped Berke to prepare the "Revisit Requirements" part of the report and reviewed this part.  [Issue #336](https://github.com/bounswe/bounswe2025group3/issues/336)
