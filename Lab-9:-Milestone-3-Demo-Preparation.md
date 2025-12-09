@@ -1,7 +1,4 @@
 ## Demo-data strategy (Content & Use-case Alignment)
-Provide a high-level description of the data needed to support your story. Do not paste code.
-
-Example:
 
 * User Roles: We have created an 'Student' user (John)
 
