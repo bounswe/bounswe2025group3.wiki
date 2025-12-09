@@ -28,6 +28,12 @@
 - Created the Lab 9 Meeting notes, Lab 9.
 
 ### Ömer Faruk Bayram
+  * Implemented pre-delete signals for `Event` and `WasteLog` models to automatically delete the associated image files from Supabase storage when a model instance is deleted. This prevents storage bloat.
+  * Added a `extract_path_from_url` helper function in `common/supabase_storage.py` to safely extract the storage path required for deletion from the full public URL.
+  * Introduced comprehensive Django logging configuration for `apps.events` and `common.supabase_storage` to facilitate debugging and monitoring of storage operations.
+  * Created the issue [2ef40ce](https://github.com/bounswe/bounswe2025group3/commit/2ef40ce)
+
+
 
 ### Selman Akman
 - Demo Strategy & Planning: Analyzed Milestone 2 feedbacks ("confusing graphs", "lack of feedback" etc.) to structure the demo scenarios. Participated in the decision-making process of demo scenarios. [demo plan](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
