@@ -24,7 +24,7 @@
 - I created the [issue 352](https://github.com/bounswe/bounswe2025group3/issues/352),I have created the scenarios with my team members
 - We decided on who will present and what tasks will be done up until to milestone. [Relevant page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 - Talked about the part I will implement regarding the badges with backend team. Get assigned the tasks:[issue 343](https://github.com/bounswe/bounswe2025group3/issues/343), [issue 335](https://github.com/bounswe/bounswe2025group3/issues/355)
--Created the Lab 9 Meeting notes, Lab 9.
+- Created the Lab 9 Meeting notes, Lab 9.
 
 ### Ömer Faruk Bayram
 
