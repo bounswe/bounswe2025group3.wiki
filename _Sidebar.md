@@ -21,7 +21,8 @@
 - [Lab8 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-8-Meeting-Notes)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group3/wiki/Lab8-Requirements-Review-&-Acceptance-Planning)
 - [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
-
+- [Lab9](Lab9)
+- [Lab9 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9-Meeting-Notes)
 
 ## Team Members
 - [Ahmet's Bio](Ahmet's-Bio)
