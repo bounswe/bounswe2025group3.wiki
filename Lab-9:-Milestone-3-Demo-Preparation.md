@@ -13,8 +13,6 @@ Outline the step-by-step flow of your presentation, including who is speaking an
 
 Example:
 
-* 0:00 - 0:30 (Alice): Introduction and login as 'Dr. Smith'. 
-* 0:30 - 1:30 (Alice): Navigate to the Dashboard. Demonstrate filtering the 5 pending requests by date.
-* 1:30 - 2:30 (Bob): Narrate while Alice clicks "Reject" on the expired request. Show the error message validation.
-* 2:30 - 3:00 (Bob): Logout and login as 'Student' to verify the request status changed to "Rejected".
-* ...and rest of the presentation
+* 15.00-15.05 minutes Web(Mehmet Emin Atak): Register,try to create event with curse words/fail, then try to create event normally with a photo, show the newly added features of event.
+* 15.05-15.10 minutes Web (): 
+* 15.10-15.15 minutes Mobile (Bob): Narrate while Alice clicks "Reject" on the expired request. Show the error message validation.
