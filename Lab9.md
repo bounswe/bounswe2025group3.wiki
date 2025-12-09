@@ -19,7 +19,10 @@
 - Created the issue [here](https://github.com/bounswe/bounswe2025group3/issues/350)
 - Worked with Berkay Nilsu and Mehmet Emin to prepare the scenarios.
 - Wrote the demo data part [the page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+
 ### Nilsu Tüysüz
+- I created the [issue 352](https://github.com/bounswe/bounswe2025group3/issues/352),I have created the scenarios with my team members
+- We decided on who will present and what tasks will be done up until to milestone. [Relevant page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 
 ### Ömer Faruk Bayram
 
