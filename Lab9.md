@@ -12,7 +12,7 @@
 
 ### Mustafa Taha Söylemez
 
-### Caglar Kurt
+### Çağlar Kurt
 
 ### Nilsu Tüysüz
 
