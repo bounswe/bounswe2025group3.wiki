@@ -1,0 +1,4 @@
+I ensured the frontend correctly handles image display and upload to align with the latest backend API structure.
+  * *Image Display Fix:* Corrected ⁠ EventsPage.js ⁠ to use the *⁠ image_url ⁠* field from the API response for image display, instead of the now-deprecated ⁠ image ⁠ field, ensuring event images are visible.
+  * *Image Upload Fix:* Updated ⁠ EventCreate.js ⁠ to correctly append the uploaded image file to the form data using the *⁠ image_file ⁠* field name, which matches the required input name in the backend's ⁠ EventSerializer ⁠.
+  * *PR link:* [pr#356](https://github.com/bounswe/bounswe2025group3/pull/356) 
