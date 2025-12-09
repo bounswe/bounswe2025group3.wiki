@@ -6,7 +6,7 @@
 ### Barathan Aslan
 
 ### Berke Kartal
-
+- Contributed to the discussions about the scenarios.
 ### Muhammet Berkay Keskin
 
 ### Mehmet Emin Atak
