@@ -13,6 +13,5 @@ Outline the step-by-step flow of your presentation, including who is speaking an
 
 Example:
 
-* 15.00-15.05 minutes Web(Mehmet Emin Atak): Register,try to create event with curse words/fail, then try to create event normally with a photo, show the newly added features of event.
-* 15.05-15.10 minutes Web (): 
-* 15.10-15.15 minutes Mobile (Bob): Narrate while Alice clicks "Reject" on the expired request. Show the error message validation.
+* 15.00-15.08 minutes Web(Mehmet Emin Atak): Registers ,tries to create event with curse words/fail, then tries to create event normally with a photo, showing the newly added features of event. Enters the leaderboard and sees the rank and theirs status as anonymous then feels competitive, checks out the personal statistics page.
+* 15.8-15.15 minutes Mobile (Barathan): Receives the notification, participates to the event and gets their "First Event" badge, curious about the badges, goes to the badge page, sees that logging a battery gives the badge of "Battery saver". Wants to get that badge and then logs the lithium battery.
