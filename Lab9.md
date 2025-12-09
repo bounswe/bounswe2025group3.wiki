@@ -16,7 +16,9 @@
 ### Mustafa Taha Söylemez
 
 ### Çağlar Kurt
-
+- Created the issue [here](https://github.com/bounswe/bounswe2025group3/issues/350)
+- Worked with Berkay Nilsu and Mehmet Emin to prepare the scenarios.
+- Wrote the demo data part [the page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 ### Nilsu Tüysüz
 
 ### Ömer Faruk Bayram
