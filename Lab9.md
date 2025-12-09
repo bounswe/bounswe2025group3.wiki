@@ -29,3 +29,6 @@
 ### Ömer Faruk Bayram
 
 ### Selman Akman
+- Demo Strategy & Planning: Analyzed Milestone 2 feedbacks ("confusing graphs", "lack of feedback" etc.) to structure the demo scenarios. Participated in the decision-making process of demo scenarios. [demo plan](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+
+- Documentation: Reviewed the "Milestone 3 Demo Preparation" report, aligning the technical deliverables with the user journey narrative. [issue # 349](https://github.com/bounswe/bounswe2025group3/issues/349)
