@@ -8,7 +8,7 @@ Example:
 * Pre-populated State: John has 2 badges, has 5 past waste logs with plastic bottles, and 2000 eco points. John desires to open an event and increase his badge inventory.
 
 * Edge Case Data: John will try to open event with curse words but will fail.
---
+---
 * User Roles: We have created an 'Student' user (Jeremy)
 
 * Pre-populated State: Jeremy has not participated any event yet. He has not logged any wastelog yet so has 0 ecopoints. He desires to have a battery saver badge.
