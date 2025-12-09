@@ -1,6 +1,7 @@
 # Lab 9 Report:
 
 ### Ahmet Okta
+- Participated in the discussions about mobile demo.
 
 ### Barathan Aslan
 
