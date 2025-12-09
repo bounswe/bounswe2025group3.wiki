@@ -3,9 +3,18 @@ Provide a high-level description of the data needed to support your story. Do no
 
 Example:
 
-* User Roles: We have created a 'Department Head' user (Dr. Smith) and a 'Student' user (John Doe).
-* Pre-populated State: Dr. Smith will already have 5 "Pending" approval requests in her dashboard so we can immediately demonstrate the "Approve/Reject" workflow without having to create requests from scratch during the demo.
-Edge Case Data: We included one request with a past due date to demonstrate how the system flags expired items in red.
+* User Roles: We have created an 'Student' user (John)
+
+* Pre-populated State: John has 2 badges, has 5 past waste logs with plastic bottles, and 2000 eco points. John desires to open an event and increase his badge inventory.
+
+* Edge Case Data: John will try to open event with curse words but will fail.
+---
+* User Roles: We have created an 'Student' user (Jeremy)
+
+* Pre-populated State: Jeremy has not participated any event yet. He has not logged any wastelog yet so has 0 ecopoints. He desires to have a battery saver badge.
+
+* Edge Case Data: Jeremy will select non battery log but cannot get the badge.
+
 
 
 ## Demo plan (Presentation flow & Key scenarios)
