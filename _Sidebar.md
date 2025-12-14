@@ -185,7 +185,7 @@
 - [Milestone 1 Demo Structure](https://github.com/bounswe/bounswe2025group3/wiki/Demo-Structure)
 
 - [Customer Milestone 2 Report of CMPE 451 Fall 2025](Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
-
+- [Customer Milestone 3 Report of CMPE 451 Fall 2025](Customer-Milestone-3-Report-of-CMPE-451-Fall-2025)
 
 ## Templates
 - [Issue Template](Issue-Template)
