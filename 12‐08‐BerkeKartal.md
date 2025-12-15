@@ -1,0 +1,3 @@
+- Reviewed [PR #380](https://github.com/bounswe/bounswe2025group3/pull/380),  [PR #375](https://github.com/bounswe/bounswe2025group3/pull/375), [PR #371](https://github.com/bounswe/bounswe2025group3/pull/371), [PR #368](https://github.com/bounswe/bounswe2025group3/pull/368), [PR #342](https://github.com/bounswe/bounswe2025group3/pull/342)
+- Created [PR #378](https://github.com/bounswe/bounswe2025group3/pull/378)
+- Created issue [#379](https://github.com/bounswe/bounswe2025group3/issues/379) and started working on it.
