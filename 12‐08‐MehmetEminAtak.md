@@ -1,0 +1,7 @@
+- Created issues on [new subcategories](https://github.com/bounswe/bounswe2025group3/issues/362), [updating notifications](https://github.com/bounswe/bounswe2025group3/issues/369), improving [stats page](https://github.com/bounswe/bounswe2025group3/issues/370). 
+- Was assigned to leaderboard anonymity task. [Related issue](https://github.com/bounswe/bounswe2025group3/issues/359)
+- Created new subcategories [PR 364](https://github.com/bounswe/bounswe2025group3/pull/364), improved notification backend with additional response fields [PR 368](https://github.com/bounswe/bounswe2025group3/pull/368), reimplemented the stats endpoint with more detail [PR 371](https://github.com/bounswe/bounswe2025group3/pull/371). Implemented new feature that enables anonymity in leaderboard [PR 360](https://github.com/bounswe/bounswe2025group3/pull/360).
+- Reviewed PR's [#365](https://github.com/bounswe/bounswe2025group3/pull/365), [#367](https://github.com/bounswe/bounswe2025group3/pull/367) and [#378](https://github.com/bounswe/bounswe2025group3/pull/378). 
+
+- Created the issue [#349](https://github.com/bounswe/bounswe2025group3/issues/349)
+- Created the initial version of Demo Preperation [page](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9:-Milestone-3-Demo-Preparation)
