@@ -77,7 +77,7 @@
  - [11-17-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90BerkeKartal)
  - [11-24-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90BerkeKartal)
  - [12-01-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90BerkeKartal)
- - [12-08-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90BerkeKartal)
+ - [12-08-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90BerkeKartal)
 
 </details>
 
