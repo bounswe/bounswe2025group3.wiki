@@ -1,0 +1,4 @@
+- **Refactoring & Logic Improvements:** Improved logic and UI for Personal Stats, Leaderboard, and Dashboard components. [Issue #384](https://github.com/bounswe/bounswe2025group3/issues/384) [Pull Request #383](https://github.com/bounswe/bounswe2025group3/pull/383)
+- Participated to Milestone 3 Customer Presentation.
+- Completed the 'xx' parts of Milestone Report. [issue #]() [Customer Milestone 3 Report]()
+- Added issues and pull requests to project schedule. [project roadmap](https://github.com/orgs/bounswe/projects/124)
