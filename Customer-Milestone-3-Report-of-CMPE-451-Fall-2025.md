@@ -151,7 +151,42 @@
 5.  **Additional Information:** [Any other relevant personal information or achievements]
 
 ---
+## Selman Akman (Frontend Team)
 
+1. **Responsibilities:**
+   - Leading frontend development for Events, PersonalStats, Leaderboard and Profile modules.
+   - Implementing Data Visualization improvements based on customer feedback (MS2).
+   - Ensuring system privacy compliance (Anonymous Mode).
+   - Managing Acceptance Test planning and Demo Strategy documentation.
+
+2. **Main Contributions:**
+   - **Events Module Overhaul:** Updated both frontend and backend (Serializers) to support new event fields (duration, equipment, location details).
+   - **Personal Stats & Visualization:** Refactored the statistics page to split confusing combined graphs into clear, dynamic charts and implemented a "Level/Progress" system.
+   - **Privacy Features:** Developed the "Anonymous Mode" for the Leaderboard and Profile settings to protect user identity.
+   - **Gamification:** Implemented feedback systems including badge logic fixes and a blacklist validation UI for SignUp, Profile and Event Pages.
+   - **Documentation & Planning:** Prepared the Acceptance Test Plan (Lab 8) and the Milestone 3 Demo Strategy.
+
+3. **Significant Issues:**
+   1. **Code-Related:**
+      - **[Feature] Splitting Graphs for Clearer UX ([Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346)):** Addressed MS2 feedback regarding "confusing graphs" by decoupling item counts from scores and implementing responsive, time-filtered charts.
+      - **[Feature] Implement Anonymous Mode ([Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359)):** Developed the full stack logic (Backend model update + Frontend UI) to mask user data on the leaderboard.
+      - **[Fix] Update EventSerializer to Expose New Fields ([Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389)):** Solved a critical data sync issue where new event details were not persisting by updating Django serializers.
+   2. **Non-Code-Related:**
+      - **[Docs] Acceptance Test Planning ([Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338)):** Structured the acceptance test plan and defined the methodology for Lab 8 requirements review.
+      - **[Docs] Milestone 3 Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** Analyzed previous feedback to restructure the demo narrative, focusing on user feedback loops and data clarity.
+      - **[Task] Merge Conflict Resolution ([Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385)):** Resolved complex conflicts in `PersonalStats.js` and localization files to ensure a stable release candidate.
+
+4. **Pull Requests:**
+   - **[PR #383](https://github.com/bounswe/bounswe2025group3/pull/383):** fix: Improve logic and UI for Personal Stats, Leaderboard, and Dashboard.
+   - **[PR #373](https://github.com/bounswe/bounswe2025group3/pull/373):** feat: Gamification Feedback System, Badge Logic Fixes & Localization Overhaul.
+   - **[PR #366](https://github.com/bounswe/bounswe2025group3/pull/366):** feat(privacy): implement anonymous mode, fix WasteLog UI, & Event Module Overhaul.
+   - **[PR #365](https://github.com/bounswe/bounswe2025group3/pull/365):** backend: Updated serializers.py for new event fields.
+   - **[PR #358](https://github.com/bounswe/bounswe2025group3/pull/358):** feat: Enhance Event Creation Page & Personal Stats Visualization.
+
+5. **Additional Information:**
+   - Participated in Milestone 3 Customer Presentation.
+   - Actively maintained the project roadmap by adding issues and tracking progress on the GitHub Project board.
+---
 ## 6. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
