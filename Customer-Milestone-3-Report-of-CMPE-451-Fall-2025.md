@@ -154,7 +154,7 @@
 ## Selman Akman (Frontend-Web Team)
 
 1. **Responsibilities:**
-   - Leading frontend development for Events, PersonalStats, Leaderboard and Profile modules.
+   - Leading frontend-web development for Events, PersonalStats, Leaderboard and Profile modules.
    - Implementing Data Visualization improvements based on customer feedback (MS2).
    - Ensuring system privacy compliance (Anonymous Mode).
    - Managing Acceptance Test planning and Demo Strategy documentation.
