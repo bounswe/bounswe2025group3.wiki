@@ -155,15 +155,17 @@
 
 1. **Responsibilities:**
    - Leading frontend-web development for Events, PersonalStats, Leaderboard and Profile modules.
-   - Implementing Data Visualization improvements based on customer feedback (MS2).
-   - Ensuring system privacy compliance (Anonymous Mode).
+   - Implementing Data Visualization improvements (Charts/Stats) based on customer feedback (MS2).
+   - Ensuring GDPR/Privacy compliance through the implementation of Anonymous Mode.
+   - Managing Localization (i18n) and UI/UX refinements across the application.
    - Managing Acceptance Test planning and Demo Strategy documentation.
 
 2. **Main Contributions:**
    - **Events Module Overhaul:** Updated both frontend and backend (Serializers) to support new event fields (duration, equipment, location details).
-   - **Personal Stats & Visualization:** Refactored the statistics page to split confusing combined graphs into clear, dynamic charts and implemented a "Level/Progress" system.
-   - **Privacy Features:** Developed the "Anonymous Mode" for the Leaderboard and Profile settings to protect user identity.
-   - **Gamification:** Implemented feedback systems including badge logic fixes and a blacklist validation UI for SignUp, Profile and Event Pages.
+   - **Personal Stats & Visualization:** Refactored the Personal Stats page by splitting confusing combined graphs into clear, dynamic charts and implemented a "Level/Progress" system.
+   - **Privacy Features:** Implemented the "Anonymous Mode" allowing users to hide their identity on the Leaderboard and Profile settings.
+   - **Gamification & Feedback:** Implemented the instant Feedback System, fixed Badge logic, and added the UI for Blacklist word validation to SignUp, Profile and Event Pages.
+   - **Backend Reliability:** Fixed critical bugs regarding user event participation/like states.
    - **Documentation & Planning:** Prepared the Acceptance Test Plan (Lab 8) and the Milestone 3 Demo Strategy.
 
 3. **Significant Issues:**
@@ -182,10 +184,12 @@
    - **[PR #366](https://github.com/bounswe/bounswe2025group3/pull/366):** feat(privacy): implement anonymous mode, fix WasteLog UI, & Event Module Overhaul.
    - **[PR #365](https://github.com/bounswe/bounswe2025group3/pull/365):** backend: Updated serializers.py for new event fields.
    - **[PR #358](https://github.com/bounswe/bounswe2025group3/pull/358):** feat: Enhance Event Creation Page & Personal Stats Visualization.
+   - **[PR #367](https://github.com/bounswe/bounswe2025group3/pull/367):** [Bug] fix(backend-Event Participation/Like State Reset): Diagnosed and fixed a critical issue where participation/like status would reset on page reload. Refactored `get_i_am_participating` and `get_i_liked` methods in the serializer to correctly utilize Django's `prefetch_related` cache instead of direct DB filtering.
 
 5. **Additional Information:**
    - Participated in Milestone 3 Customer Presentation.
    - Actively maintained the project roadmap by adding issues and tracking progress on the GitHub Project board.
+   - Acted as a bridge between Frontend and Backend for the Events module to ensure data integrity during the migration to the new schema.
 ---
 ## 6. Final Software Release & Setup
 
