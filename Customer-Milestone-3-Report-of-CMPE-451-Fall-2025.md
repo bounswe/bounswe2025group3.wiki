@@ -151,7 +151,7 @@
 5.  **Additional Information:** [Any other relevant personal information or achievements]
 
 ---
-## Selman Akman (Frontend Team)
+## Selman Akman (Frontend-Web Team)
 
 1. **Responsibilities:**
    - Leading frontend development for Events, PersonalStats, Leaderboard and Profile modules.
