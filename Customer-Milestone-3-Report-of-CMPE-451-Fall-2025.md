@@ -312,6 +312,49 @@ Below are the specific standards addressed or improved significantly between Mil
    - Actively maintained the project roadmap by adding issues and tracking progress on the GitHub Project board.
    - Acted as a bridge between Frontend and Backend for the Events module to ensure data integrity during the migration to the new schema.
 ---
+
+## Mehmet Caglar Kurt (Frontend-Web Team)
+
+1. **Responsibilities:**
+   - Responsible for badge system including badge earning mechanism with backend team, badge page, and collections in stats page.
+   - Responsible for environmental impact analysis page according to the customer feedback (MS2).
+   - Managing event systems in frontend including delete mechanisms and notifications and feedbacks of event deletion. 
+   - Implemented tree perspective also on dashboard based on the customer feedback (MS2).
+   - Increasing the number of badges to increase UX.
+
+2. **Main Contributions:**
+   - **Badge System:** Badge earning was handled in frontend in MS1 we transformed them to backend to increase stability .
+   - **Environmental Impact Analysis:** User should be able to see their waste logs correspondings to the scores and reasons behind it. Therefore impact analysis badge includes decomposition time in the nature, toxicity level and recyclebility value.
+   - **Badge Collection:** Increased number of the badges including log subcategory, and displayed it in new badge page, also some of them are shown in the stats page .
+   - **Waste Log Fixes:** Implemented new waste log types including eco scores and subcategories (we added subcategories to the categories).
+   - **Enhancing Dashboard:** Implemented new feature that displays how much scores you should earn to get the nearest badge, and tree symbols  based on the reviews for MS2.
+   - **Branch Management:** There were critical branch conflicts we worked thorugh to solve them.
+
+3. **Significant Issues:**
+   1. **Code-Related:**
+      - **[Feature] Category-info page ([Issue #381](https://github.com/bounswe/bounswe2025group3/issues/381)):** Implemented new environmental impact analysis page including reasons (like toxicity) behind eco points assigned per item.
+      - **[Feature] New Badges([Issue #376](https://github.com/bounswe/bounswe2025group3/issues/376)):** Added new badges to the app.
+      - **[Feature] Badge page backend integration ([Issue #343](https://github.com/bounswe/bounswe2025group3/issues/343)):** Collaborated with backend team for badge page
+   2. **Non-Code-Related:**
+      - **[Docs] Demo-data strategy (Content & Use-case Alignment) ([Issue #350](https://github.com/bounswe/bounswe2025group3/issues/350)):** We created demo data for the MS3.
+      - **[Docs] Lab8 partition of reports([Issue #337](https://github.com/bounswe/bounswe2025group3/issues/337):** Worked with lab members to develop User Experience Assessment.
+
+4. **Pull Requests:**
+   - **[PR #406](https://github.com/bounswe/bounswe2025group3/pull/406):** fix: We merged dev to the main for development- Resolved conflicts in backend and frontend.
+   - **[PR #402](https://github.com/bounswe/bounswe2025group3/pull/402),[PR #392](https://github.com/bounswe/bounswe2025group3/pull/392):** feat: Added event deletion mechanism.
+   - **[PR #380](https://github.com/bounswe/bounswe2025group3/pull/380):** feat: Implemented impact analysis page.
+   - **[PR #363](https://github.com/bounswe/bounswe2025group3/pull/363):** feat: Added next step to the Dashboard.
+   - **[PR #361](https://github.com/bounswe/bounswe2025group3/pull/361):** feat: Increased badge collection.
+   - **[PR #342](https://github.com/bounswe/bounswe2025group3/pull/342):** feat: Badge page is created.
+   - **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** fix: Badges gallery backend implementation - Conflicts are resolved in backend.
+
+
+5. **Additional Information:**
+   - Participated in Milestone 3 Customer Presentation.
+   - Maintained both feature adding and integration of backend and frontend.
+---
+
+
 ## 6. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
