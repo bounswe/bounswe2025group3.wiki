@@ -8,6 +8,15 @@
 ---
 
 ## 4. Technical Status
+### 4.1 Team Contribution Summary
+
+**Team MemberContributions (Summary)Major PRs/Issues**
+[Name][Summary][Link #1], [Link #2]
+
+---
+| **Selman Akman** | Led frontend web development for Events, Stats, & Profile. Implemented **Anonymous Mode** (Privacy), **Blacklist Validation UI**, split **Personal Stats graphs** (UX), **Toast Notifications** (Gamification), and overhauled **Event Creation** flow. Also managed the **Acceptance Test Plan** & **Demo Strategy**. | [Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346), [Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359), [Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389), [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349), [Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385), [PR #383](https://github.com/bounswe/bounswe2025group3/pull/383), [PR #373](https://github.com/bounswe/bounswe2025group3/pull/373), [PR #366](https://github.com/bounswe/bounswe2025group3/pull/366), [PR #365](https://github.com/bounswe/bounswe2025group3/pull/365), [PR #358](https://github.com/bounswe/bounswe2025group3/pull/358), [PR #367](https://github.com/bounswe/bounswe2025group3/pull/367) |
+
+---
 
 ### 4.2 Status of Requirements
 
