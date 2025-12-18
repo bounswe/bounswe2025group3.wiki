@@ -1,7 +1,7 @@
 ## Use Case Diagram
 
 ### Diagram
-![Image](https://github.com/user-attachments/assets/d61ec34f-9eb3-4887-b720-85190dc211d7)
+![ZLXBRnit4BuBq7yO-E381oSeSYboAE8wjfl62GJBhi_KBYKHMIstIwuSeSX_x_3zjDgBlPpvXXpE3EUXZqAIKKxxRZxhw4Q2v32oxKv2oqRQICRx-Mm-UmEVw8Rr5EIE0caa7yLyfl_3aw2Z-xvgzwntYw-yfIF1BxF1tSYd0IP1eI622bWVOJFr-WJI0HafGIRhjp2GvZlPKZp](https://github.com/user-attachments/assets/65534ddf-023c-41b3-bd09-1b335eed7844)
 
 ### Code
 ```plantuml
@@ -17,15 +17,16 @@ actor Moderator
 package "User & Account Management" {
   usecase "Sign Up" as SignUp
   usecase "Log In" as Login
-  usecase "Login via Google" as GoogleLogin
+  usecase "Login via 3rd Party (Google/GitHub)" as ThirdPartyLogin
   usecase "Reset Password" as ResetPassword
   usecase "View Profile" as ViewProfile
   usecase "Edit Profile" as EditProfile
   usecase "Upload Profile Picture" as UploadProfilePic
-  usecase "Add Bio/Description" as AddBio
+  usecase "Toggle Anonymous Mode" as ToggleAnonymous
   usecase "Set User Location" as SetLocation
   usecase "Enable/Disable Notifications" as ManageNotifications
   usecase "Delete/Deactivate Account" as DeleteAccount
+  usecase "Change Language (i18n)" as ChangeLanguage
 }
 
 package "Admin Management" {
@@ -37,13 +38,14 @@ package "Admin Management" {
   usecase "Approve Custom Waste Category" as ApproveCustomCategory
   usecase "Manage Group Challenges" as ManageGroupChallenges
   usecase "Award Challenge Points" as AwardChallengePoints
+  usecase "Manage Event Types" as ManageEventTypes
 }
 
 package "Moderator Functions" {
   usecase "Review Flagged Content" as ReviewFlagged
   usecase "Warn/Suspend Users" as WarnUsers
   usecase "Escalate Issues to Admin" as EscalateIssues
-  usecase "Communicate with Violating Users" as CommunicateViolations
+  usecase "Moderate Event Interactions" as ModerateEventInteractions
 }
 
 package "Waste Tracking & Scoring" {
@@ -52,7 +54,7 @@ package "Waste Tracking & Scoring" {
   usecase "Request Custom Waste Category" as RequestCustomCategory
   usecase "Upload Waste Photo" as UploadWastePhoto
   usecase "View Waste Reduction Suggestions" as ViewSuggestions
-  usecase "View Scoring System" as ViewScoring
+  usecase "View Category Info" as ViewCategoryInfo
 }
 
 package "Goal Management" {
@@ -61,7 +63,6 @@ package "Goal Management" {
   usecase "Create Custom Goal" as CreateCustomGoal
   usecase "Edit Goal" as EditGoal
   usecase "Track Goal Progress" as TrackGoalProgress
-  usecase "Compare Progress" as CompareProgress
 }
 
 package "Tips & Recommendations" {
@@ -69,10 +70,7 @@ package "Tips & Recommendations" {
   usecase "Search Tips" as SearchTips
   usecase "Save Tips" as SaveTips
   usecase "Submit Tips" as SubmitTips
-  usecase "Share Tips" as ShareTips
   usecase "View Recommendations" as ViewRecommendations
-  usecase "View Eco-Friendly Products" as ViewEcoProducts
-  usecase "Reward Tip Contribution" as RewardTipContribution
 }
 
 package "Challenge & Activity Tracking" {
@@ -81,67 +79,65 @@ package "Challenge & Activity Tracking" {
   usecase "Track Challenge Progress" as TrackChallengeProgress
   usecase "Complete Challenge" as CompleteChallenge
   usecase "Exit Challenge" as ExitChallenge
-  usecase "Form/Join Team" as JoinTeam
-  usecase "Track Sustainable Activity" as TrackActivity
-  usecase "Connect with Health APIs" as ConnectHealthAPI
+}
+
+' NEW PACKAGE: Events Management (Critical for Milestone 3)
+package "Events Management" {
+  usecase "Create Event" as CreateEvent
+  usecase "View Events" as ViewEvents
+  usecase "Filter Events" as FilterEvents
+  usecase "Interact with Event (Participate/Like)" as InteractEvent
+  usecase "View Event Details" as ViewEventDetails
 }
 
 package "Achievements & Rewards" {
   usecase "View Leaderboard" as ViewLeaderboard
-  usecase "Filter Leaderboard" as FilterLeaderboard
-  usecase "View Progress Reports" as ViewProgressReports
-  usecase "View Data Visualizations" as ViewDataViz
-  usecase "Earn Achievements" as EarnAchievements
-  usecase "View Rewards" as ViewRewards
-  usecase "View Badges Collection" as ViewBadges
-  usecase "View Virtual Eco-World" as ViewEcoWorld
+  usecase "Filter Leaderboard (Time-based)" as FilterLeaderboard 
+  usecase "View Personal Stats (Split Charts)" as ViewPersonalStats 
+  usecase "View Badges Gallery" as ViewBadgesGallery
+  usecase "View Eco-Forest" as ViewEcoForest
 }
 
 package "Notification System" {
-  usecase "Receive Notifications" as ReceiveNotifications
+  usecase "Receive Notifications (Real-time)" as ReceiveNotifications
   usecase "Send Notifications" as SendNotifications
-  usecase "Send Goal Reminders" as SendGoalReminders
-  usecase "Send Achievement Alerts" as SendAchievementAlerts
 }
 
 ' Connect actors to use cases
 User --> SignUp
 User --> Login
-User --> GoogleLogin
+User --> ThirdPartyLogin
 User --> ResetPassword
 User --> ViewProfile
 User --> EditProfile
 User --> ManageNotifications
 User --> DeleteAccount
+User --> ChangeLanguage
 User --> LogWaste
 User --> ViewWasteLogs
 User --> RequestCustomCategory
-User --> ViewScoring
 User --> SetGoal
 User --> CreateCustomGoal
 User --> EditGoal
 User --> TrackGoalProgress
-User --> CompareProgress
 User --> ViewTips
 User --> SubmitTips
-User --> ShareTips
 User --> ViewRecommendations
-User --> ViewEcoProducts
 User --> JoinChallenge
 User --> CreateChallenge
 User --> TrackChallengeProgress
 User --> CompleteChallenge
 User --> ExitChallenge
-User --> JoinTeam
 User --> ViewLeaderboard
-User --> ViewProgressReports
-User --> ViewDataViz
-User --> EarnAchievements
-User --> ViewRewards
-User --> ViewBadges
-User --> ViewEcoWorld
-User --> ConnectHealthAPI
+User --> ViewPersonalStats
+User --> ViewBadgesGallery
+User --> ViewEcoForest
 User --> ReceiveNotifications
+User --> ViewEvents
+User --> FilterEvents
+User --> InteractEvent
+User --> ViewEventDetails
+User --> ViewCategoryInfo
 
 Admin --> ManageAccounts
 Admin --> ReviewActivity
@@ -151,20 +147,21 @@ Admin --> AwardChallengePoints
 Admin --> SendPlatformNotifications
 Admin --> AccessAnalytics
 Admin --> ModifySettings
-Admin --> RewardTipContribution
+Admin --> CreateEvent
+Admin --> ManageEventTypes
 
 Moderator --> ReviewActivity
 Moderator --> ReviewFlagged
 Moderator --> WarnUsers
 Moderator --> EscalateIssues
-Moderator --> CommunicateViolations
+Moderator --> ModerateEventInteractions
+Moderator --> CreateEvent
 
-' Key relationships - REVISED
-GoogleLogin ..> Login : "extends"
+' Key relationships
+ThirdPartyLogin ..> Login : "extends"
 UploadProfilePic ..> EditProfile : "extends"
-AddBio ..> EditProfile : "extends"
+ToggleAnonymous ..> EditProfile : "extends" ' NEW
 SetLocation ..> EditProfile : "extends"
-' Removed AuthenticateLogin as a separate use case
 
 UploadWastePhoto ..> LogWaste : "extends"
 ViewWasteLogs ..> LogWaste : "includes"
@@ -173,38 +170,26 @@ RequestCustomCategory ..> ApproveCustomCategory : "extends"
 
 SetGoal ..> SelectGoal : "includes"
 CreateCustomGoal ..> SetGoal : "extends"
-' Corrected relationship for TrackGoalProgress
 LogWaste ..> TrackGoalProgress : "includes"
-CompareProgress ..> ViewDataViz : "includes"
 
 ViewTips ..> SearchTips : "includes"
 ViewTips ..> SaveTips : "includes"
-' ShareTips is now separate, not an extension of ViewTips
 
-ViewRecommendations ..> ViewEcoProducts : "includes"
-
-JoinTeam ..> CreateChallenge : "extends"
-JoinTeam ..> JoinChallenge : "extends"
-TrackChallengeProgress ..> TrackActivity : "extends"
 CompleteChallenge ..> TrackChallengeProgress : "includes"
-CompleteChallenge ..> EarnAchievements : "includes"
-ConnectHealthAPI ..> TrackActivity : "includes"
 
+' Event Relationships (NEW)
+CreateEvent ..> ManageEventTypes : "includes"
+ViewEvents ..> FilterEvents : "includes"
+InteractEvent ..> ViewEvents : "extends"
+InteractEvent ..> ReceiveNotifications : "extends"
+
+' Achievements Relationships
 ViewLeaderboard ..> FilterLeaderboard : "includes"
-ViewProgressReports ..> TrackGoalProgress : "extends"
-ViewProgressReports ..> ViewDataViz : "includes"
-EarnAchievements ..> TrackChallengeProgress : "extends"
-EarnAchievements ..> LogWaste : "extends"
-' Clarified relationship between achievements and badges
-EarnAchievements ..> ViewBadges : "includes"
-ViewRewards ..> EarnAchievements : "extends"
-ViewEcoWorld ..> EarnAchievements : "extends"
-AwardChallengePoints ..> CompleteChallenge : "includes"
+ViewPersonalStats ..> LogWaste : "includes"
+ViewBadgesGallery ..> LogWaste : "extends"
+InteractEvent ..> ViewBadgesGallery : "extends" ' Earning badge via event
 
-SendNotifications ..> SendGoalReminders : "includes"
-SendNotifications ..> SendAchievementAlerts : "includes"
-SendGoalReminders ..> TrackGoalProgress : "extends"
-SendAchievementAlerts ..> EarnAchievements : "extends"
+SendNotifications ..> ReceiveNotifications : "includes"
 ManageNotifications ..> ReceiveNotifications : "includes"
 
 @enduml
