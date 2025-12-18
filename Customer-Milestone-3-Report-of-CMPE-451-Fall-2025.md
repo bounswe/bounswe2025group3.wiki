@@ -181,14 +181,47 @@ These requirements remain stable and fully operational.
 
 #### Compliance Summary
 
-* [Summary of compliance with relevant standards/regulations]
+Our project has reached a high level of compliance with key web and ethical standards. Building upon the foundation laid in Milestone 1 and 2, the final v1.0.0 release fully integrates:
+
+* **GDPR & KVKK (Data Privacy):** We implemented "Privacy by Design" principles, specifically allowing users to mask their identity on public leaderboards.
+* **Ethical Design & Community Safety:** We integrated automated moderation tools (Blacklist) to prevent toxic content, ensuring a safe community environment.
+* **W3C Internationalization (i18n):** The application supports full dynamic localization (English/Turkish) for both static UI elements and dynamic backend data (charts, badges, error messages).
+* **W3C Web Content Accessibility Guidelines (WCAG) 2.1 AA:** We achieved this through the implementation of a dedicated "High Contrast" theme, keyboard navigability improvements, and specific error identification mechanisms in forms.
 
 #### Deep Dive (New Implementations)
 
-**Standard:** [Name of new standard implemented]
+Below are the specific standards addressed or improved significantly between Milestone 2 and Milestone 3.
 
-* **Evidence:** [Link to code/documentation demonstrating compliance]
-* **Reasoning:** [Explanation of why this standard was implemented and its benefits]
+#### 1. GDPR (General Data Protection Regulation) & KVKK - Privacy by Design
+* **Standard:** **GDPR Article 5(1)(c) (Data Minimization)** and **Article 25 (Data Protection by Design)**.
+* **Evidence:** [PR #366 - Implement Anonymous Mode & Privacy Settings](https://github.com/bounswe/bounswe2025group3/pull/366)
+* **Reasoning:**
+    * **Implementation:** We introduced an `is_anonymous` boolean field in the User Profile. When enabled, the `LeaderboardService` in the backend intercepts the response serialization. Instead of sending the user's real `username` to the frontend (which could be hidden via CSS but still scraped), the API replaces the value with `"Anonymous User"`.
+    * **Impact:** This ensures that Personally Identifiable Information (PII) is masked at the *source* (Server-side), fulfilling the strict privacy requirement that users should control their public visibility while still participating in gamification.
+
+#### 2. Ethical OS / Online Safety Standards
+* **Standard:** **Community Safety & Content Moderation Best Practices**.
+* **Evidence:** [PR #345 - Blacklist for User Attributes (Backend)](https://github.com/bounswe/bounswe2025group3/pull/345) and [PR #386 (Frontend UI)](https://github.com/bounswe/bounswe2025group3/issues/386).
+* **Reasoning:**
+    * **Implementation:** We created a "Blacklist" validation layer that scans user inputs (Bios, Event Descriptions) against a predefined list of offensive terms.
+    * **Impact:** By preventing the publication of toxic content at the entry point, we proactively protect the mental well-being of our community members, aligning with ethical software design principles regarding harm reduction.
+
+#### 3. W3C Internationalization (i18n) - Dynamic Data & BCP 47
+* **Standard:** **W3C i18n Best Practices** and **BCP 47 (Tags for Identifying Languages)**.
+* **Evidence:** [PR #373 - Localization Overhaul](https://github.com/bounswe/bounswe2025group3/pull/373) and [PR #383 - Stats i18n](https://github.com/bounswe/bounswe2025group3/pull/383).
+* **Reasoning:**
+    * **Beyond Static Text:** Unlike basic implementations that only translate menu buttons, we achieved **full dynamic localization**. This includes complex data structures such as:
+        * **Chart Axes:** Time-based labels (e.g., "Dec 8 Week" vs "8 Ara Haftası") update dynamically.
+        * **Badge Metadata:** Badge titles and descriptions (fetched from backend logic) switch instantly without page reloads.
+        * **Backend Errors:** Validation errors (e.g., "Password too short") returned by the backend are mapped to localized frontend messages, ensuring users receive feedback in their preferred language. Chart axes (e.g., "Dec 8 Week"), Badge Descriptions, and Tier Names (e.g., "Eco Warrior") now reactively switch between English and Turkish without requiring a page reload.
+    * **Impact:** This ensures that non-English speakers have equal access to complex data insights, not just navigation menus and true semantic equivalence across languages, fulfilling the W3C requirement for content adaptability.
+
+#### 4. WCAG 2.1 - Error Identification & Contrast
+* **Standard:** **WCAG Criterion 3.3.1 (Error Identification)** and **Criterion 1.4.3 (Contrast)**.
+* **Evidence:** [PR #373 - Gamification Feedback & Blacklist Validation UI](https://github.com/bounswe/bounswe2025group3/pull/373) and [PR #358 (Theme Updates)](https://github.com/bounswe/bounswe2025group3/pull/358).
+* **Reasoning:**
+    * **Error Identification:** Previously, backend errors for banned words returned generic 400 alerts. We refactored this to parse the specific field (e.g., `bio`, `event_title`) causing the error. Now, the UI displays a localized error message *directly below the input field* with a red border, helping screen reader users and those with cognitive disabilities identify exactly where the error occurred.
+    * **Contrast:** We updated the `EventCreate` form and `PersonalStats` charts to fully support the "High Contrast (Blue/Orange)" theme. Global CSS variables were introduced to ensure that all new input fields and text elements meet the 4.5:1 contrast ratio required by AA standards.
 
 ### 4.6 Testing & Quality Assurance
 
@@ -274,7 +307,7 @@ These requirements remain stable and fully operational.
 ## 6. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
-* **Live Deployment:** [URL]
+* **Live Deployment:** [https://ecochallenge.onrender.com/](https://ecochallenge.onrender.com/)
 * **README Instructions:** [Link to README.md]
 * **Docker Setup:** [Link to docker-compose.yml]
 * **Mobile APK:** [Link to release asset]
