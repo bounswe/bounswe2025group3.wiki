@@ -167,10 +167,17 @@ These requirements remain stable and fully operational.
 
 #### Artifacts
 
-* **Link to Frontend Code:** [Link]
+* **Link to Frontend Code:** [Link](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app/frontend-web)
 * **Screenshots:**
-    * [Link] & [Description]
-    * [Link] & [Description]
+    * [Dashboard](https://github.com/user-attachments/assets/67c27eaf-e324-4535-9ffd-343ff38b94ad)
+        * In this page we see our dashboard including current score of the user, next goal to the nearest badge, profile section and quick links below, also the navbar located upon the page.
+    * [Event Page](https://github.com/user-attachments/assets/2eaad17b-3f6d-4df6-8d82-e364151db504)
+        * In this page we see our all events that are created by users. Also we can create new event with specifics like location, photo, description.   
+    * [Wastelog Page](https://github.com/user-attachments/assets/dddf22c0-1021-485a-abfd-c5fadfeb17b0)
+        * In this page user can log their wastes with specific also user can learn impact of the waste logs through the link above.
+    * [Stats Page](https://github.com/user-attachments/assets/5eee829b-62c0-40bd-b196-550ab3e6f480)
+        * In this page user can see their stats per day ,week and month. Also badges and category specifics are given in this page .
+
 
 #### UX & Accessibility Analysis (New Work Only)
 
