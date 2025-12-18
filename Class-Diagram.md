@@ -19,12 +19,16 @@ classDiagram
         +location: string
         +notification_enabled: boolean
         +total_score: int
+        %% NEW: M3 Feature
+        +is_anonymous: boolean
         +getProfile(): UserProfileData
         +updateProfile(profileData): UserProfileData
         +uploadProfilePicture(image): string
         +setNotificationPreferences(enabled): boolean
+        %% NEW: M3 Feature
+        +toggleAnonymousMode(enabled): boolean
         +delete(): boolean
-        +exportData(): DataExport ' Supports GDPR/KVKK
+        +exportData(): DataExport
     }
     
     class UserAuthToken {
@@ -65,7 +69,7 @@ classDiagram
         <<Service>>
         +create(user): Token
         +get(key): Token
-        +delete(key): boolean
+        +delete(key): Token
         +validate(key): boolean
         +get_or_create(user): Token
         +getAllForUser(user): List~Token~
@@ -77,10 +81,28 @@ classDiagram
         +verifyProviderToken(provider, token): UserData
     }
     
+    %% Moderation & Safety (NEW M3)
+    class BlacklistedTerm {
+        +word: string
+        +created_at: datetime
+    }
+
+    class ModerationService {
+        <<Service>>
+        %% NEW: Check against Blacklist
+        +validateInput(text): boolean
+        +reviewContent(contentID): ModeratorDecision
+        +warnUser(userID, reason): boolean
+        +suspendUser(userID, duration, reason): boolean
+        +escalateIssue(issueID, notes): boolean
+        +moderateEventInteraction(interactionID, action): boolean
+    }
+
     %% Waste Management
     class WasteCategory {
         +name: string
-        +subcategory: string
+        %% NEW: For hierarchy (e.g. Batteries -> Lithium)
+        +parent_category: WasteCategory
         +score_per_unit: int
         +unit: string
         +is_custom: boolean
@@ -94,6 +116,8 @@ classDiagram
         +requestCustomCategory(name, unit, user): int
         +approve(categoryID): boolean
         +getCategories(filters): List~WasteCategory~
+        %% NEW
+        +getSubCategories(parentID): List~WasteCategory~
     }
     
     class WasteLog {
@@ -102,14 +126,14 @@ classDiagram
         +date: datetime
         +quantity: float
         +location: string
-        +photo: image ' optional
+        +photo: image
         +score: int
     }
     
     class WasteLogService {
         <<Service>>
         +create(user, categoryID, quantity, location, photo): WasteLog
-        +uploadPhoto(image): string ' optional
+        +uploadPhoto(image): string
         +getWasteLogs(userID, filters): List~WasteLog~
         +calculateScore(category, quantity): int
     }
@@ -151,7 +175,7 @@ classDiagram
         +create(creator, name, description, goal, startDate, endDate, maxPoints, isTeamChallenge): Challenge
         +join(challengeID, user): boolean
         +trackProgress(challengeID): ChallengeProgress
-        +exit(challengeID, user): boolean ' optional
+        +exit(challengeID, user): boolean
         +getChallenges(filters): List~Challenge~
     }
     
@@ -164,9 +188,9 @@ classDiagram
     
     class TeamService {
         <<Service>>
-        +create(name, creator, challengeID): Team ' optional
-        +join(teamID, user): boolean ' optional
-        +leave(teamID, user): boolean ' optional
+        +create(name, creator, challengeID): Team
+        +join(teamID, user): boolean
+        +leave(teamID, user): boolean
         +getProgress(teamID): TeamProgress
         +getTeams(challengeID): List~Team~
     }
@@ -185,11 +209,11 @@ classDiagram
         +score: int
     }
     
-    %% Events Management
+    %% Events Management (Updated for M3)
     class EventType {
         +name: string
         +description: text
-        +created_by: User ' Admin
+        +created_by: User
         +created_at: datetime
     }
     
@@ -198,25 +222,34 @@ classDiagram
         +event_type: EventType
         +start_date: datetime
         +end_date: datetime
+        %% NEW: Minutes
+        +duration: int
         +location: string
-        +photo: image ' optional
+        %% NEW
+        +exact_location: string
+        %% NEW
+        +district: string
+        %% NEW
+        +equipment_needed: text
+        +photo: image
         +description: text
-        +status: string ' Active/Inactive
-        +creator: User ' Admin or Moderator
+        +status: string
+        +creator: User
         +created_at: datetime
     }
     
     class EventInteraction {
         +user: User
         +event: Event
-        +attendance_status: string ' Attending/Not Attending
-        +emoji_reaction: string ' Predefined emoji
+        +attendance_status: string
+        +emoji_reaction: string
         +created_at: datetime
     }
     
     class EventService {
         <<Service>>
-        +create(creator, title, eventTypeID, startDate, endDate, location, photo, description): Event
+        %% Updated
+        +create(creator, title, eventTypeID, startDate, duration, location, district, equipment, photo, description): Event
         +manageEventType(name, description, creator): EventType
         +getEvents(filters): List~Event~
         +filterEvents(eventType, location, dateRange): List~Event~
@@ -228,7 +261,6 @@ classDiagram
         <<Service>>
         +markAttendance(eventID, user, status): EventInteraction
         +addEmojiReaction(eventID, user, emoji): EventInteraction
-        +moderateInteraction(interactionID, action): boolean
         +getInteractions(eventID): List~EventInteraction~
     }
     
@@ -269,7 +301,6 @@ classDiagram
         +category: WasteCategory
         +image: image
         +link: url
-        ' optional
     }
     
     class EcoProductService {
@@ -277,7 +308,6 @@ classDiagram
         +create(name, description, categoryID, image, link): EcoProduct
         +getProducts(categoryID): List~EcoProduct~
         +search(query): List~EcoProduct~
-        ' optional
     }
     
     %% Rewards and Achievements
@@ -301,6 +331,8 @@ classDiagram
         +description: text
         +image: image
         +requirement: text
+        %% NEW: For Badge Gallery logic
+        +is_secret: boolean
     }
     
     class BadgeService {
@@ -308,6 +340,8 @@ classDiagram
         +create(name, description, image, requirement): Badge
         +award(badgeID, user): UserBadge
         +getBadges(userID): List~Badge~
+        %% NEW: For Gallery
+        +getAllBadgesWithStatus(userID): List~BadgeStatus~
         +checkEligibility(user): List~Badge~
     }
     
@@ -328,7 +362,7 @@ classDiagram
     class AchievementService {
         <<Service>>
         +create(name, description, tiers): Achievement
-        +earn(user, achievementType, eventPoints): boolean ' Updated for event points
+        +earn(user, achievementType, eventPoints): boolean
         +getAchievements(userID): List~Achievement~
         +checkProgress(user): AchievementProgress
     }
@@ -363,6 +397,8 @@ classDiagram
     class LeaderboardEntry {
         +leaderboard: Leaderboard
         +user: User
+        %% NEW: "Anonymous User" or username
+        +display_name: string
         +rank: int
         +score: int
     }
@@ -370,7 +406,10 @@ classDiagram
     class ReportService {
         <<Service>>
         +generateProgressReport(userID): ProgressReport
-        +generateDataVisualization(userID, type): Visualization
+        %% NEW: Split charts
+        +getPointsHistory(userID, timeframe): ChartData
+        %% NEW: Split charts
+        +getItemsLoggedHistory(userID, timeframe): ChartData
         +generateCommunityStats(): CommunityStats
     }
     
@@ -378,9 +417,11 @@ classDiagram
         +user: User
         +message: text
         +notification_type: string
-        +event: Event ' optional
+        +event: Event
         +date: datetime
         +is_read: boolean
+        %% NEW: For rich data (location, date)
+        +payload: json
     }
     
     class NotificationService {
@@ -392,7 +433,7 @@ classDiagram
         +clear(userID): boolean
     }
     
-    %% Administration and Moderation
+    %% Administration
     class AdminService {
         <<Service>>
         +manageAccount(userID, action): boolean
@@ -404,16 +445,6 @@ classDiagram
         +manageChallenge(challengeID, action): boolean
         +awardPoints(userID, points, reason): boolean
         +manageEventType(eventTypeID, action): boolean
-    }
-    
-    class ModeratorService {
-        <<Service>>
-        +reviewContent(contentID): ModeratorDecision
-        +warnUser(userID, reason): boolean
-        +suspendUser(userID, duration, reason): boolean
-        +escalateIssue(issueID, notes): boolean
-        +sendMessage(userID, message): boolean
-        +moderateEventInteraction(interactionID, action): boolean
     }
     
     %% Relationships
@@ -446,6 +477,8 @@ classDiagram
     
     %% Content relationships
     WasteCategory "1" -- "*" WasteLog : categorizes
+    %% NEW: Hierarchy
+    WasteCategory "1" -- "*" WasteCategory : parent_category
     WasteCategory "1" -- "*" Goal : targets
     WasteCategory "1" -- "*" Tip : belongs to
     WasteCategory "1" -- "*" EcoProduct : belongs to
@@ -488,9 +521,11 @@ classDiagram
     AdminService -- WasteCategory : approves
     AdminService -- Challenge : manages
     AdminService -- EventType : manages
-    ModeratorService -- Tip : moderates
-    ModeratorService -- User : moderates
-    ModeratorService -- EventInteraction : moderates
+    ModerationService -- Tip : moderates
+    ModerationService -- User : moderates
+    ModerationService -- EventInteraction : moderates
+    %% NEW
+    ModerationService -- BlacklistedTerm : uses
     EventService -- Event : manages
     EventService -- EventType : manages
     EventInteractionService -- EventInteraction : manages
