@@ -2,4 +2,4 @@
 - Participated to Milestone 3 Customer Presentation.
 - Completed the `4.2 Status of Requirements` and `4.5 Utilized Standards` sections of Milestone 3 Report. [issue #379](https://github.com/bounswe/bounswe2025group3/issues/379) [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025)
 - Added issues and pull requests to project schedule. [project roadmap](https://github.com/orgs/bounswe/projects/124)
-- Updated the `Use Case Diagram` and `Class Diagram` according to final design.[Use Case Diagram](https://github.com/bounswe/bounswe2025group3/wiki/Use-Case-Diagram) [Class Diagram](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025)
+- Updated the `SRS` the `Use Case Diagram` and `Class Diagram` according to final design. [SRS](https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements) [Use Case Diagram](https://github.com/bounswe/bounswe2025group3/wiki/Use-Case-Diagram) [Class Diagram](https://github.com/bounswe/bounswe2025group3/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025)
