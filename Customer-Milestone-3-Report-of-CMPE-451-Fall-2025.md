@@ -14,7 +14,7 @@
 [Name][Summary][Link #1], [Link #2]
 
 ---
-| **Selman Akman** | Led frontend web development for Events, Stats, & Profile. Implemented **Anonymous Mode** (Privacy), **Blacklist Validation UI**, split **Personal Stats graphs** (UX), **Toast Notifications** (Gamification), and overhauled **Event Creation** flow. Also managed the **Acceptance Test Plan** & **Demo Strategy**. | [Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346), [Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359), [Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389), [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349), [Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385), [PR #383](https://github.com/bounswe/bounswe2025group3/pull/383), [PR #373](https://github.com/bounswe/bounswe2025group3/pull/373), [PR #366](https://github.com/bounswe/bounswe2025group3/pull/366), [PR #365](https://github.com/bounswe/bounswe2025group3/pull/365), [PR #358](https://github.com/bounswe/bounswe2025group3/pull/358), [PR #367](https://github.com/bounswe/bounswe2025group3/pull/367) |
+| **Selman Akman** | Led frontend web development for Events, Stats, & Profile. Implemented **Anonymous Mode** (Privacy), **Blacklist Validation UI**, split **Personal Stats graphs** (UX), **Toast Notifications** (Gamification), and overhauled **Event Creation** flow. Also managed the **Acceptance Test Plan** & **Demo Strategy** and finalized **Design Artifacts** (SRS/UML). | [Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346), [Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359), [Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389), [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349), [Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385), [Issue #414](https://github.com/bounswe/bounswe2025group3/issues/414), [PR #383](https://github.com/bounswe/bounswe2025group3/pull/383), [PR #373](https://github.com/bounswe/bounswe2025group3/pull/373), [PR #366](https://github.com/bounswe/bounswe2025group3/pull/366), [PR #365](https://github.com/bounswe/bounswe2025group3/pull/365), [PR #358](https://github.com/bounswe/bounswe2025group3/pull/358), [PR #367](https://github.com/bounswe/bounswe2025group3/pull/367) |
 
 ---
 
@@ -271,13 +271,14 @@ Below are the specific standards addressed or improved significantly between Mil
    - Implementing Data Visualization improvements (Charts/Stats) based on customer feedback (MS2).
    - Ensuring GDPR/Privacy compliance through the implementation of Anonymous Mode.
    - Managing Localization (i18n) and UI/UX refinements across the application.
-   - Managing Acceptance Test planning and Demo Strategy documentation.
+   - Managing Acceptance Test planning and Demo Strategy documentation, and Final Design Artifacts (SRS/UML (Use Case, Class, Sequence) Diagrams).
 
 2. **Main Contributions:**
    - **Events Module Overhaul:** Updated both frontend and backend (Serializers) to support new event fields (duration, equipment, location details).
    - **Personal Stats & Visualization:** Refactored the Personal Stats page by splitting confusing combined graphs into clear, dynamic charts and implemented a "Level/Progress" system.
    - **Privacy Features:** Implemented the "Anonymous Mode" allowing users to hide their identity on the Leaderboard and Profile settings.
    - **Gamification & Feedback:** Implemented the instant Feedback System, fixed Badge logic, and added the UI for Blacklist word validation to SignUp, Profile and Event Pages.
+   - **Design Artifacts & UML Compliance:** Finalized the SRS, Use Case, and Class diagrams to reflect Milestone 3 features. Refactored multiple Sequence Diagrams to comply with feedback regarding correct return arrow notation (depicting data returns instead of method calls).
    - **Backend Reliability:** Fixed critical bugs regarding user event participation/like states.
    - **Documentation & Planning:** Prepared the Acceptance Test Plan (Lab 8) and the Milestone 3 Demo Strategy.
 
@@ -287,9 +288,9 @@ Below are the specific standards addressed or improved significantly between Mil
       - **[Feature] Implement Anonymous Mode ([Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359)):** Developed the full stack logic (Backend model update + Frontend UI) to mask user data on the leaderboard.
       - **[Fix] Update EventSerializer to Expose New Fields ([Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389)):** Solved a critical data sync issue where new event details were not persisting by updating Django serializers.
    2. **Non-Code-Related:**
-      - **[Docs] Acceptance Test Planning ([Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338)):** Structured the acceptance test plan and defined the methodology for Lab 8 requirements review.
-      - **[Docs] Milestone 3 Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** Analyzed previous feedback to restructure the demo narrative, focusing on user feedback loops and data clarity.
-      - **[Task] Merge Conflict Resolution ([Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385)):** Resolved complex conflicts in `PersonalStats.js` and localization files to ensure a stable release candidate.
+      - **[Docs] Finalize Design Artifacts & Sequence Diagram Refinement ([Issue #414](https://github.com/bounswe/bounswe2025group3/issues/414)):** Synchronized SRS, Use Case, and Class diagrams with v1.0.0 features. Specifically addressed instructor feedback on Sequence Diagrams by correcting return arrow notation to depict data returns instead of method calls across 7+ diagrams (e.g., Event Management, Admin Flows).
+      - **[Docs] Milestone 3 Planning & Acceptance Strategy ([Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** Structured the Acceptance Test Plan for Lab 8 methodology and analyzed previous feedback to restructure the Milestone 3 Demo narrative, ensuring a focus on user feedback loops and data clarity.
+      - **[Task] Merge Conflict Resolution ([Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385)):** Resolved complex conflicts in `PersonalStats.js` and localization files to ensure a stable release candidate during the integration of final features.
 
 4. **Pull Requests:**
    - **[PR #383](https://github.com/bounswe/bounswe2025group3/pull/383):** fix: Improve logic and UI for Personal Stats, Leaderboard, and Dashboard.
