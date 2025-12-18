@@ -165,7 +165,7 @@ end
 
 ## Complete Challenge Sequence Diagram
 ### Diagram
-![image](https://github.com/user-attachments/assets/9d0a8ebb-7ab5-424f-a989-cbe58ebb3a9c)
+![image](https://github.com/user-attachments/assets/59fc3aca-eb35-456a-8dd3-b88c9619ec67)
 ### Code
 ```plantuml
 @startuml
@@ -186,24 +186,24 @@ alt User Authenticated
         alt Challenge Completed
             ChallengeObj --> ChallengeService: progressData(completed=true)
             ChallengeService -> ChallengeObj: markComplete(userID, challengeID)
+            ChallengeObj --> ChallengeService: status(Completed)
             ChallengeService -> AchievementService: earn(userID, points, challengeID)
             AchievementService -> UserObj: updateScore(points)
-            UserObj --> AchievementService: scoreUpdated()
-            AchievementService --> ChallengeService: achievementEarned()
+            UserObj --> AchievementService: newTotalScore
+            AchievementService --> ChallengeService: achievementData
             ChallengeService --> User: showConfirmation("Challenge completed! Points awarded")
         else Not Completed
             ChallengeObj --> ChallengeService: progressData(completed=false)
             ChallengeService --> User: showMessage("Challenge not yet completed")
         end
     else Challenge Not Found
-        ChallengeObj --> ChallengeService: error("Challenge not found")
+        ChallengeObj --> ChallengeService: null
         ChallengeService --> User: showError("Invalid challenge ID")
     end
 else User Not Authenticated
-    UserObj --> ChallengeService: error("User not found")
+    UserObj --> ChallengeService: null
     ChallengeService --> User: showError("Please log in to complete a challenge")
 end
-
 @enduml
 ```
 
