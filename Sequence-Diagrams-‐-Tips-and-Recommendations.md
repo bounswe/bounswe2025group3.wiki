@@ -215,7 +215,7 @@ end
 
 ## Reward Tip Contribution Sequence Diagram
 ### Diagram
-![image](https://github.com/user-attachments/assets/e11147ca-1f5e-4031-b872-e2bc7997c098)
+![image](https://github.com/user-attachments/assets/6969e780-a9b9-469e-a188-de605af1b2a6)
 ### Code
 ```plantuml
 @startuml
@@ -233,16 +233,15 @@ alt Admin Authorized
         TipObj --> TipService: tipData(contributorID)
         TipService -> AchievementService: earn(contributorID, rewardPoints, "Tip Contribution")
         AchievementService -> UserObj: updateScore(contributorID, rewardPoints)
-        UserObj --> AchievementService: scoreUpdated()
-        AchievementService --> TipService: rewardAssigned()
+        UserObj --> AchievementService: newScore
+        AchievementService --> TipService: rewardStatus(Success)
         TipService --> Admin: showConfirmation("Reward assigned for tip")
     else Tip Not Found
-        TipObj --> TipService: error("Tip not found")
+        TipObj --> TipService: null
         TipService --> Admin: showError("Invalid tip ID")
     end
 else Unauthorized
     TipService --> Admin: showError("Admin access required")
 end
-
 @enduml
 ```
