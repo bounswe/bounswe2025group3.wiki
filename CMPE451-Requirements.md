@@ -53,7 +53,8 @@
 1.1.1.6 Users shall have a unique username visible to other users.<br>
 1.1.1.7 Users shall be able to set their own passwords, but they must meet minimum security requirements (e.g., at least 8 characters including letters and numbers).<br>
 1.1.1.8 Users should have the option to log in via Google and Github. (optional).<br>
-1.1.1.9 Users shall be able to reset their password using a "Forgot Password" feature.
+1.1.1.9 Users shall be able to reset their password using a "Forgot Password" feature.  
+1.1.1.10 Users shall be able to toggle "Anonymous Mode" in their profile settings to hide their identity on public leaderboards while still participating in rankings.
 
 #### 1.1.2 Account Management Requirements
 
@@ -203,11 +204,10 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 #### 1.6.2 Data Visualization Requirements
 
 1.6.2.1 The system shall provide a “Your Impact → Community” view that attributes a user’s logged actions and challenge results to community totals (e.g., “You contributed 2.3% of plastic reduction this month”).<br>
-1.6.2.2 The system should generate progress reports with data visualizations, including:
-  * Pie charts to show waste distribution by type for category-based breakdown (Plastic: 20%, Paper: 30%, Battery: 10% etc.)
-  * Bar charts to show waste trends over time for time-based tracking (January, February, March comparison, January vs. February waste reduction etc.)
-
-(optional)<br>
+1.6.2.2 The system shall generate personal progress reports with split data visualizations to ensure clarity:
+  * **Points History Graph:** A line/area chart showing points earned over time.
+  * **Items Logged Graph:** A bar chart showing the breakdown of waste items by category/quantity.
+  * **Sub-category Breakdown:** Detailed view of specific items (e.g., Lithium Batteries).<br>
 
 1.6.2.3 The system should provide a community impact dashboard (global/city/team) showing total reductions, trends, and category breakdowns with timeframe filters and a visible “last updated” timestamp. (optional)<br>
 
@@ -252,6 +252,7 @@ To encourage waste prevention, users can earn extra points for actions beyond ju
 | Challenge Champion   | Complete **5 community challenges**        | 🏆 Extra challenge score                |
 | Zero Waste Legend    | Reach **5,000+ score**                     | 🌍💚 Name displayed in "Hall of Fame"  |
 
+1.6.3.10 The system shall provide a Badge Gallery view that displays all available badges, distinguishing between "Earned" (colored) and "Locked" (grayed-out/dimmed) badges to motivate users.
 
 #### 1.6.4 Community Activity Updates Requirements
 
@@ -279,7 +280,11 @@ To incorporate the instructor's request for an events/forum screen into the exis
   - **Event Type**: Selected from the predefined list.  
   - **Title**: Auto-generated based on the event type but editable to allow customization (e.g., "Plastic-Free Week 2025").  
   - **Date and Time**: Start and end date/time for the event.  
-  - **Location**: City and country, selected from a dropdown to standardize input.  
+  - **Location**: City and country, selected from a dropdown to standardize input. 
+  - **Exact Location**: Specific address or landmark description.  
+  - **District**: Specific district within the city.  
+  - **Duration**: Estimated duration of the event (in minutes/hours).  
+  - **Equipment Needed**: List of items participants should bring (e.g., gloves, bags).   
   - **Photo**: An optional image upload to visually represent the event.  
   - **Description**: A short text field (max 100 characters) for a brief introduction to the event.  
 
@@ -425,6 +430,7 @@ To incorporate the instructor's request for an events/forum screen into the exis
 2.5.5.2 Each recognition event (badge, eco-forest growth, etc.) shall be securely logged to prevent tampering.<br>
 2.5.5.3 User feedback data shall be moderated and monitored for abusive content by Moderators.<br>
 2.5.5.4 All feedback and recognition features shall respect user privacy preferences (e.g., anonymous participation).<br>
+2.5.5.5 The system shall implement an automated Blacklist Validation mechanism that prevents users from saving content (Bios, Event Descriptions) containing prohibited words, providing immediate localized feedback.
 
 #### 2.5.6 Privacy Requirements
 
