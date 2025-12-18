@@ -1,6 +1,6 @@
 ## Create Event
 ### Diagram
-![image](https://github.com/user-attachments/assets/6a4bb5f0-e119-4138-832c-6f66bd65f600)
+![image](https://github.com/user-attachments/assets/cab8e357-5a06-4063-b278-0dc26fe99637)
 ### Code
 ```plantuml
 @startuml
@@ -14,12 +14,11 @@ alt Valid Input
     EventService -> EventTypeObj: getEventType(eventTypeID)
     EventTypeObj --> EventService: eventTypeData
     EventService -> EventObj: createEvent(title, eventType, startDate, endDate, location, photo, description, status=Active)
-    EventObj --> EventService: eventCreated(eventID)
+    EventObj --> EventService: eventID
     EventService --> Creator: showConfirmation("Event " + title + " created")
 else Invalid Input
     EventService --> Creator: showError("Invalid event details")
 end
-
 @enduml
 ```
 ## Manage Event Types
@@ -110,7 +109,7 @@ end
 ## Interact Event
 ### Diagram
 
-![image](https://github.com/user-attachments/assets/3d4e7cc9-a05e-49db-a334-09bf67408285)
+![image](https://github.com/user-attachments/assets/92306c44-f250-40e7-a4f5-1b3cf2358421)
 
 ### Code
 
@@ -127,20 +126,19 @@ alt User Logged In
     AuthService --> InteractionService: userData(userID)
     alt Action = Mark Attendance
         InteractionService -> InteractionObj: markAttendance(eventID, userID, value=Attending/Not Attending)
-        InteractionObj --> InteractionService: attendanceUpdated()
+        InteractionObj --> InteractionService: attendanceStatus
         InteractionService --> User: showConfirmation("Attendance updated")
     else Action = Add Emoji
         InteractionService -> InteractionObj: addEmojiReaction(eventID, userID, value=emoji)
-        InteractionObj --> InteractionService: reactionUpdated()
+        InteractionObj --> InteractionService: reactionStatus
         InteractionService --> User: showConfirmation("Reaction added")
     else Invalid Action
         InteractionService --> User: showError("Invalid action")
     end
 else Not Logged In
-    AuthService --> InteractionService: error("User not authenticated")
+    AuthService --> InteractionService: null
     InteractionService --> User: redirectToLogin()
 end
-
 @enduml
 ```
 ## Receive Event Notifications
