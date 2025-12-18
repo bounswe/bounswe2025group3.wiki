@@ -93,7 +93,7 @@ These requirements remain stable and fully operational.
 
 #### 5. De-scoped / Future Work
 * 🔄 **1.5.1.8 Friend Challenges:** Direct 1-on-1 challenges between friends were de-scoped to focus on the Community Event system and Privacy features.
-* 🔄 **1.2.1.5 Auto-GPS Location:** While "District" and "City" selection is implemented via robust dropdown pickers, fully automatic GPS coordinate detection was deferred to future versions to prioritize the "Anonymous Mode" privacy feature.
+* 🔄 **1.2.1.5 Auto-GPS Location:** While "District" and "City" selection is implemented via robust dropdown pickers, fully automatic GPS coordinate detection was deferred to future versions to prioritize the "Anonymous Mode" privacy and blacklist features and feedback refinements.
 
 ### 4.3 API Endpoints
 
