@@ -1,7 +1,7 @@
 ## Use Case Diagram
 
 ### Diagram
-![Use Case Diagram](https://github.com/user-attachments/assets/e45bfa00-2390-4b96-b7f2-6cc9322f5e74)
+![ZLbBRnmt3BuliFz1y25f3edHMz534SUlfdKAmu_aBC_8kq9cHziPZPrjqVzUYdfIqenzINRuaH95KYH5Vnmr7_IqwzQhJZngfXKRv6QhMIi7qMYf-lLglNhBpiIZx0NJMy5uezKmhbVuFxiVnU1_dxGxsVkFBweL0uTVTe7BGKrxDes2DNmK8tiuiCUfnnrun_WWE82otx0zRxx](https://github.com/user-attachments/assets/9709699e-062f-49a5-a044-526a8c00d5c6)
 
 ### Code
 ```plantuml
@@ -17,15 +17,19 @@ actor Moderator
 package "User & Account Management" {
   usecase "Sign Up" as SignUp
   usecase "Log In" as Login
-  usecase "Login via Google/GitHub" as ThirdPartyLogin
+  u
+![ZLbBRnmt3BuliFz1y25f3edHMz534SUlfdKAmu_aBC_8kq9cHziPZPrjqVzUYdfIqenzINRuaH95KYH5Vnmr7_IqwzQhJZngfXKRv6QhMIi7qMYf-lLglNhBpiIZx0NJMy5uezKmhbVuFxiVnU1_dxGxsVkFBweL0uTVTe7BGKrxDes2DNmK8tiuiCUfnnrun_WWE82otx0zRxx](https://github.com/user-attachments/assets/22289a24-f900-4b7a-acb4-9ee98061c37e)
+secase "Login via Google/GitHub" as ThirdPartyLogin
   usecase "Reset Password" as ResetPassword
   usecase "View Profile" as ViewProfile
   usecase "Edit Profile" as EditProfile
   usecase "Upload Profile Picture" as UploadProfilePic
   usecase "Add Bio/Description" as AddBio
+  usecase "Toggle Anonymous Mode" as ToggleAnonymous
   usecase "Set User Location" as SetLocation
   usecase "Enable/Disable Notifications" as ManageNotifications
   usecase "Delete/Deactivate Account" as DeleteAccount
+  usecase "Change Language (i18n)" as ChangeLanguage
 }
 
 package "Admin Management" {
@@ -51,9 +55,9 @@ package "Waste Tracking & Scoring" {
   usecase "View Waste Logs" as ViewWasteLogs
   usecase "Request Custom Waste Category" as RequestCustomCategory
   usecase "Upload Waste Photo" as UploadWastePhoto
-  ' optional
   usecase "View Waste Reduction Suggestions" as ViewSuggestions
   usecase "View Scoring System" as ViewScoring
+  usecase "View Category Info" as ViewCategoryInfo
 }
 
 package "Goal Management" {
@@ -71,7 +75,6 @@ package "Tips & Recommendations" {
   usecase "Submit Tips" as SubmitTips
   usecase "View Trending Tips" as ViewTrendingTips
   usecase "View Eco-Friendly Products" as ViewEcoProducts
-  ' optional
   usecase "Reward Tip Contribution" as RewardTipContribution
 }
 
@@ -81,9 +84,7 @@ package "Challenge & Activity Tracking" {
   usecase "Track Challenge Progress" as TrackChallengeProgress
   usecase "Complete Challenge" as CompleteChallenge
   usecase "Exit Challenge" as ExitChallenge
-  ' optional
   usecase "Form/Join Team" as JoinTeam
-  ' optional
   usecase "Track Sustainable Activity" as TrackActivity
 }
 
@@ -92,6 +93,7 @@ package "Events Management" {
   usecase "Manage Event Types" as ManageEventTypes
   usecase "View Events" as ViewEvents
   usecase "Filter Events" as FilterEvents
+  usecase "View Event Details" as ViewEventDetails
   usecase "Interact with Event" as InteractEvent
   usecase "Receive Event Notifications" as ReceiveEventNotifications
   usecase "Send Event Announcements" as SendEventAnnouncements
@@ -102,7 +104,7 @@ package "Achievements & Rewards" {
   usecase "View Leaderboard" as ViewLeaderboard
   usecase "Filter Leaderboard" as FilterLeaderboard
   usecase "View Progress Reports" as ViewProgressReports
-  usecase "View Data Visualizations" as ViewDataViz
+  usecase "View Personal Stats (Split Charts)" as ViewDataViz
   usecase "View Community Statistics" as ViewCommunityStats
   usecase "Earn Achievements" as EarnAchievements
   usecase "View Rewards" as ViewRewards
@@ -127,10 +129,12 @@ User --> ViewProfile
 User --> EditProfile
 User --> ManageNotifications
 User --> DeleteAccount
+User --> ChangeLanguage
 User --> LogWaste
 User --> ViewWasteLogs
 User --> RequestCustomCategory
 User --> ViewScoring
+User --> ViewCategoryInfo
 User --> SetGoal
 User --> CreateCustomGoal
 User --> EditGoal
@@ -147,6 +151,7 @@ User --> ExitChallenge
 User --> JoinTeam
 User --> ViewEvents
 User --> FilterEvents
+User --> ViewEventDetails
 User --> InteractEvent
 User --> ReceiveEventNotifications
 User --> EarnEventPoints
@@ -187,12 +192,14 @@ ThirdPartyLogin ..> Login : "extends"
 UploadProfilePic ..> EditProfile : "extends"
 AddBio ..> EditProfile : "extends"
 SetLocation ..> EditProfile : "extends"
+ToggleAnonymous ..> EditProfile : "extends"
 
 ' Waste Tracking & Scoring
 UploadWastePhoto ..> LogWaste : "extends"
 ViewWasteLogs ..> LogWaste : "includes"
 ViewSuggestions ..> LogWaste : "includes"
 RequestCustomCategory ..> ApproveCustomCategory : "extends"
+ViewCategoryInfo ..> LogWaste : "extends"
 
 ' Goal Management
 SetGoal ..> SelectGoal : "includes"
@@ -214,7 +221,9 @@ CompleteChallenge ..> EarnAchievements : "includes"
 ' Events Management
 CreateEvent ..> ManageEventTypes : "includes"
 ViewEvents ..> FilterEvents : "includes"
-InteractEvent ..> Login : "includes" ' Requires login for interaction
+ViewEventDetails ..> ViewEvents : "extends"
+InteractEvent ..> ViewEventDetails : "extends"
+InteractEvent ..> Login : "includes"
 InteractEvent ..> ReceiveEventNotifications : "extends"
 InteractEvent ..> EarnEventPoints : "includes"
 ModerateEventInteractions ..> InteractEvent : "extends"
@@ -244,3 +253,4 @@ ManageNotifications ..> ReceiveNotifications : "includes"
 
 @enduml
 ```
+
