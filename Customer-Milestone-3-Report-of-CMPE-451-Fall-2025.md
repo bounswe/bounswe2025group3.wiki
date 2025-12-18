@@ -11,9 +11,80 @@
 
 ### 4.2 Status of Requirements
 
-* **Completed:** [List Requirement IDs]
-* **In Progress:** [List Requirement IDs]
-* **Not Started:** [List Requirement IDs]
+This section details the final status of the project requirements at the end of Milestone 3. It highlights how we addressed the "Needs Refinement" items from Milestone 2 and introduces the new features implemented for the final release.
+
+**Legend:**
+* ✅ **Completed:** Implemented, tested, and deployed in the final release.
+* ⚠️ **Partially Completed:** Functional but may have minor limitations.
+* 🔄 **Future Work:** De-scoped or planned for post-release versions.
+
+#### 1. Refinements & UX Overhaul (Addressing Milestone 2 Feedback)
+This section covers features that were present in Milestone 2 but required specific improvements based on user and instructor feedback.
+
+* **1.6.2 Data Visualization (Personal Stats)**
+    * **Requirement:** Users should clearly understand the relationship between their logs and their scores.
+    * **Milestone 2 Status:** ⚠️ *Confusing.* A single bar chart combined both points and items, making it hard to read.
+    * ✅ **Milestone 3 Resolution:**
+        * **Split Graphs:** We decoupled the visualization into two distinct charts: **"Points History"** (Line Chart) and **"Items Logged Breakdown"** (Bar Chart).
+        * **Dynamic Filtering:** Added fully functional time-based filtering (Daily, Weekly, Monthly, Yearly) for both charts.
+
+* **1.6.3 Gamification & Feedback Loop**
+    * **Requirement:** Users need immediate gratification when performing sustainable actions.
+    * **Milestone 2 Status:** ⚠️ *Passive.* Badges were earned silently in the background.
+    * ✅ **Milestone 3 Resolution:**
+        * **Toast Notifications:** Integrated `react-toastify` to trigger immediate pop-ups for "Badge Unlocked," "Level Up," and "Tree Planted" events.
+        * **Next Step Widget:** Added a dashboard widget explicitly showing "X points needed for next level" to drive engagement.
+
+* **1.8.4 Rich Notifications**
+    * **Requirement:** Notifications should provide actionable details.
+    * **Milestone 2 Status:** ⚠️ *Basic.* Alerts only said "New Event Created."
+    * ✅ **Milestone 3 Resolution:**
+        * **Enhanced Payload:** Notifications now include **Event Date**, **Exact Location**, and **Equipment Needed** directly in the message body.
+        * **Polling:** Frontend polling implemented to fetch these notifications in real-time without page reloads.
+
+* **1.2.2 Waste Categorization**
+    * **Requirement:** Granular logging for high-impact items.
+    * **Milestone 2 Status:** ⚠️ *Generic.* "Batteries" was a single generic category.
+    * ✅ **Milestone 3 Resolution:**
+        * **Sub-categories:** Added specific types (e.g., Lithium-ion, AA, Car Battery) with distinct point values.
+        * **UI Update:** The Waste Log dropdown now supports grouped categories with scrollable capability.
+
+#### 2. New Features (Milestone 3 Implementations)
+This section details the major features developed specifically for the final milestone.
+
+* ✅ **2.5.6 Privacy & GDPR (Anonymous Mode):**
+    * **Feature:** Users can toggle `is_anonymous` in their profile settings.
+    * **Implementation:** The backend logic now intercepts the leaderboard response and masks the username of anonymous users (replacing it with "Anonymous User") while keeping their score visible for ranking.
+
+* ✅ **2.5.5 Moderation System (Blacklist):**
+    * **Feature:** Prevention of toxic or inappropriate content in the community.
+    * **Implementation:** Implemented a backend validator that rejects User Bios, Event Titles, or Descriptions containing banned words. Frontend catches these 400 errors and displays specific field-level validation messages.
+
+* ✅ **1.6.3.9 Badges Gallery:**
+    * **Feature:** A dedicated page to view all available achievements.
+    * **Implementation:** Created a "Trophy Case" view showing both earned (colored) and locked (greyscale) badges, motivating users to collect them all.
+
+* ✅ **1.8.1 Advanced Event Creation:**
+    * **Feature:** Detailed event logistics.
+    * **Implementation:** Added **District**, **Duration**, and **Equipment Needed** fields to the Event model. Replaced the image URL input with a native **Drag & Drop** file upload connected to Supabase Storage.
+
+#### 3. Core Foundation (Completed in M1 & M2)
+These requirements remain stable and fully operational.
+
+* ✅ **1.1 User & Account Management:** Registration, Login, Profile Management (w/ Photo Upload).
+* ✅ **1.2 Waste Tracking:** Core logging functionality with photo evidence.
+* ✅ **1.6.1 Leaderboard:** Global ranking system, now compatible with Anonymous mode.
+* ✅ **2.5.4 Internationalization (i18n):** Full Turkish/English support across Web and Mobile, including dynamic chart labels and database content.
+* ✅ **2.5.3 Inclusive Design:** High Contrast (Blue/Orange) theme and Color Blind friendly palettes are fully supported on all new M3 pages.
+
+#### 4. Mobile Application Parity
+* ✅ **Mobile Notifications:** Implementation of the Notifications tab on mobile with live backend synchronization.
+* ✅ **Mobile Badges:** Native mobile UI for the Badge system, mirroring the web experience.
+* ✅ **Live Stats:** Real-time synchronization of personal statistics graphs on the mobile dashboard.
+
+#### 5. De-scoped / Future Work
+* 🔄 **1.5.1.8 Friend Challenges:** Direct 1-on-1 challenges between friends were de-scoped to focus on the Community Event system and Privacy features.
+* 🔄 **1.2.1.5 Auto-GPS Location:** While "District" and "City" selection is implemented via robust dropdown pickers, fully automatic GPS coordinate detection was deferred to future versions to prioritize the "Anonymous Mode" privacy feature.
 
 ### 4.3 API Endpoints
 
