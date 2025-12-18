@@ -1,6 +1,6 @@
 ## Manage User Accounts
 ### Diagram
-![image](https://github.com/user-attachments/assets/b6ceaa25-3b9f-4707-849f-6a618b7a1c0d)
+![image](https://github.com/user-attachments/assets/5adc70f9-5ed7-421b-8861-0834e45b0ea7)
 ### Code
 ```plantuml
 @startuml
@@ -12,10 +12,10 @@ Admin -> AdminService: manageAccount(userID, action, data)
 alt Action = Create
     AdminService -> UserObj: createUser(username, email, password)
     alt Valid Input
-        UserObj --> AdminService: userCreated(userID)
+        UserObj --> AdminService: userID
         AdminService --> Admin: showConfirmation("User " + username + " created")
     else Invalid Input
-        UserObj --> AdminService: error("Invalid user data")
+        UserObj --> AdminService: error(Validation Error)
         AdminService --> Admin: showError("Invalid username or email")
     end
 else Action = Edit
@@ -23,10 +23,10 @@ else Action = Edit
     alt User Exists
         UserObj --> AdminService: userData
         AdminService -> UserObj: updateUser(userID, newData)
-        UserObj --> AdminService: userUpdated()
+        UserObj --> AdminService: updatedUserData
         AdminService --> Admin: showConfirmation("User updated")
     else User Not Found
-        UserObj --> AdminService: error("User not found")
+        UserObj --> AdminService: null
         AdminService --> Admin: showError("Invalid user ID")
     end
 else Action = Delete
@@ -34,14 +34,13 @@ else Action = Delete
     alt User Exists
         UserObj --> AdminService: userData
         AdminService -> UserObj: deleteUser(userID)
-        UserObj --> AdminService: userDeleted()
+        UserObj --> AdminService: success
         AdminService --> Admin: showConfirmation("User deleted")
     else User Not Found
-        UserObj --> AdminService: error("User not found")
+        UserObj --> AdminService: null
         AdminService --> Admin: showError("Invalid user ID")
     end
 end
-
 @enduml
 ```
 ## Review User Activity
@@ -136,7 +135,7 @@ end
 ## Approve Custom Waste Category
 
 ### Diagram
-![image](https://github.com/user-attachments/assets/d8811bc9-df60-4dfd-a133-1dbe30e3e272)
+![image](https://github.com/user-attachments/assets/b8b217ca-bb1c-4960-9e07-c5365b905b3c)
 
 ### Code
 ```plantuml
@@ -151,13 +150,14 @@ CategoryService -> CategoryObj: getCategory(categoryID)
 alt Valid Category
     CategoryObj --> CategoryService: categoryData(name, userID)
     CategoryService -> CategoryObj: updateCategory(status=approved, score, unit)
+    CategoryObj --> CategoryService: Success
     CategoryService -> NotificationService: sendApprovalNotification(userID, "Category " + name + " approved")
-    NotificationService --> Admin: showConfirmation("Category approved")
+    NotificationService --> CategoryService: notificationSent
+    CategoryService --> Admin: showConfirmation("Category approved")
 else Invalid Category
-    CategoryObj --> CategoryService: error("Category not found")
+    CategoryObj --> CategoryService: null
     CategoryService --> Admin: showError("Invalid category ID")
 end
-
 @enduml
 ```
 
@@ -214,7 +214,7 @@ end
 ## Award Challenge Points
 
 ### Diagram
-![image](https://github.com/user-attachments/assets/a24d3f36-0565-4aa1-a8c2-ab4167a70544)
+![image](https://github.com/user-attachments/assets/bd74b14f-63f9-4727-9d8a-3cadb43173e5)
 
 ### Code
 ```plantuml
@@ -233,13 +233,13 @@ alt Valid Completion
     AchievementService -> UserObj: getUser(userID)
     UserObj --> AchievementService: userData
     AchievementService -> UserObj: updateScore(points)
-    UserObj --> AchievementService: scoreUpdated()
-    AchievementService --> Admin: showConfirmation("Points awarded for challenge")
+    UserObj --> AchievementService: newTotalScore
+    AchievementService --> ChallengeService: Success
+    ChallengeService --> Admin: showConfirmation("Points awarded for challenge")
 else Invalid Completion
-    ChallengeObj --> ChallengeService: error("Invalid completion")
+    ChallengeObj --> ChallengeService: null
     ChallengeService --> Admin: showError("Invalid completion ID")
 end
-
 @enduml
 ```
 
