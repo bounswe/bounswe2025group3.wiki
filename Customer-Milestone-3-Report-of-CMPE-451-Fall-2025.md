@@ -136,7 +136,7 @@ These requirements remain stable and fully operational.
 * 🔄 **1.5.1.8 Friend Challenges:** Direct 1-on-1 challenges between friends were de-scoped to focus on the Community Event system and Privacy features.
 * 🔄 **1.2.1.5 Auto-GPS Location:** While "District" and "City" selection is implemented via robust dropdown pickers, fully automatic GPS coordinate detection was deferred to future versions to prioritize the "Anonymous Mode" privacy and blacklist features and feedback refinements.
 
-### 4.3 API Endpoints
+### 2.3 API Endpoints
 
 #### API Documentation
 
@@ -204,7 +204,7 @@ These requirements remain stable and fully operational.
     }
     ```
 
-### 4.4 User Interface / User Experience
+### 2.4 User Interface / User Experience
 
 #### Artifacts
 
@@ -225,7 +225,7 @@ These requirements remain stable and fully operational.
 * **Accessibility & Inclusivity:** [Text/Analysis]
 * **Ethical Considerations:** [Text/Analysis]
 
-### 4.5 Utilized Standards
+### 2.5 Utilized Standards
 
 #### Compliance Summary
 
@@ -271,7 +271,7 @@ Below are the specific standards addressed or improved significantly between Mil
     * **Error Identification:** Previously, backend errors for banned words returned generic 400 alerts. We refactored this to parse the specific field (e.g., `bio`, `event_title`) causing the error. Now, the UI displays a localized error message *directly below the input field* with a red border, helping screen reader users and those with cognitive disabilities identify exactly where the error occurred.
     * **Contrast:** We updated the `EventCreate` form and `PersonalStats` charts to fully support the "High Contrast (Blue/Orange)" theme. Global CSS variables were introduced to ensure that all new input fields and text elements meet the 4.5:1 contrast ratio required by AA standards.
 
-### 4.6 Testing & Quality Assurance
+### 2.6 Testing & Quality Assurance
 
 #### Test Execution Reports
 
@@ -295,7 +295,7 @@ Below are the specific standards addressed or improved significantly between Mil
 
 ---
 
-## 5. Individual Contributions
+## 3. Individual Contributions
 
 ### [Member Name] ([Subgroup])
 
@@ -396,7 +396,7 @@ Below are the specific standards addressed or improved significantly between Mil
 ---
 
 
-## 6. Final Software Release & Setup
+## 4. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
 * **Live Deployment:** [https://ecochallenge.onrender.com/](https://ecochallenge.onrender.com/)
