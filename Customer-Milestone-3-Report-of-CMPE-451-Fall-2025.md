@@ -139,69 +139,109 @@ These requirements remain stable and fully operational.
 
 #### API Documentation
 
-* [Link to your live API documentation]
+* [Local link to API Doc](http://127.0.0.1:8000/api/docs/#/)
+* [Deployed link to API Doc](https://ecochallenge-backend-377411205810.us-central1.run.app/api/docs/#/)
+
+For the scenarios below, I am using a user with username "john_mrrobot" and password "johnsifre". 
+
+
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2MTc3NzIxLCJpYXQiOjE3NjYxNzU5MjEsImp0aSI6IjhiOWU5NGVhOTYzMzRmZDZhNGJkYmU0ZDJkZTU0YjYyIiwidXNlcl9pZCI6IjMwIiwiZW1haWwiOiJqb2huQGdtYWlsLmNvbSIsInJvbGUiOiJVU0VSIn0.9fWW3YNzlIpErVtJpcwbXEj9UlNE819Tz1KAatWzwoo"
 
 #### Sample Usage Scenarios
 
-##### Scenario 1: [Name of Scenario]
+##### Scenario 1: John Logins 
 
-* **Endpoint:** `[METHOD] /api/path`
-* **Scenario Description:** [Description]
+* **Endpoint:** `[POST] /api/auth/login/`
+* **Scenario Description:** John, a 30 year old radical environmentalist, wants to promote the event he organized and for this purpose, he logs in.
+
 * **The Request:**
     ```bash
-    curl -X POST "[https://api.example.com/path](https://api.example.com/path)" \
+    curl -X POST "https://ecochallenge-backend-377411205810.us-central1.run.app/api/auth/login/" \
       -H "Authorization: Bearer token" \
       -H "Content-Type: application/json" \
       -d '{
-        "field": "value"
+        "email": "john@gmail.com",
+        "password": "johnsifre"
       }'
     ```
 * **The Response:**
     ```json
     {
-      "field": "value"
+    "refresh":  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2NjI2Mzk2NywiaWF0IjoxNzY2MTc3NTY3LCJqdGkiOiI5NzNjM2Y3OGM2ZmI0MzhlOWQ1ZTk2YWZhYjY0NTdiMiIsInVzZXJfaWQiOiIzMCIsImVtYWlsIjoiam9obkBnbWFpbC5jb20iLCJyb2xlIjoiVVNFUiJ9.kndrcqMmNAyeY5MQMJ_f6YU7i6PoLXhj-IMgmDjH1Ps",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2MTc5MzY3LCJpYXQiOjE3NjYxNzc1NjcsImp0aSI6IjA3MjZjMmRkOGRlMDRkN2RiMDkxNmQ2ZmM2NzBiZWIyIiwidXNlcl9pZCI6IjMwIiwiZW1haWwiOiJqb2huQGdtYWlsLmNvbSIsInJvbGUiOiJVU0VSIn0.n_lS4T8hd5G9WNaitPvLTnVqMjN0GvqPvOWnjoxrvKI",
+    "role": "USER",
+    "email": "john@gmail.com",
+    "user_id": 30
     }
     ```
 
-##### Scenario 2: [Name of Scenario]
+##### Scenario 2: John Tries to Create Event
 
-* **Endpoint:** `[METHOD] /api/path`
-* **Scenario Description:** [Description]
+* **Endpoint:** `[POST] /api/v1/events/events/`
+* **Scenario Description:** In order to announce his new event in Ankara, John creates an event by giving location, date and a definition. Known for his dirty-mouth, John explains his ideas about luxury, too explicitly. Therefore he can't create the event.
 * **The Request:**
     ```bash
-    curl -X POST "[https://api.example.com/path](https://api.example.com/path)" \
+    curl -X POST "https://ecochallenge-backend-377411205810.us-central1.run.app/api/v1/events/events/" \
       -H "Authorization: Bearer token" \
       -H "Content-Type: application/json" \
       -d '{
-        "field": "value"
+          "title": "Clothing Swap Night",
+          "description": "Who doesn't hate spending money? I surely do! Let's stop it and swap our clothes!",
+          "location": "Ankara",
+          "date": "2025-12-19T21:00:00.712Z",
+          "exact_location": "Kızılay AVM"
       }'
     ```
 * **The Response:**
+    _400 BAD REQUEST_
     ```json
     {
-      "field": "value"
+    "description": [
+        "Description contains banned word: 'hate'"
+    ]
     }
     ```
 
-##### Scenario 3: [Name of Scenario]
+##### Scenario 3: John Displaying Badges
 
-* **Endpoint:** `[METHOD] /api/path`
-* **Scenario Description:** [Description]
+* **Endpoint:** `[GET] /api/v1/rewards/badges/me/`
+* **Scenario Description:** John wonders whether he has any badges so far, and how he can manage to earn some.
 * **The Request:**
     ```bash
-    curl -X POST "[https://api.example.com/path](https://api.example.com/path)" \
+    curl -X GET "https://ecochallenge-backend-377411205810.us-central1.run.app/api/v1/rewards/badges/me/" \
       -H "Authorization: Bearer token" \
       -H "Content-Type: application/json" \
-      -d '{
-        "field": "value"
-      }'
     ```
 * **The Response:**
     ```json
+    [
     {
-      "field": "value"
-    }
+        "id": 1,
+        "code": "first_step",
+        "name": "First Step",
+        "icon": "🎖",
+        "description": "Log your first waste item",
+        "earned": true
+    },
+    {
+        "id": 2,
+        "code": "plastic_buster",
+        "name": "Plastic Buster",
+        "icon": "🥤",
+        "description": "Reduce 10 units of plastic waste",
+        "earned": true
+    },
+    {
+        "id": 3,
+        "code": "sustainability_streak",
+        "name": "Sustainability Streak",
+        "icon": "🔥",
+        "description": "Log waste for 14 days",
+        "earned": false
+    }...
+    ]
     ```
+
 
 ## 4.4 User Interface / User Experience
 
