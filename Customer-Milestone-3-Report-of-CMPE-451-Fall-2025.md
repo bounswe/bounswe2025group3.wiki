@@ -186,7 +186,7 @@ For the scenarios below, I am using a user with username "john_mrrobot" and pass
       -H "Content-Type: application/json" \
       -d '{
           "title": "Clothing Swap Night",
-          "description": "Who doesn't hate spending money? I surely do! Let's stop it and swap our clothes!",
+          "description": "Who does not hate spending money? I surely do! Let us stop it and swap our clothes!",
           "location": "Ankara",
           "date": "2025-12-19T21:00:00.712Z",
           "exact_location": "Kızılay AVM"
