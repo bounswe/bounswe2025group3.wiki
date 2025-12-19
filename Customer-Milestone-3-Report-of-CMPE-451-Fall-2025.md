@@ -9,8 +9,12 @@
 
 ## 1. Executive Summary
 #### Project Status
+We have completed our Web and Mobile application, including almost all the functionalities in the requirements specification, and deployed it to the [web address](https://ecochallenge.onrender.com/). Our current and latest application enables users to log their sustainability activities such as recycling or deposting waste or batteries, set goals for logs, keep track of their performance both visually and via badges, compete with others in leaderboard and interact with each other in real-life using the events. We believe that all those features allow us to realize our initial mission, which was to raise awareness about nature and helping people attending all kinds of environmental activities. 
+
+Our project is ended with the last demo presentation, the third one, where we showcased the latest features to the customer. In addition to this demo session, we made a release, which you may find in the Code page and also shared a report. 
 
 #### Status of Deliverables
+
 
 #### Final Release Notes
 
