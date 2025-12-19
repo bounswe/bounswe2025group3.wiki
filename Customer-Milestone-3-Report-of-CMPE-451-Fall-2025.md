@@ -8,21 +8,31 @@
 ---
 
 ## 1. Executive Summary
-#### Project Status
+#### 1.1 Project Status
 We have completed our Web and Mobile application, including almost all the functionalities in the requirements specification, and deployed it to the [web address](https://ecochallenge.onrender.com/). Our current and latest application enables users to log their sustainability activities such as recycling or deposting waste or batteries, set goals for logs, keep track of their performance both visually and via badges, compete with others in leaderboard and interact with each other in real-life using the events. We believe that all those features allow us to realize our initial mission, which was to raise awareness about nature and helping people attending all kinds of environmental activities. 
 
 Our project is ended with the last demo presentation, the third one, where we showcased the latest features to the customer. In addition to this demo session, we made a release, which you may find in the Code page and also shared a report. 
 
-#### Status of Deliverables
+#### 1.2 Status of Deliverables
 
 
-#### Final Release Notes
+#### 1.3 Final Release Notes
 
-#### Changes Based on Previous Milestones
 
-#### Reflections Related to the Final Demo
+#### 1.4 Changes Based on Previous Milestones
+Based on the feedbacks we got from the customers and also the experience we had in previous milestones, we decided to focus on standards that make our application more user-friendly. This led us to develop features such as anonymity or explicit content detection, in addition to improved UX features such as toast notifications. 
 
-#### What Could Have Been Done Differently
+The customer made us realized that our project was not informative enough about certain things in our application. To address this, we documented how we calculate the eco points and also prepared a badges tab in the application. Users are now able to see how exactly they can earn points and why is that so. 
+
+Also we agreed on creating a Project Plan from scratch for this milestone and adding our tasks and issues on this table, regularly, in order to keep track of our improvement more easily. We assigned a role for controlling this project plan.
+
+Since the time between the second and third milestone was limited, we did not implement a new page or a big feature from scratch. Instead, we fixed bugs, upgraded UI and added minor but powerful changes. It affected the project positively, in overall. 
+
+#### 1.5 Reflections Related to the Final Demo
+To better reflect the full potential of our app—especially the mobile version—we could have encouraged usage through a geo-location–based system instead of relying on text-field locations, offering a more realistic experience that is better integrated with the user’s surroundings. In this way, users would be able to see the events that will take place nearby them. Our current solution, notifications upon an event in the same city, seems so broad.
+
+#### 1.6 What Could Have Been Done Differently
+
 
 ### 
 ## 2. Progress Based on Teamwork
