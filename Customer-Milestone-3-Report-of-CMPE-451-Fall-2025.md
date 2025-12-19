@@ -6,17 +6,17 @@
 | **Group Number** | [Insert Group Number] |
 
 ---
-
-## 1. Executive Summary
-#### 1.1 Project Status
+# 3. Project Review
+## 3.1. Executive Summary
+#### 3.1.1 Project Status
 We have completed our Web and Mobile application, including almost all the functionalities in the requirements specification, and deployed it to the [web address](https://ecochallenge.onrender.com/). Our current and latest application enables users to log their sustainability activities such as recycling or deposting waste or batteries, set goals for logs, keep track of their performance both visually and via badges, compete with others in leaderboard and interact with each other in real-life using the events. We believe that all those features allow us to realize our initial mission, which was to raise awareness about nature and helping people attending all kinds of environmental activities. 
 
 Our project is ended with the last demo presentation, the third one, where we showcased the latest features to the customer. In addition to this demo session, we made a release, which you may find in the Code page and also shared a report. 
 
-#### 1.2 Status of Deliverables
+#### 3.1.2 Status of Deliverables
 
 
-#### 1.3 Final Release Notes
+#### 3.1.3 Final Release Notes
 In this release:
 * We added anonymity option for leaderboards, by which users can hide their identities.
 * We completed the Events, by adding additional fields (equipment, exact location and date) and integrating images.
@@ -27,7 +27,7 @@ In this release:
 * We increased the number of categories, by adding subcategories for batteries.
 
 
-#### 1.4 Changes Based on Previous Milestones
+#### 3.1.4 Changes Based on Previous Milestones
 Based on the feedbacks we got from the customers and also the experience we had in previous milestones, we decided to focus on standards that make our application more user-friendly. This led us to develop features such as anonymity or explicit content detection, in addition to improved UX features such as toast notifications. 
 
 The customer made us realized that our project was not informative enough about certain things in our application. To address this, we documented how we calculate the eco points and also prepared a badges tab in the application. Users are now able to see how exactly they can earn points and why is that so. 
@@ -36,10 +36,10 @@ Also we agreed on creating a Project Plan from scratch for this milestone and ad
 
 Since the time between the second and third milestone was limited, we did not implement a new page or a big feature from scratch. Instead, we fixed bugs, upgraded UI and added minor but powerful changes. It affected the project positively, in overall. 
 
-#### 1.5 Reflections Related to the Final Demo
+#### 3.1.5 Reflections Related to the Final Demo
 To better reflect the full potential of our app —especially the mobile version— we could have utilized a geo-location–based system instead of relying on text-field locations, offering a more realistic experience that is better integrated with the user’s surroundings. In this way, users would be able to see the events that will take place nearby them. Our current solution, notifications upon an event in the same city, seems too broad.
 
-#### 1.6 What Could Have Been Done Differently
+#### 3.1.6 What Could Have Been Done Differently
 * We could have used the project plan more actively from the very beginning and assigned tasks in advance to maintain a more structured workflow.
 * For deployment, we could have chosen a platform like DigitalOcean instead of Render, as Render’s free tier is quite limited in terms of performance and uptime.
 * Additionally, rather than deploying right before milestone deadlines, we could have deployed more frequently to proactively address potential conflicts and issues, helping us avoid last-minute crises.
@@ -47,9 +47,8 @@ To better reflect the full potential of our app —especially the mobile version
 * We could have prepared better for demo presentations, with well-scripted scenarios and more structured design, because they were the main interaction between us and customer.
 
 
-### 
-## 2. Progress Based on Teamwork
-### 2.1 Team Contribution Summary
+# 4. Progress Based on Teamwork
+## 4.1 Team Contribution Summary
 
 **Team MemberContributions (Summary)Major PRs/Issues**
 [Name][Summary][Link #1], [Link #2]
@@ -59,7 +58,7 @@ To better reflect the full potential of our app —especially the mobile version
 
 ---
 
-### 2.2 Status of Requirements
+## 4.2 Status of Requirements
 
 This section details the final status of the project requirements at the end of Milestone 3. It highlights how we addressed the "Needs Refinement" items from Milestone 2 and introduces the new features implemented for the final release.
 
@@ -136,7 +135,7 @@ These requirements remain stable and fully operational.
 * 🔄 **1.5.1.8 Friend Challenges:** Direct 1-on-1 challenges between friends were de-scoped to focus on the Community Event system and Privacy features.
 * 🔄 **1.2.1.5 Auto-GPS Location:** While "District" and "City" selection is implemented via robust dropdown pickers, fully automatic GPS coordinate detection was deferred to future versions to prioritize the "Anonymous Mode" privacy and blacklist features and feedback refinements.
 
-### 2.3 API Endpoints
+## 4.3 API Endpoints
 
 #### API Documentation
 
@@ -204,7 +203,7 @@ These requirements remain stable and fully operational.
     }
     ```
 
-### 2.4 User Interface / User Experience
+## 4.4 User Interface / User Experience
 
 #### Artifacts
 
@@ -225,7 +224,7 @@ These requirements remain stable and fully operational.
 * **Accessibility & Inclusivity:** [Text/Analysis]
 * **Ethical Considerations:** [Text/Analysis]
 
-### 2.5 Utilized Standards
+## 4.5 Utilized Standards
 
 #### Compliance Summary
 
@@ -271,7 +270,7 @@ Below are the specific standards addressed or improved significantly between Mil
     * **Error Identification:** Previously, backend errors for banned words returned generic 400 alerts. We refactored this to parse the specific field (e.g., `bio`, `event_title`) causing the error. Now, the UI displays a localized error message *directly below the input field* with a red border, helping screen reader users and those with cognitive disabilities identify exactly where the error occurred.
     * **Contrast:** We updated the `EventCreate` form and `PersonalStats` charts to fully support the "High Contrast (Blue/Orange)" theme. Global CSS variables were introduced to ensure that all new input fields and text elements meet the 4.5:1 contrast ratio required by AA standards.
 
-### 2.6 Testing & Quality Assurance
+## 4.6 Testing & Quality Assurance
 
 #### Test Execution Reports
 
@@ -295,7 +294,7 @@ Below are the specific standards addressed or improved significantly between Mil
 
 ---
 
-## 3. Individual Contributions
+# 5. Individual Contributions
 
 ### [Member Name] ([Subgroup])
 
@@ -396,7 +395,7 @@ Below are the specific standards addressed or improved significantly between Mil
 ---
 
 
-## 4. Final Software Release & Setup
+# 6. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
 * **Live Deployment:** [https://ecochallenge.onrender.com/](https://ecochallenge.onrender.com/)
