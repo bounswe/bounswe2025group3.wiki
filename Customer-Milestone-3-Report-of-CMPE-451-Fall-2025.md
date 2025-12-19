@@ -17,6 +17,14 @@ Our project is ended with the last demo presentation, the third one, where we sh
 
 
 #### 1.3 Final Release Notes
+In this release:
+* We added anonymity option for leaderboards, by which users can hide their identities.
+* We completed the Events, by adding additional fields (equipment, exact location and date) and integrating images.
+* We implemented a Badges page, which includes all the active/passive badges and explanations of each badge.
+* We released the explicit content control for Events and User fields.
+* We updated the Stats page, by giving more detail in terms of waste categories and also adding options for Monthly and Yearly timespans.
+* We added toast-notifications/feedback messages, to improve UX.
+* We increased the number of categories, by adding subcategories for batteries.
 
 
 #### 1.4 Changes Based on Previous Milestones
@@ -29,9 +37,14 @@ Also we agreed on creating a Project Plan from scratch for this milestone and ad
 Since the time between the second and third milestone was limited, we did not implement a new page or a big feature from scratch. Instead, we fixed bugs, upgraded UI and added minor but powerful changes. It affected the project positively, in overall. 
 
 #### 1.5 Reflections Related to the Final Demo
-To better reflect the full potential of our app—especially the mobile version—we could have encouraged usage through a geo-location–based system instead of relying on text-field locations, offering a more realistic experience that is better integrated with the user’s surroundings. In this way, users would be able to see the events that will take place nearby them. Our current solution, notifications upon an event in the same city, seems so broad.
+To better reflect the full potential of our app —especially the mobile version— we could have utilized a geo-location–based system instead of relying on text-field locations, offering a more realistic experience that is better integrated with the user’s surroundings. In this way, users would be able to see the events that will take place nearby them. Our current solution, notifications upon an event in the same city, seems too broad.
 
 #### 1.6 What Could Have Been Done Differently
+* We could have used the project plan more actively from the very beginning and assigned tasks in advance to maintain a more structured workflow.
+* For deployment, we could have chosen a platform like DigitalOcean instead of Render, as Render’s free tier is quite limited in terms of performance and uptime.
+* Additionally, rather than deploying right before milestone deadlines, we could have deployed more frequently to proactively address potential conflicts and issues, helping us avoid last-minute crises.
+* Although most of the team followed this practice, having everyone work consistently on the dev branch instead of main would have resulted in a much smoother development process, since resolving conflicts was time-consuming.
+* We could have prepared better for demo presentations, with well-scripted scenarios and more structured design, because they were the main interaction between us and customer.
 
 
 ### 
