@@ -4,6 +4,161 @@
 | :--- | :--- |
 | **Report Date** | 21.12.2025, 17:00 |
 | **Group Number** | [Insert Group Number] |
+---
+# 1. Weekly Reports and Meeting Notes
+## 1.1 Weekly Reports
+<details>
+ <summary>Ahmet Okta</summary>
+
+ - [09-22-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90AhmetOkta)
+ - [09-30-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9030%E2%80%90AhmetOkta)
+ - [10-06-AhmetOkta](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90AhmetOkta)
+
+</details>
+
+<details>
+<summary>Barathan Aslan</summary>
+
+ - [09-22-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90BarathanAslan)
+ - [09-29-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90BarathanAslan)
+ - [10-06-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90BarathanAslan)
+ - [10-13-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90BarathanAslan)
+ - [10-20-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90BarathanAslan)
+ - [11-03-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90BarathanAslan)
+ - [11-10-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90BarathanAslan)
+ - [11-17-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90BarathanAslan)
+ - [11-24-BarathanAslan](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90BarathanAslan)
+
+
+
+</details>
+
+<details>
+<summary>Berke Kartal</summary>
+
+ - [09-22-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90BerkeKartal)
+ - [09-29-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90BerkeKartal)
+ - [10-06-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90BerkeKartal)
+ - [10-13-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90BerkeKartal)
+ - [10-20-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90BerkeKartal)
+ - [11-03-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90BerkeKartal)
+ - [11-10-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90BerkeKartal)
+ - [11-17-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90BerkeKartal)
+ - [11-24-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90BerkeKartal)
+ - [12-01-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90BerkeKartal)
+ - [12-08-BerkeKartal](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90BerkeKartal)
+
+</details>
+
+<details>
+<summary>Mehmet Çağlar Kurt</summary>
+
+  - [09-22-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90CaglarKurt)
+  - [09-30-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9030%E2%80%90CaglarKurt)
+  - [10-06-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90CaglarKurt)
+  - [10-13-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90CaglarKurt)
+  - [10-20-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90CaglarKurt)
+  - [11-03-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90CaglarKurt)
+  - [11-10-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90CaglarKurt)
+  - [11-17-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90CaglarKurt)
+  - [11-24-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90CaglarKurt)
+  - [12-01-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90CaglarKurt)
+  - [12-08-CaglarKurt](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90CaglarKurt)
+
+</details>
+
+<details>
+  <summary>Mehmet Emin Atak</summary>
+
+  - [09-22-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90MehmetEminAtak)
+  - [09-29-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90MehmetEminAtak)
+  - [10-06-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90MehmetEminAtak)
+  - [10-13-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90MehmetEminAtak)
+  - [10-20-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90MehmetEminAtak)
+  - [10-27-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9027%E2%80%90MehmetEminAtak)
+  - [11-03-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90MehmetEminAtak)
+  - [11-10-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MehmetEminAtak)
+  - [11-17-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90MehmetEminAtak)
+  - [11-24-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90MehmetEminAtak)
+  - [12-01-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90MehmetEminAtak)
+  - [12-08-MehmetEminAtak](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90MehmetEminAtak)
+
+</details>
+
+<details>
+<summary>Muhammet Berkay Keskin</summary>
+
+  - [09-22-Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90Muhammet-Berkay-Keskin)
+  - [09-29-Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90Muhammet-Berkay-Keskin)
+  - [10-06-MuhammetBerkayKeskin](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90MuhammetBerkayKeskin)
+  - [10-13-MuhammetBerkayKeskin](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90MuhammetBerkayKeskin)
+  - [11-03-MuhammetBerkayKeskin](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90MuhammetBerkayKeskin)
+  - [11-10-MuhammetBerkayKeskin](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MuhammetBerkayKeskin)
+</details>
+
+<details>
+<summary>Mustafa Taha Söylemez</summary>
+
+  - [09-22-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90MustafaTahaS%C3%B6ylemez)
+  - [09-29-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90MustafaTahaS%C3%B6ylemez)
+  - [10-13-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90MustafaTahaS%C3%B6ylemez)
+  - [11-10-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90MustafaTahaS%C3%B6ylemez)
+  - [12-08-MustafaTahaSöylemez](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90MustafaTahaS%C3%B6ylemez)
+</details>
+
+<details>
+<summary>Nilsu Tüysüz</summary>
+
+  - [09-22-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90NilsuTüysüz)
+  - [09-29-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90NilsuTüysüz)
+  - [10-06-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90NilsuTüysüz)
+  - [10-13-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90NilsuTüysüz)
+  - [11-03-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90NilsuTüysüz)
+  - [11-10-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90NilsuTüysüz)
+  - [11-17-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90NilsuTüysüz)
+  - [11-24-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90NilsuTüysüz)
+  - [12-08-NilsuTüysüz](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90NilsuTüysüz)
+</details>
+
+<details>
+<summary>Selman Akman</summary>
+
+  - [09-22-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90SelmanAkman)
+  - [09-29-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90SelmanAkman)
+  - [10-06-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9006%E2%80%90SelmanAkman)
+  - [10-13-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9013%E2%80%90SelmanAkman)
+  - [10-20-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/10%E2%80%9020%E2%80%90SelmanAkman)
+  - [11-03-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90SelmanAkman)
+  - [11-10-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9010%E2%80%90SelmanAkman)
+  - [11-17-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90SelmanAkman)
+  - [11-24-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9024%E2%80%90SelmanAkman)
+  - [12-01-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9001%E2%80%90SelmanAkman)
+  - [12-08-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90SelmanAkman)
+  - [12-15-SelmanAkman](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9015%E2%80%90SelmanAkman)
+</details>
+
+<details>
+<summary>Ömer Faruk Bayram</summary>
+
+  - [09-22-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9022%E2%80%90%C3%96merFarukBayram)
+  - [09-29-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/09%E2%80%9029%E2%80%90%C3%96merFarukBayram)
+  - [11-03-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90%C3%96merFarukBayram)
+  - [11-11-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9011%E2%80%90%C3%96merFarukBayram)
+  - [11-17-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90%C3%96merFarukBayram)
+
+</details>
+
+## 1.2 Meeting Notes
+- [Lab 1 Meeting Notes](Lab-1-Meeting-Notes)
+- [Lab 2 Meeting Notes](Lab-2-Meeting-Notes)
+- [Lab 3 Meeting Notes](Lab-3-Meeting-Notes)
+- [Lab4 Meeting Notes](Lab-4-Meeting-Notes)
+- [Lab5 Meeting Notes](Lab-5-Meeting-Notes)
+- [Lab6 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-6-Meeting-Notes)
+- [Lab7 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-7-Meeting-Notes)
+- [Lab8 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-8-Meeting-Notes)
+- [Lab9 Meeting Notes](https://github.com/bounswe/bounswe2025group3/wiki/Lab-9-Meeting-Notes)
+- [Customer Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Client-Meeting-Report)
 
 ---
 # 3. Project Review
