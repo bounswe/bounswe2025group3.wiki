@@ -605,7 +605,7 @@ Below are the specific standards addressed or improved significantly between Mil
    - **Explicit Content Management:** I expanded the blacklist mechanism to all related fields. Now text fields are validated, to ensure that no graphic language is used on our application.
    - **Updates:** I added more attributes for Events such as equipment or date. I diversified the categories further, by creating subcategories for Batteries. Updated notifications, so that they now return location and date info, as well.
    - **Demo:** I helped preparing the demo structure, wrote scenarios, populated synthetic data and presented the Web part of our 3rd Customer Demo.
-   - **Documenting:** I wrote part 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 of Milestone Report 3. 
+   - **Documenting:** I wrote part 1.1, 1.2, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 of Milestone Report 3. 
 
 3. **Significant Issues:**
    1. **Code-Related:**
@@ -614,7 +614,7 @@ Below are the specific standards addressed or improved significantly between Mil
       - **[Update] New Categories ([Issue #362](https://github.com/bounswe/bounswe2025group3/issues/362)):** According to the feedback from Demo 2, I diversified categories. Converted Batteries into a category and added subcategories with proper points.
 
    2. **Non-Code-Related:**
-      - **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the parts 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 along with my individual contributions. 
+      - **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the parts 1.1, 1.2, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 along with my individual contributions. 
       - ** Data Population ([Issue #412](https://github.com/bounswe/bounswe2025group3/issues/412)):** In order to simualte a realistic usage, I created accounts, logged wastes, set goals. With Ömer, we inserted some logs into the past dates we could not reach, by using the database directly.
      - ** Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** With the help of Barathan and Nilsu, I prepared the demo scenarios, so that we can present exactly the features we want to show in a proper flow. I also created the initial page.
 
