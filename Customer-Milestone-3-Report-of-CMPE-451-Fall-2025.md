@@ -436,6 +436,22 @@ Below are the specific standards addressed or improved significantly between Mil
    - Actively maintained the project roadmap by adding issues and tracking progress on the GitHub Project board.
    - Acted as a bridge between Frontend and Backend for the Events module to ensure data integrity during the migration to the new schema.
 ---
+## Mehmet Emin Atak (Backend Team)
+1. **Responsibilities:**
+   - Writing the backend code for new features
+   - Managing explicit content
+   - Updating, fixing and maintaining the backend, in order to improve UX and leverage usability
+   - Presenting the Customer Demo
+   - Documenting
+
+2. **Main Contributions:**
+   - **New Features:** I implemented an anonymity feature for leaderboard, by which users are able to change their anonymous status and hide their identity in leaderbords.
+   - **Explicit Content Management:** I expanded the blacklist mechanism to all related fields. Now text fields are validated, to ensure that no graphic language is used on our application.
+   - **Updates:** I added more attributes for Events such as equipment or date. I diversified the categories further, by creating subcategories for Batteries.
+   - **Demo:** I helped preparing the demo structure, wrote scenarios, populated synthetic data and presented the Web part of our 3rd Customer Demo.
+   - **Documenting:** I wrote part 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 of Milestone Report 3. 
+
+---
 
 ## Mehmet Caglar Kurt (Frontend-Web Team)
 
