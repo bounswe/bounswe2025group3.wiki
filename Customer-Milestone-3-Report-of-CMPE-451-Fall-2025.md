@@ -285,8 +285,28 @@ For the scenarios below, I am using a user with username "john_mrrobot" and pass
 
 #### UX & Accessibility Analysis (New Work Only)
 
-* **Accessibility & Inclusivity:** [Text/Analysis]
-* **Ethical Considerations:** [Text/Analysis]
+**Accessibility & Inclusivity:**
+
+Our user interface was designed with accessibility and inclusivity principles in mind to ensure that the application can be used by a wide range of users with different abilities and backgrounds.
+
+- **Color contrast and readability:**  
+  We used sufficient color contrast between text and background elements to improve readability, especially for users with visual impairments or color vision deficiencies. Font sizes were kept consistent and readable across different screen sizes.
+
+- **Keyboard accessibility:**  
+  The application supports basic keyboard navigation, allowing users to interact with main components without relying solely on a mouse. Interactive elements such as buttons and links are clearly distinguishable.
+
+- **Responsive design:**  
+  The interface is responsive and works across different devices and screen resolutions, making the application accessible on desktops, tablets, and mobile devices.
+
+- **Clear and simple language:**  
+  We aimed to use clear and simple language in the interface to make the application understandable for users with different technical backgrounds and language proficiencies.
+
+- **Inclusive user experience:**  
+  The design avoids culture-specific assumptions and uses neutral visuals and terminology, ensuring that users from diverse backgrounds can comfortably use the application.
+
+
+
+**Ethical Considerations:** [Text/Analysis]
 
 ## 4.5 Utilized Standards
 
