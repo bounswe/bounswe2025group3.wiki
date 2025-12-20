@@ -190,10 +190,10 @@ Not Done → ❌
 | Status of Requirements  |   ✅     |
 | API Endpoints                 |     ✅   |
 | Team Contribution Summary                            |    ✅    |
-| UX design                                      |     ✅   |
-| Testing                                       |   ✅     |
-| Testing                                       |   ✅     |
-| Testing                                       |   ✅     |
+| UI/UX Artifacts                                     |     ✅   |
+| Utilized Standards                                      |   ✅     |
+| Testing & Quality Assurance                                      |   ✅     |
+| Individual Contributions                                    |   ✅     |
 
 #### 3.1.3 Final Release Notes
 In this release:
