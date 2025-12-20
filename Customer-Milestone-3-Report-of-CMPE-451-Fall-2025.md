@@ -161,6 +161,14 @@
 - [Customer Meeting #1](https://github.com/bounswe/bounswe2025group3/wiki/Client-Meeting-Report)
 
 ---
+# 2. Project Documentation
+- Final SRS: https://github.com/bounswe/bounswe2025group3/wiki/CMPE451-Requirements
+- Final Design: [Use Case](https://github.com/bounswe/bounswe2025group3/wiki/Use-Case-Diagram) & [Class](https://github.com/bounswe/bounswe2025group3/wiki/Class-Diagram) & [Example Sequence](https://github.com/bounswe/bounswe2025group3/wiki/Sequence-Diagrams-%E2%80%90-Events-Management)
+- API Documentation: https://ecochallenge-backend-377411205810.us-central1.run.app/api/docs/#/
+- Deployed Web App: https://ecochallenge.onrender.com/
+- Mobile Release: https://github.com/bounswe/bounswe2025group3/releases/tag/customer-milestone-3_cmpe451-fall2025-V2
+
+---
 # 3. Project Review
 ## 3.1. Executive Summary
 #### 3.1.1 Project Status
