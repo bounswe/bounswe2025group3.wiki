@@ -478,6 +478,33 @@ Below are the specific standards addressed or improved significantly between Mil
    - Maintained both feature adding and integration of backend and frontend.
 ---
 
+## Ahmet Okta (Mobile Team)
+
+1. **Responsibilities:**
+   - Responsible for improving mobile app (I had no exact role since mobile team consists of 2 people) such as adding missing features that exists in website but not in mobile app, bug fixes, improving translation of mobile app.
+
+2. **Main Contributions:**
+   - **Badge System:** Created initial badge screens, api functions, pop up message for badges, and badge context of the app so app can check and show new badges in any screen.
+   - **Notification System:** Created notification screen, api functions, pop up notification message, and notification context of the app, so it checks notifications periodically.
+   - **Stats Screen:** Created initial stats screens and api functions.
+   - **Country/City Picker:** Before country and city selection was not using real geolocation, I made it selectable by country city picker so that user can get location based event notifications.
+   - **Improved Translations:** Improved overall transltion status by adding translations to stats, badges and notifications screens, and translating categories fetched from backend.
+
+3. **Significant Issues:**
+   1. **Code-Related:**
+      - **[Feature] Mobile Pop Ups ([Issue #354](https://github.com/bounswe/bounswe2025group3/issues/354)):** Created necessary app context and pop-up components for badges and notifications in mobile app.
+      - **[Feature] Badges([Issue #353](https://github.com/bounswe/bounswe2025group3/issues/353)):** Implementation of badges screen and functions.
+      - **[Feature] Notifications ([Issue #351](https://github.com/bounswe/bounswe2025group3/issues/351)):** Implementation of notification screen ad functions.
+   2. **Non-Code-Related:**
+      - **[Docs] Lab 8 Meeting Notes ([Issue #341](https://github.com/bounswe/bounswe2025group3/issues/341)):** Wrote lab8 meeting notes.
+
+4. **Pull Requests:**
+   - **[PR #377](https://github.com/bounswe/bounswe2025group3/pull/377):** Contains: Creation of functions necessary for badges and notifications screens. Adding category translation function, implementation of badge and notification screen and app context for periodical cheking + check after important events, design custom pop-up UI components for badge and notification, implementation of stats screen and necessary functions to fetch information, Country and state selection using picker in the edit-profile screen, same with location picker when creating events. Improved menu-drawer so that now users see different titles according to their eco-points (Eco-explorer if points < 100.. etc) similar to website. 
+
+
+5. **Additional Information:**
+   - Participated in Milestone presentation.
+
 
 # 6. Final Software Release & Setup
 
