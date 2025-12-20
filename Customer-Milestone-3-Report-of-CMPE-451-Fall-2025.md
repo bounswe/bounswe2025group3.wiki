@@ -259,6 +259,30 @@ For the scenarios below, I am using a user with username "john_mrrobot" and pass
         * In this page user can see their stats per day ,week and month. Also badges and category specifics are given in this page .
 
 
+* **Link to Mobile Code:** [Link](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app/mobile)
+* **Screenshots:**
+    * [Home Screen](https://github.com/user-attachments/assets/5fe125a1-f17f-4037-9dae-fb937eb6b839)
+        * In home screen, there is socre of the user, quick link to the events and badges, upcoming goal deadlines section, notification quick link, and also an icon to open menu-drawer.
+    * [Menu Drawer](https://github.com/user-attachments/assets/8107163a-af98-4407-9df7-2e782db47fed)
+        * Here, users can see their profile picture, username, account age, titles, rank, user-type, logout button, and link buttons for profile, stats, badges, notifications and settings page.
+    * [Badges Screen](https://github.com/user-attachments/assets/49eda84f-2088-4655-97bc-6c64447eaaea)
+        * In this screen, user can see all of their badges, unclaimed badges, and descriptions showing how to get that badge.
+    * [Goals Screen](https://github.com/user-attachments/assets/d709cd7c-0d55-4e06-bf09-20f0b93c6e8d)
+        * In this screen, users can see their goals and filter them based on their completion status. Also they can go to goal add screen by clicking the "+" icon at the top right.
+    * [Events Screen](https://github.com/user-attachments/assets/1f9b9593-89b4-4d84-b2c9-b67673ddcafc)
+        * Shows events, descriptions, locations, creators, contains participate and like button, filter based on event time, and link button to event creation.
+    * [Stats Screen](https://github.com/user-attachments/assets/d70d655a-4457-42d6-8e31-93fef3a9082f) [Stats Screen 2](https://github.com/user-attachments/assets/cf9b0b9e-5c38-4c4e-9486-acc8eda0ebbc)
+        * Users can see their stats, filter them based on period and category.
+    * [Settings Screen](https://github.com/user-attachments/assets/cc27e2de-a1fb-4781-a951-bd126f7efa34)
+        * Has language selection, theme selection, color blind mode option and notification preference option.
+    * [Notifications Screen](https://github.com/user-attachments/assets/3f73f092-4831-4c26-8ca5-224343cc685a)
+        * Users can see their notifications with description, users can filter notifications based on read status, and mark them as read.
+    * [Waste-Log Screen](https://github.com/user-attachments/assets/0a7c8d5d-cddd-450e-9f9f-3c0b8a6328fa)
+        * Users can see their logs, can go to new waste log page and can go to gallery.
+
+
+
+
 #### UX & Accessibility Analysis (New Work Only)
 
 * **Accessibility & Inclusivity:** [Text/Analysis]
@@ -316,7 +340,7 @@ Below are the specific standards addressed or improved significantly between Mil
 
 * **Backend API:** [Link to HTML Report] | [Link to XML]
 * **Web App:** [Link to HTML Report] | [Link to XML]
-* **Mobile App:** [Link to HTML Report] | [Link to XML]
+* **Mobile App:** [Link to HTML Report](https://drive.google.com/file/d/1uEkUEsUKN84bZZm8COYFnIUKZTMVN4qb/view?usp=sharing) | [Link to XML](https://drive.google.com/file/d/1sYDebXdkAO9n_D0fnZo96cc2de-snL3S/view?usp=sharing)
 
 #### New Test Evidence
 
