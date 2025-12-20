@@ -212,7 +212,8 @@ For the scenarios below, I am using a user with username "john_mrrobot" and pass
       -H "Authorization: Bearer token" \
       -H "Content-Type: application/json" \
     ```
-* **The Response:**
+* **The Response:** 
+    _200_
     ```json
     [
     {
@@ -416,7 +417,7 @@ Below are the specific standards addressed or improved significantly between Mil
 3. **Significant Issues:**
    1. **Code-Related:**
       - **[Feature] Splitting Graphs for Clearer UX ([Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346)):** Addressed MS2 feedback regarding "confusing graphs" by decoupling item counts from scores and implementing responsive, time-filtered charts.
-      - **[Feature] Implement Anonymous Mode ([Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359)):** Developed the full stack logic (Backend model update + Frontend UI) to mask user data on the leaderboard.
+      - **[Feature] Implement Anonymous Mode ([Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359)):** Developed the frontend UI to mask user data on the leaderboard.
       - **[Fix] Update EventSerializer to Expose New Fields ([Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389)):** Solved a critical data sync issue where new event details were not persisting by updating Django serializers.
    2. **Non-Code-Related:**
       - **[Docs] Finalize Design Artifacts & Sequence Diagram Refinement ([Issue #414](https://github.com/bounswe/bounswe2025group3/issues/414)):** Synchronized SRS, Use Case, and Class diagrams with v1.0.0 features. Specifically addressed instructor feedback on Sequence Diagrams by correcting return arrow notation to depict data returns instead of method calls across 7+ diagrams (e.g., Event Management, Admin Flows).
@@ -447,10 +448,19 @@ Below are the specific standards addressed or improved significantly between Mil
 2. **Main Contributions:**
    - **New Features:** I implemented an anonymity feature for leaderboard, by which users are able to change their anonymous status and hide their identity in leaderbords.
    - **Explicit Content Management:** I expanded the blacklist mechanism to all related fields. Now text fields are validated, to ensure that no graphic language is used on our application.
-   - **Updates:** I added more attributes for Events such as equipment or date. I diversified the categories further, by creating subcategories for Batteries.
+   - **Updates:** I added more attributes for Events such as equipment or date. I diversified the categories further, by creating subcategories for Batteries. Updated notifications, so that they now return location and date info, as well.
    - **Demo:** I helped preparing the demo structure, wrote scenarios, populated synthetic data and presented the Web part of our 3rd Customer Demo.
    - **Documenting:** I wrote part 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 of Milestone Report 3. 
 
+3. **Significant Issues:**
+   1. **Code-Related:**
+      - **[Feature] Enhancing Stats Page ([Issue #370](https://github.com/bounswe/bounswe2025group3/issues/370)):** I updated the serializer and views, in order to send category information in the response and also to allow "yearly" and "monthly" time filters.
+      - **[Feature] Implement Explicit Content Management by Blacklist ([Issue #344](https://github.com/bounswe/bounswe2025group3/issues/344)):** I wrote a explicit content validator for necessary fields, updated the serializers accordingly, so that words in the blacklists are not allowed to use in our app.
+      - **[Update] New Categories ([Issue #362](https://github.com/bounswe/bounswe2025group3/issues/362)):** According to the feedback from Demo 2, I diversified categories. Converted Batteries into a category and added subcategories with proper points.
+
+   2. **Non-Code-Related:**
+      - **[Docs] Demo-data strategy (Content & Use-case Alignment) ([Issue #350](https://github.com/bounswe/bounswe2025group3/issues/350)):** We created demo data for the MS3.
+      - **[Docs] Lab8 partition of reports([Issue #337](https://github.com/bounswe/bounswe2025group3/issues/337):** Worked with lab members to develop User Experience Assessment.
 ---
 
 ## Mehmet Caglar Kurt (Frontend-Web Team)
