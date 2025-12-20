@@ -459,8 +459,33 @@ Below are the specific standards addressed or improved significantly between Mil
       - **[Update] New Categories ([Issue #362](https://github.com/bounswe/bounswe2025group3/issues/362)):** According to the feedback from Demo 2, I diversified categories. Converted Batteries into a category and added subcategories with proper points.
 
    2. **Non-Code-Related:**
-      - **[Docs] Demo-data strategy (Content & Use-case Alignment) ([Issue #350](https://github.com/bounswe/bounswe2025group3/issues/350)):** We created demo data for the MS3.
-      - **[Docs] Lab8 partition of reports([Issue #337](https://github.com/bounswe/bounswe2025group3/issues/337):** Worked with lab members to develop User Experience Assessment.
+      - **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the parts 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 along with my individual contributions. 
+      - ** Data Population ([Issue #412](https://github.com/bounswe/bounswe2025group3/issues/412)):** In order to simualte a realistic usage, I created accounts, logged wastes, set goals. With Ömer, we inserted some logs into the past dates we could not reach, by using the database directly.
+     - ** Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** With the help of Barathan and Nilsu, I prepared the demo scenarios, so that we can present exactly the features we want to show in a proper flow. I also created the initial page.
+
+4. **Pull Requests:**
+
+   _**Created:**_
+   - **[PR #345](https://github.com/bounswe/bounswe2025group3/pull/345):** Extended blacklist mechanism to user fields, wrote the validator, updated the serializers.
+   - **[PR #360](https://github.com/bounswe/bounswe2025group3/pull/360):** Implemented anonymity feature for leaderboard.
+   - **[PR #364](https://github.com/bounswe/bounswe2025group3/pull/364):** Added new categories, added new fields to Event's.
+   - **[PR #368](https://github.com/bounswe/bounswe2025group3/pull/368):** Updated notification response with new fields.
+   - **[PR #361](https://github.com/bounswe/bounswe2025group3/pull/361):** Enhanced stats page, with detailed category response and additional timeframe options.
+   - **[PR #375](https://github.com/bounswe/bounswe2025group3/pull/375):** Hotfix
+   - **[PR #411](https://github.com/bounswe/bounswe2025group3/pull/411):** Wrote end to end test file. 
+
+   _**Reviewed/Merged:**_
+   - **[PR #367](https://github.com/bounswe/bounswe2025group3/pull/367):** There was a conflict, the validation mechanism was wrong, I corrected those and merged.
+   - **[PR #378](https://github.com/bounswe/bounswe2025group3/pull/378):** The message was not clear, when that is fixed, I merged.
+   - **[PR #395](https://github.com/bounswe/bounswe2025group3/pull/395):** Pop-up mechanism was not ready. 
+   - **[PR #365](https://github.com/bounswe/bounswe2025group3/pull/365):** Directly merged.
+   - **[PR #402](https://github.com/bounswe/bounswe2025group3/pull/402):** Directly merged.
+   
+
+5. **Additional Information:**
+   - Made the presentation for Milestone 3 Demo.
+   - I did not write anonymity feature to significant issues, because it was not created by me although I was assigned to that.
+
 ---
 
 ## Mehmet Caglar Kurt (Frontend-Web Team)
