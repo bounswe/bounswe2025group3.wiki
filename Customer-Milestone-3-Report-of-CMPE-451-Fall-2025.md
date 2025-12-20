@@ -169,7 +169,31 @@ We have completed our Web and Mobile application, including almost all the funct
 Our project is ended with the last demo presentation, the third one, where we showcased the latest features to the customer. In addition to this demo session, we made a release, which you may find in the Code page and also shared a report. 
 
 #### 3.1.2 Status of Deliverables
+Done → ✅
 
+Almost Done → 🔶
+
+In Progress → 🔄
+
+Not Done → ❌
+
+| Deliverable                                   | Status |
+|-----------------------------------------------|--------|
+| Weekly reports                                |    ✅  |
+| Meeting notes                                 |   ✅    |
+| Final SRS                                     |   ✅     |
+| Final Design                      |    ✅    |
+| API Documentation                      |   ✅    |
+| Deployed Web App                   |     ✅   |
+| Mobile Release/APK                   |     ✅   |
+| Project Review            |     ✅   |
+| Status of Requirements  |   ✅     |
+| API Endpoints                 |     ✅   |
+| Team Contribution Summary                            |    ✅    |
+| UX design                                      |     ✅   |
+| Testing                                       |   ✅     |
+| Testing                                       |   ✅     |
+| Testing                                       |   ✅     |
 
 #### 3.1.3 Final Release Notes
 In this release:
