@@ -647,8 +647,8 @@ Below are the specific standards addressed or improved significantly between Mil
 
    2. **Non-Code-Related:**
       - **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the parts 1.1, 1.2, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 and 4.3 along with my individual contributions. 
-      - ** Data Population ([Issue #412](https://github.com/bounswe/bounswe2025group3/issues/412)):** In order to simualte a realistic usage, I created accounts, logged wastes, set goals. With Ömer, we inserted some logs into the past dates we could not reach, by using the database directly.
-     - ** Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** With the help of Barathan and Nilsu, I prepared the demo scenarios, so that we can present exactly the features we want to show in a proper flow. I also created the initial page.
+      - **Data Population ([Issue #412](https://github.com/bounswe/bounswe2025group3/issues/412)):** In order to simualte a realistic usage, I created accounts, logged wastes, set goals. With Ömer, we inserted some logs into the past dates we could not reach, by using the database directly.
+      - **Demo Plan ([Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349)):** With the help of Barathan and Nilsu, I prepared the demo scenarios, so that we can present exactly the features we want to show in a proper flow. I also created the initial page.
 
 4. **Pull Requests:**
 
