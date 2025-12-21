@@ -737,6 +737,36 @@ As a result, the test results provide strong evidence that the system is stable,
 
 ---
 
+## Berke Kartal (Frontend-Web)
+
+1. **Responsibilities:** As a frontend developer, I was mainly responsible for the development of the user interface, client-side application. More specifically, I was responsible for implementing and enhancing features, while also incorporating backend APIs. For this, I needed to communicate with the backend team, review colleagues pull requests, identify and resolve bugs to maintain code quality. For non-code related topics, I am responsible for participating the documentations.
+
+2. **Main Contributions:** 
+    * Enhanced notifications feature to include event details
+    * Incorporated updated backend API’s and handling data flow
+    * Performed code reviews for colleagues and identify potential bugs
+    * Communicated for the system integration and documentation
+
+3. **Significant Issues (Strict Limit):**
+    1. **Code-Related:** 
+        * [#347](https://github.com/bounswe/bounswe2025group3/issues/347) Enhanced notification system in frontend.
+        * [#369](https://github.com/bounswe/bounswe2025group3/issues/369) Reviewed notification system enhancement for backend.
+        * [#380](https://github.com/bounswe/bounswe2025group3/pull/380) Reviewed category page and suggested improvements.
+    2. **Non-Code-Related:** 
+        * Created [#379](https://github.com/bounswe/bounswe2025group3/issues/379) and added initial template.
+
+4. **Pull Requests:** 
+    * Created [PR #378](https://github.com/bounswe/bounswe2025group3/pull/378)
+    * Reviewed and Merged [PR #375](https://github.com/bounswe/bounswe2025group3/pull/375)
+    * Reviewed and Merged [PR #380](https://github.com/bounswe/bounswe2025group3/pull/380)
+    * Reviewed [PR #371](https://github.com/bounswe/bounswe2025group3/pull/371)
+    * Reviewed and Merged [PR #342](https://github.com/bounswe/bounswe2025group3/pull/342)
+    1. **Conflict Resolution:** No conflicts occurred.
+
+5. **Additional Information:** -
+
+---
+
 ## Mehmet Caglar Kurt (Frontend-Web Team)
 
 1. **Responsibilities:**
