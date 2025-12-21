@@ -747,6 +747,6 @@ Below are the specific standards addressed or improved significantly between Mil
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
 * **Live Deployment:** [https://ecochallenge.onrender.com/](https://ecochallenge.onrender.com/)
-* **README Instructions:** [Link to README.md]
-* **Docker Setup:** [Link to docker-compose.yml]
-* **Mobile APK:** [Link to release asset]
+* **README Instructions:** https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/README.md
+* **Docker Setup:** https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/docker-compose.yml
+* **Mobile APK:** https://github.com/bounswe/bounswe2025group3/releases/download/customer-milestone-3_cmpe451-fall2025-V2/app-release2.apk
