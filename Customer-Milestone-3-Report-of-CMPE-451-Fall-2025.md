@@ -236,9 +236,6 @@ To better reflect the full potential of our app —especially the mobile version
 # 4. Progress Based on Teamwork
 ## 4.1 Team Contribution Summary
 
-**Team MemberContributions (Summary)Major PRs/Issues**
-[Name][Summary][Link #1], [Link #2]
-
 ---
 | Member                                | Summary of Work | Related PR and Issues |
 |-----------------------------------------------|--------| ----------------------- |
