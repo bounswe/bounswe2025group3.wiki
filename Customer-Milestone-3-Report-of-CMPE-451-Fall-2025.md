@@ -789,11 +789,10 @@ Below are the specific standards addressed or improved significantly between Mil
 2. **Non-Code-Related:**
 - **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the part 4.4 and Emin’s end-to-end testing report for part 5  along with my individual contributions. 
 - **Demo Plan ([Issue #352](https://github.com/bounswe/bounswe2025group3/issues/352):** I helped Emin and Barathan on the demo scenarios, so that in this milestone we do exactly like our plan during the live presentation.
-- **User Experience and Feedback that should be covered in MS3[Issue #339](https://github.com/bounswe/bounswe2025group3/issues/339)
+- **User Experience and Feedback that should be covered in MS3 **[Issue #339](https://github.com/bounswe/bounswe2025group3/issues/339)
 
 4. **Pull Requests:**
 
-_**Created:**_
 - **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** Badge system, move the badge calculation logic(earning badges which I wrote in MS2) to application level, I have had multiple commits on this one during this milestone.I continuously improved on the logic after doing Postman endpoint tests and discussing with frontend team.
 
 
