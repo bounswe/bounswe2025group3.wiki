@@ -801,6 +801,44 @@ Below are the specific standards addressed or improved significantly between Mil
 
 5. **Additional Information:**
 
+---
+
+## Barathan Aslan (Mobile Team)
+
+1. **Responsibilities:**
+* Development of the Mobile Application and ensuring feature parity with the web platform.
+* Ensuring UI/UX alignment with the Frontend-Web design to maintain a consistent brand identity.
+* Coordinating with the Backend team to request and validate mobile-specialized endpoints and data structures.
+* Managing testing strategies and scenario validations to ensure stability for the Milestone delivery.
+
+
+2. **Main Contributions:**
+* **Homepage & Layout Overhaul:** Redesigned the homepage and navigation flows to improve accessibility, interactivity, and user engagement.
+* **Badge System Architecture:** Revamped the Badges page to include visual state differentiation and expandable educational information.
+* **Notification Management:** Reorganized the notifications center, adding read/unread status visuals and configuration settings to significantly improve user tracking.
+* **Cross-Team Data Coordination:** Identified data gaps and coordinated with Backend/Frontend teams to populate necessary data for the Milestone 3 scenario.
+* **Testing & Quality Assurance:** Conducted thorough testing of the mobile app against the Milestone scenario.
+
+3. **Significant Issues:**
+1. **Code-Related:**
+* **[Feature] Layout Overhaul & Accessibility [Issue #391](https://github.com/bounswe/bounswe2025group3/issues/391):** Changed the layout of the Homepage and Badges page to make them more accessible and interactive for the end-user.
+* **[Feature] Notification System Enhancements [Issue #398](https://github.com/bounswe/bounswe2025group3/issues/398):** Reorganized the notifications tab for easier access, adding visual indicators for read/unread states to improve interactivity.
+* **[Test] Scenario Testing & Badge Logic Fixes [Issue #394](https://github.com/bounswe/bounswe2025group3/issues/394):** Executed comprehensive testing for the Milestone scenario. Identified a lack of badge data in the backend, coordinated with other teams to add necessary badges, and fixed trigger conditions for each badge type.
+
+2. **Non-Code-Related:**
+* **[Docs] Milestone 3 Demo Planning [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349):** Collaborated on a structured Demo Plan to prevent previous presentation pitfalls. Designed a non-technical, user-centric narrative to effectively showcase features to the customer.
+* **[Docs] Documentation & Reporting [Issue Link](https://github.com/bounswe/bounswe2025group3/issues/333):** Contributed to the documentation and retrospective analysis for project milestones.
+
+4. **Pull Requests:**
+* **[PR #393](https://github.com/bounswe/bounswe2025group3/pull/393):** **Critical Fixes & UI Polish:** Fixed field name mismatches (`earned` vs `is_earned`), implemented correct badge visual states (dimmed when locked), added immediate badge checks after user actions, and optimized performance by reducing background polling.
+* **[PR #382](https://github.com/bounswe/bounswe2025group3/pull/382):** **Feature Integration:** Added Badges page, Statistics, and Notifications for the final milestone. Included fixes for error handling and added `participate`/`like` buttons to the Event Details page.
+* **[PR #399](https://github.com/bounswe/bounswe2025group3/pull/399):** **Mobile Live Test:** Configuration changes to switch from local backend to live connection, including minor UI adjustments for the demo presentation.
+* **[PR #377](https://github.com/bounswe/bounswe2025group3/pull/377):** **Review:** Reviewed and validated the initial mobile architecture changes and context implementations.
+
+
+5. **Additional Information:**
+* Successfully managed tight development windows inherent to the Mobile Team's workflow (dependency on Backend/Frontend completion) by prioritizing critical path features.
+* Maintained seamless communication and collaboration with teammate Ahmet Okta to deliver a robust application despite schedule pressures.
 
 
 # 6. Final Software Release & Setup
