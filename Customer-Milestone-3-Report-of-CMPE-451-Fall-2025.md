@@ -568,7 +568,8 @@ Below are the specific standards addressed or improved significantly between Mil
 #### Test Execution Reports
 
 * **Backend API:** [Link to HTML Report] | [Link to XML]
-* **Web App:** [Link to HTML Report](https://github.com/bounswe/bounswe2025group3/blob/13a3ccfb30787992aa251633ac54e1c67a5aca5c/practice-app/frontend-web/test-results/report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/frontend-web/junit.xml)
+* **Web App:** [Link to HTML Report](https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/frontend-web/test-results/custom-report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/frontend-web/test-results/custom-junit.xml)
+
 * **Mobile App:** [Link to HTML Report](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app/mobile/reports/test-report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group3/tree/main/practice-app/mobile/reports/junit.xml)
 
 #### New Test Evidence
