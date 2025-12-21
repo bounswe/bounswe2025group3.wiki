@@ -551,8 +551,8 @@ Below are the specific standards addressed or improved significantly between Mil
 
 #### New Test Evidence
 
-* **Integration Tests:** [Link to source code]
-* **End-to-end (E2E) Tests:** [Link to source code]
+* **Integration Tests:** [Integration Test](https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/backend/apps/events/tests/test_event_actions.py)
+* **End-to-end (E2E) Tests:** [E2E Test](https://github.com/bounswe/bounswe2025group3/blob/main/practice-app/backend/apps/waste/tests/test_e2e_1.py)
 * **UI/UX Tests:** [Link to source code]
 
 #### Impact Analysis
