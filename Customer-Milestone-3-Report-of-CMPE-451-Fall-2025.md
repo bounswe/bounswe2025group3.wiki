@@ -773,7 +773,6 @@ Below are the specific standards addressed or improved significantly between Mil
 
 
 5. **Additional Information:**
-   - Participated in Milestone presentation.
 
 
 ## Nilsu Tüysüz (Backend Team)
