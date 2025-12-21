@@ -761,6 +761,40 @@ Below are the specific standards addressed or improved significantly between Mil
    - Participated in Milestone presentation.
 
 
+## Nilsu Tüysüz (Backend Team)
+1. **Responsibilities:**
+- Writing the backend code for new features
+- Creating 20+ badges and the newly functional badge page
+- Updating, fixing and testing the backend regarding the badges,login etc.
+- Documenting in all meetings
+
+2. **Main Contributions:**
+- **New Features:** I implemented all the badges for various cases: first log, EcoScore milestones, Battery Saver, Plastic Buster…
+- **Updates:** I changed some of the badges as requested by the frontend team.
+- **Demo:** I helped preparing the demo structure, helped write scenarios, assigned the demo speakers .
+- **Documenting:** I wrote part 4.4 and Testing report for part 5 of Milestone Report 3. 
+
+3. **Significant Issues:**
+1. **Code-Related:**
+- **[Feature] Badge page backend integration([Issue #370](https://github.com/bounswe/bounswe2025group3/issues/343):** I created the badge page
+- ** Backend and Frontend integration/compatibility ([Issue #302](https://github.com/bounswe/bounswe2025group3/issues/302)):** With a Great help from Çağlar we made the backend and Frontend of badge system compatible.
+- **[Update] New Badges Needed([Issue #376](https://github.com/bounswe/bounswe2025group3/issues/376)):** Çağlar gave me a list of new badges to implement.I implemented them in last commit of  [PR #374](https://github.com/bounswe/bounswe2025group3/pull/374) 
+
+2. **Non-Code-Related:**
+- **[Docs] Milestone 3 Report ([Issue #415](https://github.com/bounswe/bounswe2025group3/issues/415)):** I wrote the part 4.4 and Emin’s end-to-end testing report for part 5  along with my individual contributions. 
+- ** Demo Plan ([Issue #352](https://github.com/bounswe/bounswe2025group3/issues/352):** I helped Emin and Barathan on the demo scenarios, so that in this milestone we do exactly like our plan during the live presentation.
+- ** User Experience and Feedback that should be covered in MS3[Issue #339](https://github.com/bounswe/bounswe2025group3/issues/339)
+
+4. **Pull Requests:**
+
+_**Created:**_
+- **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** Badge system, move the badge calculation logic(earning badges which I wrote in MS2) to application level, I have had multiple commits on this one during this milestone.I continuously improved on the logic after doing Postman endpoint tests and discussing with frontend team.
+
+
+5. **Additional Information:**
+
+
+
 # 6. Final Software Release & Setup
 
 * **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
