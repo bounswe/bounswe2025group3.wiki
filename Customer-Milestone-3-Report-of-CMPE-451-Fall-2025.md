@@ -144,6 +144,7 @@
   - [11-03-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9003%E2%80%90%C3%96merFarukBayram)
   - [11-11-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9011%E2%80%90%C3%96merFarukBayram)
   - [11-17-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/11%E2%80%9017%E2%80%90%C3%96merFarukBayram)
+  - [12-08-ÖmerFarukBayram](https://github.com/bounswe/bounswe2025group3/wiki/12%E2%80%9008%E2%80%90%C3%96merFarukBayram)
 
 </details>
 
