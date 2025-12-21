@@ -600,20 +600,6 @@ Mobile: The test suite confirms the mobile application is stable for 1.0.0 relea
 
 # 5. Individual Contributions
 
-### [Member Name] ([Subgroup])
-
-1.  **Responsibilities:** [List of core roles and duties]
-2.  **Main Contributions:** [Detailed list of completed tasks, features, and fixes]
-3.  **Significant Issues (Top 3 per category):**
-    * **Code-Related:**
-        * [Issue #ID]: [Brief explanation]
-        * [Issue #ID]: [Brief explanation]
-    * **Non-Code-Related:**
-        * [Issue #ID]: [Brief explanation]
-4.  **Pull Requests:**
-    * [PR #ID]: [Description] - [Conflict Resolution if applicable]
-5.  **Additional Information:** [Any other relevant personal information or achievements]
-
 ---
 ## Selman Akman (Frontend-Web Team)
 
