@@ -585,8 +585,9 @@ Below are the specific standards addressed or improved significantly between Mil
 
 * **Coverage:** We have a %67 test coverage, only 2 fails out of 94 tests. To see it yourself, please run `python -m pytest --cov=apps ` on practice_app/backend. 
 * **Bug Detection:**
-    1.  [Bug 1 description/ID]
-    2.  [Bug 2 description/ID]
+   - API Endpoint Configuration Error: Detected a "404 Not Found" failure during integration testing where a critical endpoint was unreachable due to a missing trailing slash (/) in the URL definition. This was preventing the frontend from establishing a connection with the backend. [quick fix commit](https://github.com/bounswe/bounswe2025group3/commit/57fcca767a1d24b84f4829ba22d6670a1a54d07e)
+   - Performance Timeout on Statistics: Identified a query execution failure in the waste statistics module where the database operation took too long to execute due to an N+1 efficiency issue. This was resolved by optimizing the query structure [quick fix commit](https://github.com/bounswe/bounswe2025group3/commit/61ce768c0862f193a3b6202030ff3f98e42d1d82)
+
 * **Readiness:** The successful execution of the complete test suite, combined with passing verbose reports, demonstrates that:
 Core user workflows function correctly across all layers
 Previously implemented features remain stable (regression-safe)
