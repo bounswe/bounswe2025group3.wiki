@@ -770,6 +770,28 @@ As a result, the test results provide strong evidence that the system is stable,
 
 ---
 
+## Muhammet Berkay Keskin
+
+1.  **Responsibilities:** I was primarily responsible for the backend implementation, restructuring, and stabilization of the Badge Earning System during Milestone 3. My duties included resolving branch conflicts, adapting the system to newly emerging requirements, ensuring backend–frontend consistency for gamification features, and finalizing badge-related API behavior on the main branch. I also focused on maintaining correctness, scalability, and maintainability of the badge logic while coordinating with frontend developers during integration.
+2.  **Main Contributions:** 
+  - Reimplemented and stabilized the backend Badge Earning System on the main branch after conflicting pushes and requirement changes.
+
+  - Completed the conditional badge earning mechanism based on disposal type definitions and user actions.
+
+  - Refactored the badge popup mechanism so that badge acquisition decisions are fetched dynamically from the backend API instead of being hardcoded in the frontend.
+
+Fixed the First Event Badge logic to be triggered correctly when a user joins an event for the first time rather than when submitting a waste log.
+
+3.  **Significant Issues (Top 3 per category):**
+    * **Code-Related:**
+        * [Issue #404](https://github.com/bounswe/bounswe2025group3/issues/404): Update frontend to fetch data from the updated badge backend api
+        * [Issue #396](https://github.com/bounswe/bounswe2025group3/issues/396): Fix conflict and logic problems of badge backend
+    * **Non-Code-Related:**
+        * [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349): Decide details of milestone 3 presentation
+4.  **Pull Requests:**
+    * [PR #392](https://github.com/bounswe/bounswe2025group3/pull/392): A user should be able to delete the events he created.
+5.  **Additional Information:**
+
 ## Mehmet Caglar Kurt (Frontend-Web Team)
 
 1. **Responsibilities:**
