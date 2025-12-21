@@ -720,13 +720,18 @@ Below are the specific standards addressed or improved significantly between Mil
       - **[Docs] Lab8 partition of reports([Issue #337](https://github.com/bounswe/bounswe2025group3/issues/337):** Worked with lab members to develop User Experience Assessment.
 
 4. **Pull Requests:**
+   _**Created:**_
    - **[PR #406](https://github.com/bounswe/bounswe2025group3/pull/406):** fix: We merged dev to the main for development- Resolved conflicts in backend and frontend.
    - **[PR #402](https://github.com/bounswe/bounswe2025group3/pull/402),[PR #392](https://github.com/bounswe/bounswe2025group3/pull/392):** feat: Added event deletion mechanism.
    - **[PR #380](https://github.com/bounswe/bounswe2025group3/pull/380):** feat: Implemented impact analysis page.
    - **[PR #363](https://github.com/bounswe/bounswe2025group3/pull/363):** feat: Added next step to the Dashboard.
    - **[PR #361](https://github.com/bounswe/bounswe2025group3/pull/361):** feat: Increased badge collection.
    - **[PR #342](https://github.com/bounswe/bounswe2025group3/pull/342):** feat: Badge page is created.
-   - **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** fix: Badges gallery backend implementation - Conflicts are resolved in backend.
+   _**Reviewed:**_
+   - **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** merge: Badges gallery backend implementation - Conflicts are resolved in backend.
+   - **[PR #366](https://github.com/bounswe/bounswe2025group3/pull/366):** merge: Frontend updates
+   - **[PR #358](https://github.com/bounswe/bounswe2025group3/pull/358):** merge: Frontend updates
+   - **[PR #345](https://github.com/bounswe/bounswe2025group3/pull/345):** merge: Backend blacklist of words
 
 
 5. **Additional Information:**
