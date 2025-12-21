@@ -554,7 +554,7 @@ Below are the specific standards addressed or improved significantly between Mil
 
 #### Impact Analysis
 
-* **Coverage:** [Coverage metrics and analysis]
+* **Coverage:** We have a %67 test coverage, only 2 fails out of 94 tests. To see it yourself, please run `python -m pytest --cov=apps ` on practice_app/backend. 
 * **Bug Detection:**
     1.  [Bug 1 description/ID]
     2.  [Bug 2 description/ID]
