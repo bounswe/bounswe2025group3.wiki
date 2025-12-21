@@ -906,26 +906,28 @@ Fixed the First Event Badge logic to be triggered correctly when a user joins an
 5. **Additional Information:**
 
 ## Mustafa Taha Söylemez (Backend Team)
-Responsibilities: Backend infrastructure, cloud storage integration, database optimization, deployment configuration
-Main Contributions:
+1. **Responsibilities:**
+Backend infrastructure, cloud storage integration, database optimization, deployment configuration
+2. **Main Contributions:**
 - Designed and implemented Supabase Storage integration for image uploads (file/base64) with MIME detection and lifecycle management
 - Integrated storage system across Events, Waste Logs, and User Profiles modules
 - Optimized database queries using select_related to resolve N+1 issues in waste statistics API
 - Fixed badge system endpoint for gamification feature
 - Resolved frontend API URL configuration issues
 - Created production environment configuration templates
-Significant Issues (Top 3 per category):
+3. **Significant Issues:**
 
-Code-Related:
+1. **Code-Related:**
 - [Issue #310](https://github.com/bounswe/bounswe2025group3/issues/310): Supabase storage implementation
 - [Issue#261](https://github.com/bounswe/bounswe2025group3/issues/261): Fix waste backend tests
-Non-Code-Related:
+2. **Non-Code-Related:**
  - [Issue #417](https://github.com/bounswe/bounswe2025group3/issues/417): Query optimization for waste stats
-Pull Requests:
+4. **Pull Requests:**
 - [PR #312](https://github.com/bounswe/bounswe2025group3/pull/312): Storage integration implementation
 - [PR #316](https://github.com/bounswe/bounswe2025group3/pull/316): Supabase documentation and environment templates
 - [PR #320](https://github.com/bounswe/bounswe2025group3/pull/320): Dev branch merge with finalized structure
-Additional Information: Resolved critical deployment issues under time pressure on the final day before deadline, ensuring application stability. Reviewed and verified the completeness of the final milestone report.
+5. **Additional Information:** 
+Resolved critical deployment issues under time pressure on the final day before deadline, ensuring application stability. Reviewed and verified the completeness of the final milestone report.
 --- 
 ## Nilsu Tüysüz (Backend Team)
 1. **Responsibilities:**
