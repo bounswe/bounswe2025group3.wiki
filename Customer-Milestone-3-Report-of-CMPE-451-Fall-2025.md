@@ -777,8 +777,8 @@ Below are the specific standards addressed or improved significantly between Mil
 
 3. **Significant Issues:**
 1. **Code-Related:**
-- **[Feature] Badge page backend integration([Issue #370](https://github.com/bounswe/bounswe2025group3/issues/343):** I created the badge page
-- ** Backend and Frontend integration/compatibility ([Issue #302](https://github.com/bounswe/bounswe2025group3/issues/302)):** With a Great help from Çağlar we made the backend and Frontend of badge system compatible.
+- **[Feature] Badge page backend integration([Issue #302](https://github.com/bounswe/bounswe2025group3/issues/302):** I created the badge page
+- ** Backend and Frontend integration/compatibility ([Issue #343](https://github.com/bounswe/bounswe2025group3/issues/343)):** With a Great help from Çağlar we made the backend and Frontend of badge system compatible.
 - **[Update] New Badges Needed([Issue #376](https://github.com/bounswe/bounswe2025group3/issues/376)):** Çağlar gave me a list of new badges to implement.I implemented them in last commit of  [PR #374](https://github.com/bounswe/bounswe2025group3/pull/374) 
 
 2. **Non-Code-Related:**
