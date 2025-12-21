@@ -727,6 +727,7 @@ Below are the specific standards addressed or improved significantly between Mil
    - **[PR #363](https://github.com/bounswe/bounswe2025group3/pull/363):** feat: Added next step to the Dashboard.
    - **[PR #361](https://github.com/bounswe/bounswe2025group3/pull/361):** feat: Increased badge collection.
    - **[PR #342](https://github.com/bounswe/bounswe2025group3/pull/342):** feat: Badge page is created.
+
    _**Reviewed:**_
    - **[PR #374](https://github.com/bounswe/bounswe2025group3/pull/374):** merge: Badges gallery backend implementation - Conflicts are resolved in backend.
    - **[PR #366](https://github.com/bounswe/bounswe2025group3/pull/366):** merge: Frontend updates
