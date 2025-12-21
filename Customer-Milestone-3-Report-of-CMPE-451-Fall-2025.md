@@ -241,6 +241,10 @@ To better reflect the full potential of our app —especially the mobile version
 [Name][Summary][Link #1], [Link #2]
 
 ---
+| Member                                | Summary of Work | Related PR and Issues |
+|-----------------------------------------------|--------| ----------------------- |
+| Mehmet Emin Atak                      |  I was responsible for implementing the backend part of the main features we developed this term. In this manner, I built Events page from scratch, and also helped frontend team in the initial UI design of this. I also created endpoints for stats page, where we enable users to keep track of their performances. I completed the Goals, which was missing key features from the previous term. In order to ensure safe content, I developed a blacklist based validation mechanism. I added an anonymity attribute for users to hide their identity. Wrote unit and E2E tests. Managed categories, dealt with data population and creating scenarios.  I presented our app in the 1st and 3rd demo sessions. I contacted with the customer/assistants whenever necessary.   | [PR #361](https://github.com/bounswe/bounswe2025group3/pull/361), [Issue #370](https://github.com/bounswe/bounswe2025group3/issues/370), [PR #360](https://github.com/bounswe/bounswe2025group3/pull/360), [Issue #344](https://github.com/bounswe/bounswe2025group3/issues/344), [PR #345](https://github.com/bounswe/bounswe2025group3/pull/345), [Issue #362](https://github.com/bounswe/bounswe2025group3/issues/362), [PR #276](https://github.com/bounswe/bounswe2025group3/pull/276), [PR #278](https://github.com/bounswe/bounswe2025group3/pull/278), [Issue #253](https://github.com/bounswe/bounswe2025group3/issues/253), [PR #234](https://github.com/bounswe/bounswe2025group3/pull/234),[PR #226](https://github.com/bounswe/bounswe2025group3/pull/226), [PR #223](https://github.com/bounswe/bounswe2025group3/pull/223)  |
+
 | **Selman Akman** | Led frontend web development for Events, Stats, & Profile. Implemented **Anonymous Mode** (Privacy), **Blacklist Validation UI**, split **Personal Stats graphs** (UX), **Toast Notifications** (Gamification), and overhauled **Event Creation** flow. Also managed the **Acceptance Test Plan** & **Demo Strategy** and finalized **Design Artifacts** (SRS/UML). | [Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346), [Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359), [Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389), [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349), [Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385), [Issue #414](https://github.com/bounswe/bounswe2025group3/issues/414), [PR #383](https://github.com/bounswe/bounswe2025group3/pull/383), [PR #373](https://github.com/bounswe/bounswe2025group3/pull/373), [PR #366](https://github.com/bounswe/bounswe2025group3/pull/366), [PR #365](https://github.com/bounswe/bounswe2025group3/pull/365), [PR #358](https://github.com/bounswe/bounswe2025group3/pull/358), [PR #367](https://github.com/bounswe/bounswe2025group3/pull/367) |
 
 ---
@@ -329,10 +333,7 @@ These requirements remain stable and fully operational.
 * [Local link to API Doc](http://127.0.0.1:8000/api/docs/#/)
 * [Deployed link to API Doc](https://ecochallenge-backend-377411205810.us-central1.run.app/api/docs/#/)
 
-For the scenarios below, I am using a user with username "john_mrrobot" and password "johnsifre". 
-
-
-"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2MTc3NzIxLCJpYXQiOjE3NjYxNzU5MjEsImp0aSI6IjhiOWU5NGVhOTYzMzRmZDZhNGJkYmU0ZDJkZTU0YjYyIiwidXNlcl9pZCI6IjMwIiwiZW1haWwiOiJqb2huQGdtYWlsLmNvbSIsInJvbGUiOiJVU0VSIn0.9fWW3YNzlIpErVtJpcwbXEj9UlNE819Tz1KAatWzwoo"
+For the scenarios below, I am using a user with username "john_mrrobot" and password "johnsifre". In order to get the auth token, please send login request, as shown in Scenario 1. Replace the "token" part in the curl command with this new access token you got responded.
 
 #### Sample Usage Scenarios
 
@@ -344,7 +345,6 @@ For the scenarios below, I am using a user with username "john_mrrobot" and pass
 * **The Request:**
     ```bash
     curl -X POST "https://ecochallenge-backend-377411205810.us-central1.run.app/api/auth/login/" \
-      -H "Authorization: Bearer token" \
       -H "Content-Type: application/json" \
       -d '{
         "email": "john@gmail.com",
