@@ -243,6 +243,8 @@ To better reflect the full potential of our app —especially the mobile version
 
 | **Selman Akman** | Led frontend web development for Events, Stats, & Profile. Implemented **Anonymous Mode** (Privacy), **Blacklist Validation UI**, split **Personal Stats graphs** (UX), **Toast Notifications** (Gamification), and overhauled **Event Creation** flow. Also managed the **Acceptance Test Plan** & **Demo Strategy** and finalized **Design Artifacts** (SRS/UML). | [Issue #346](https://github.com/bounswe/bounswe2025group3/issues/346), [Issue #359](https://github.com/bounswe/bounswe2025group3/issues/359), [Issue #389](https://github.com/bounswe/bounswe2025group3/issues/389), [Issue #338](https://github.com/bounswe/bounswe2025group3/issues/338), [Issue #349](https://github.com/bounswe/bounswe2025group3/issues/349), [Issue #385](https://github.com/bounswe/bounswe2025group3/issues/385), [Issue #414](https://github.com/bounswe/bounswe2025group3/issues/414), [PR #383](https://github.com/bounswe/bounswe2025group3/pull/383), [PR #373](https://github.com/bounswe/bounswe2025group3/pull/373), [PR #366](https://github.com/bounswe/bounswe2025group3/pull/366), [PR #365](https://github.com/bounswe/bounswe2025group3/pull/365), [PR #358](https://github.com/bounswe/bounswe2025group3/pull/358), [PR #367](https://github.com/bounswe/bounswe2025group3/pull/367) |
 
+| Nilsu Tüysüz                      |  I was responsible kmcsmşc  | issues  |
+
 ---
 
 ## 4.2 Status of Requirements
