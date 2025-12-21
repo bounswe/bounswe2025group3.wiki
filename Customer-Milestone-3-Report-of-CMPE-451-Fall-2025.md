@@ -490,7 +490,28 @@ Our user interface was designed with accessibility and inclusivity principles in
 
 
 
-**Ethical Considerations:** [Text/Analysis]
+**Ethical Considerations:** 
+
+### 1. Data Privacy & User Information
+In the final deployed version, we mitigated data privacy risks by minimizing the amount of personal data collected and stored. Only information strictly necessary for the core functionality is persisted. Sensitive data (such as passwords or tokens) is stored using secure hashing and is never logged or exposed in responses.
+Additionally, access to user data is restricted through authentication and authorization mechanisms(JWT token), ensuring users can only access their own information.
+### 2. Secure Communication & Storage
+To prevent unauthorized access and data leakage in the live deployment:
+All communication between client and server is encrypted (e.g., HTTPS).
+Production logs avoid storing sensitive or personally identifiable information.
+These measures reduce the risk of data interception or accidental exposure.
+### 3. Authorization & Fair Access
+We enforced role-based access control to prevent misuse of system privileges. Administrative actions are restricted to authorized roles only, ensuring that users cannot perform actions beyond their intended permissions.
+This reduces the risk of abuse, manipulation, or unfair access to system features.
+### 4. Transparency & User Awareness
+We improved transparency by clearly defining system behavior and user-visible outcomes. Users are informed about how their data is used within the system,(KVKK should be accepted) and system decisions are deterministic and explainable rather than opaque or misleading.
+This helps maintain user trust and supports informed consent.
+### 5. Error Handling & Misuse Prevention
+The final deployment includes controlled error handling:
+Internal errors are not exposed to end users.
+Meaningful but safe error messages are returned.
+This prevents accidental information disclosure and limits potential attack vectors.
+
 
 ## 4.5 Utilized Standards
 
