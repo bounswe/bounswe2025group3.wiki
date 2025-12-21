@@ -708,6 +708,7 @@ Below are the specific standards addressed or improved significantly between Mil
    - **Waste Log Fixes:** Implemented new waste log types including eco scores and subcategories (we added subcategories to the categories).
    - **Enhancing Dashboard:** Implemented new feature that displays how much scores you should earn to get the nearest badge, and tree symbols  based on the reviews for MS2.
    - **Branch Management:** There were critical branch conflicts we worked thorugh to solve them.
+   - **Documenting:** I wrote part 4.6 Frontend part, 4.4 Artifacts web part and 4.6s frontend web part of Milestone Report 3. 
 
 3. **Significant Issues:**
    1. **Code-Related:**
